@@ -2,7 +2,7 @@
 # Run from the module root, ideally in jamovi's own R:  Rscript dev/test_dcdh_module.R
 root <- if (file.exists("R/core_dcdh.R")) "." else ".."
 suppressMessages({library(jmvcore); library(R6); library(ggplot2)})
-for (f in c("00jmv.R", "core_dcdh.R", "core_guide.R", "dcdh.h.R", "dcdh.b.R")) source(file.path(root, "R", f))
+for (f in c("00jmv.R", "core_prepare.R", "core_dcdh.R", "core_guide.R", "dcdh.h.R", "dcdh.b.R")) source(file.path(root, "R", f))
 d <- read.csv(file.path(root, "dev/csv/sim_dcdh.csv"))
 bad <- 0
 run <- function(label, data, expect_error = FALSE, ...) {

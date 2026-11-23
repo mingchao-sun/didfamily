@@ -1,3 +1,4 @@
+if (!exists("xl", mode = "function")) xl <- function(text) text   # translator; the full version is defined in core_prepare.R
 # Core layer: Wooldridge's extended two-way fixed effects (ETWFE, Wooldridge 2021, 2023), written without the etwfe package: the formulas of that
 # package use i(), which jamovi's formula sandbox blocks. The regression, the covariate treatment and the marginal effects follow the R package
 # etwfe (McDermott, 2023), which the tests compare with.
@@ -13,12 +14,12 @@ dc_etwfe_fit <- function(df, covs = character(0), control = c("notyettreated", "
     y <- df$dc_y; g <- df$dc_g; tt <- df$dc_t
     ug <- sort(unique(g)); ut <- sort(unique(tt)); tref <- min(ut)
     has_never <- any(g == 0)
-    if (control == "nevertreated" && !has_never) stop("No never-treated units: choose 'Not yet treated' as control group.", call. = FALSE)
+    if (control == "nevertreated" && !has_never) stop(xl("No never-treated units: choose 'Not yet treated' as control group."), call. = FALSE)
     gref <- if (has_never) 0 else max(ug)
-    if (family == "poisson" && any(y < 0)) stop("The Poisson model needs a non-negative outcome.", call. = FALSE)
-    if (family == "logit" && !all(y %in% c(0, 1))) stop("The logit model needs an outcome that takes only the values 0 and 1.", call. = FALSE)
+    if (family == "poisson" && any(y < 0)) stop(xl("The Poisson model needs a non-negative outcome."), call. = FALSE)
+    if (family == "logit" && !all(y %in% c(0, 1))) stop(xl("The logit model needs an outcome that takes only the values 0 and 1."), call. = FALSE)
     cohorts <- setdiff(ug, gref)
-    if (!length(cohorts)) stop("There are no treated cohorts.", call. = FALSE)
+    if (!length(cohorts)) stop(xl("There are no treated cohorts."), call. = FALSE)
     # cohort means of the covariates (taken over all observations, as etwfe does before it drops rows)
     X <- if (length(covs)) as.matrix(df[, covs, drop = FALSE]) else NULL
     Xdm <- if (!is.null(X)) apply(X, 2, function(v) v - stats::ave(v, g)) else NULL
@@ -30,7 +31,7 @@ dc_etwfe_fit <- function(df, covs = character(0), control = c("notyettreated", "
     cells <- do.call(rbind, lapply(cohorts, function(G) data.frame(g = G, t = if (control == "notyettreated") ut[ut != tref & ut >= G] else ut[ut != G - 1])))
     cells <- cells[cells$t %in% unique(tt[keep]), , drop = FALSE]
     if (control == "notyettreated" && !has_never) cells <- cells[cells$g < gref, , drop = FALSE]
-    if (!nrow(cells)) stop("There are no treated cohort-by-period cells to estimate.", call. = FALSE)
+    if (!nrow(cells)) stop(xl("There are no treated cohort-by-period cells to estimate."), call. = FALSE)
     nm_cell <- sprintf("dc_c_%d", seq_len(nrow(cells)))
     M <- matrix(0, nrow(df), nrow(cells), dimnames = list(NULL, nm_cell))
     for (k in seq_len(nrow(cells))) M[, k] <- as.numeric(g == cells$g[k] & tt == cells$t[k])
@@ -112,7 +113,7 @@ dc_etwfe <- function(d, min_e, max_e, control = c("notyettreated", "nevertreated
         grp <- dc_etwfe_agg(m, "group"); cal <- dc_etwfe_agg(m, "calendar")
         dyn <- dc_dyn(ev$key, ev$est, ev$se, min_e, max_e)
         dc_out(method, att = simple$est[1], se = simple$se[1], dynamic = dyn,
-               control = if (control == "nevertreated") "Never-treated units" else "Not-yet-treated and never-treated units",
+               control = if (control == "nevertreated") xl("Never-treated units") else xl("Not-yet-treated and never-treated units"),
                extra = list(group = data.frame(g = grp$key, est = grp$est, se = grp$se), calendar = data.frame(t = cal$key, est = cal$est, se = cal$se)),
                n_obs = nrow(m$dat), n_cl = length(unique(m$dat$dc_cl)))
     }, error = function(e) dc_fail(method, e))

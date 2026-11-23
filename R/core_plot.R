@@ -1,3 +1,4 @@
+if (!exists("xl", mode = "function")) xl <- function(text) text   # translator; the full version is defined in core_prepare.R
 # Core layer: plotting.
 #
 # Every plot function takes the ggtheme jamovi passes in (so the base look follows the user's
@@ -57,8 +58,8 @@ dc_plot_event <- function(dyn, ggtheme = NULL, palette = "color", ci = c("bars",
             ggplot2::geom_point(position = pd, size = 2)
     }
     p <- p + ggplot2::scale_x_continuous(breaks = function(l) seq(ceiling(l[1]), floor(l[2]))) +
-        ggplot2::labs(x = "Event time (periods relative to first treatment)",
-                      y = "Estimated effect", caption = "Reference period: e = -1")
+        ggplot2::labs(x = xl("Event time (periods relative to first treatment)"),
+                      y = xl("Estimated effect"), caption = xl("Reference period: e = -1"))
     if (!is.null(ggtheme))
         p <- p + ggtheme
     p <- p + ggplot2::scale_colour_manual(values = pal$colors, drop = TRUE, name = NULL) +
@@ -86,12 +87,12 @@ dc_plot_bacon <- function(detail, twfe, ggtheme = NULL, palette = "color") {
     p <- ggplot2::ggplot(detail, ggplot2::aes(x = weight, y = estimate, colour = type, shape = type)) +
         ggplot2::geom_hline(yintercept = twfe, colour = "grey40", linetype = "dashed", linewidth = 0.4) +
         ggplot2::geom_point(size = 3) +
-        ggplot2::labs(x = "Weight in the TWFE estimate", y = "2x2 DiD estimate",
-                      caption = "Dashed line: static TWFE estimate")
+        ggplot2::labs(x = xl("Weight in the TWFE estimate"), y = xl("2x2 DiD estimate"),
+                      caption = xl("Dashed line: static TWFE estimate"))
     if (!is.null(ggtheme))
         p <- p + ggtheme
-    p + ggplot2::scale_colour_manual(values = cols, drop = TRUE, name = NULL) +
-        ggplot2::scale_shape_manual(values = c(16, 17, 15), drop = TRUE, name = NULL) +
+    p + ggplot2::scale_colour_manual(values = cols, drop = TRUE, name = NULL, labels = function(x) vapply(x, xl, "")) +
+        ggplot2::scale_shape_manual(values = c(16, 17, 15), drop = TRUE, name = NULL, labels = function(x) vapply(x, xl, "")) +
         ggplot2::theme(legend.position = "bottom")
 }
 
@@ -103,8 +104,8 @@ dc_plot_honest <- function(df, ggtheme = NULL, palette = "color") {
     p <- ggplot2::ggplot(df, ggplot2::aes(x = label, ymin = lb, ymax = ub, colour = original)) +
         ggplot2::geom_hline(yintercept = 0, colour = "grey50", linewidth = 0.4) +
         ggplot2::geom_errorbar(width = 0.25, linewidth = 0.8) +
-        ggplot2::labs(x = NULL, y = "Robust confidence interval",
-                      caption = "Mbar: post-treatment violations at most Mbar times the largest pre-treatment violation")
+        ggplot2::labs(x = NULL, y = xl("Robust confidence interval"),
+                      caption = xl("Mbar: post-treatment violations at most Mbar times the largest pre-treatment violation"))
     if (!is.null(ggtheme))
         p <- p + ggtheme
     p + ggplot2::scale_colour_manual(values = cols, guide = "none")
@@ -118,7 +119,7 @@ dc_plot_forest <- function(df, ggtheme = NULL, palette = "color") {
         ggplot2::geom_vline(xintercept = 0, colour = "grey50", linewidth = 0.4) +
         ggplot2::geom_errorbar(orientation = "y", width = 0.25, linewidth = 0.8) +
         ggplot2::geom_point(size = 3) +
-        ggplot2::labs(x = "Overall ATT with confidence interval", y = NULL)
+        ggplot2::labs(x = xl("Overall ATT with confidence interval"), y = NULL)
     if (!is.null(ggtheme))
         p <- p + ggtheme
     p + ggplot2::scale_colour_manual(values = pal$colors, guide = "none") +
@@ -135,7 +136,7 @@ dc_plot_gt <- function(gt, ggtheme = NULL, palette = "color") {
     p <- ggplot2::ggplot(gt, ggplot2::aes(x = t, y = g, fill = fillv)) +
         ggplot2::geom_tile(colour = "white", linewidth = 0.4) +
         ggplot2::scale_x_continuous(breaks = function(l) seq(ceiling(l[1]), floor(l[2]))) +
-        ggplot2::labs(x = "Period", y = "Cohort (first treated period)",
+        ggplot2::labs(x = xl("Period"), y = xl("Cohort (first treated period)"),
                       fill = if (gray) "|ATT(g,t)|" else "ATT(g,t)")
     if (nrow(gt) <= 150)
         p <- p + ggplot2::geom_text(ggplot2::aes(label = sprintf("%.2f", att),
@@ -152,7 +153,7 @@ dc_plot_gt <- function(gt, ggtheme = NULL, palette = "color") {
 dc_plot_22 <- function(means, labels, ggtheme = NULL, palette = "color") {
     gray <- identical(palette, "gray")
     means$period <- factor(labels[means$post + 1], levels = labels)
-    means$grp <- factor(ifelse(means$group == 1, "Treated", "Comparison"), levels = c("Comparison", "Treated"))
+    means$grp <- factor(ifelse(means$group == 1, xl("Treated"), xl("Comparison")), levels = c(xl("Comparison"), xl("Treated")))
     c0 <- means[means$group == 0, ]; t1 <- means[means$group == 1, ]
     change_c <- c0$mean[c0$post == 1] - c0$mean[c0$post == 0]
     cf <- data.frame(period = factor(labels, levels = labels),
@@ -162,28 +163,27 @@ dc_plot_22 <- function(means, labels, ggtheme = NULL, palette = "color") {
         ggplot2::geom_point(size = 3) +
         ggplot2::geom_line(data = cf, ggplot2::aes(x = period, y = mean, group = 1), inherit.aes = FALSE,
                            colour = if (gray) "#A6A6A6" else "#CC79A7", linetype = "dashed", linewidth = 0.8) +
-        ggplot2::labs(x = NULL, y = "Mean outcome",
-                      caption = "Dashed: treated group's path if it had changed like the comparison group")
+        ggplot2::labs(x = NULL, y = xl("Mean outcome"),
+                      caption = xl("Dashed: treated group's path if it had changed like the comparison group"))
     if (!is.null(ggtheme))
         p <- p + ggtheme
-    p + ggplot2::scale_colour_manual(values = if (gray) c(Comparison = "#808080", Treated = "#000000")
-                                                  else c(Comparison = "#0072B2", Treated = "#D55E00"), name = NULL) +
-        ggplot2::scale_shape_manual(values = c(Comparison = 17, Treated = 16), name = NULL) +
+    p + ggplot2::scale_colour_manual(values = stats::setNames(if (gray) c("#808080", "#000000") else c("#0072B2", "#D55E00"), c(xl("Comparison"), xl("Treated"))), name = NULL) +
+        ggplot2::scale_shape_manual(values = stats::setNames(c(17, 16), c(xl("Comparison"), xl("Treated"))), name = NULL) +
         ggplot2::theme(legend.position = "bottom")
 }
 
 # `st`: columns row (unit position, sorted by cohort), t, status
 dc_plot_status <- function(st, ggtheme = NULL, palette = "color") {
-    st$status <- factor(st$status, levels = c("Untreated", "Treated", "Not observed"))
+    st$status <- factor(st$status, levels = c(xl("Untreated"), xl("Treated"), xl("Not observed")))
     p <- ggplot2::ggplot(st, ggplot2::aes(x = t, y = row, fill = status)) +
         ggplot2::geom_raster() +
         ggplot2::scale_y_reverse(expand = c(0, 0)) +
         ggplot2::scale_x_continuous(expand = c(0, 0), breaks = function(l) seq(ceiling(l[1]), floor(l[2]))) +
-        ggplot2::labs(x = "Period", y = "Units (sorted by cohort)", fill = NULL)
+        ggplot2::labs(x = xl("Period"), y = xl("Units (sorted by cohort)"), fill = NULL)
     if (!is.null(ggtheme))
         p <- p + ggtheme
-    cols <- if (identical(palette, "gray")) c(Untreated = "#D9D9D9", Treated = "#333333", `Not observed` = "#FFFFFF")
-            else c(Untreated = "#C6DBEF", Treated = "#D55E00", `Not observed` = "#FFFFFF")
+    cols <- stats::setNames(if (identical(palette, "gray")) c("#D9D9D9", "#333333", "#FFFFFF") else c("#C6DBEF", "#D55E00", "#FFFFFF"),
+                            c(xl("Untreated"), xl("Treated"), xl("Not observed")))
     p + ggplot2::scale_fill_manual(values = cols, drop = FALSE) +
         ggplot2::theme(legend.position = "bottom", axis.text.y = ggplot2::element_blank(),
                        axis.ticks.y = ggplot2::element_blank())
@@ -193,9 +193,9 @@ dc_plot_status <- function(st, ggtheme = NULL, palette = "color") {
 dc_plot_dose <- function(curve, z, ggtheme = NULL, palette = "color") {
     gray <- identical(palette, "gray")
     long <- rbind(
-        data.frame(panel = "Effect of dose d: ATT(d)", dose = curve$dose, est = curve$att,
+        data.frame(panel = xl("Effect of dose d: ATT(d)"), dose = curve$dose, est = curve$att,
                    lo = curve$att - z * curve$att_se, hi = curve$att + z * curve$att_se),
-        data.frame(panel = "Marginal effect of dose: ACRT(d)", dose = curve$dose, est = curve$acrt,
+        data.frame(panel = xl("Marginal effect of dose: ACRT(d)"), dose = curve$dose, est = curve$acrt,
                    lo = curve$acrt - z * curve$acrt_se, hi = curve$acrt + z * curve$acrt_se))
     long$panel <- factor(long$panel, levels = unique(long$panel))
     p <- ggplot2::ggplot(long, ggplot2::aes(x = dose, y = est)) +
@@ -203,7 +203,7 @@ dc_plot_dose <- function(curve, z, ggtheme = NULL, palette = "color") {
         ggplot2::geom_ribbon(ggplot2::aes(ymin = lo, ymax = hi), fill = if (gray) "#808080" else "#0072B2", alpha = 0.2) +
         ggplot2::geom_line(colour = if (gray) "#000000" else "#0072B2", linewidth = 0.9) +
         ggplot2::facet_wrap(~panel, scales = "free_y", ncol = 1) +
-        ggplot2::labs(x = "Dose", y = "Estimated effect")
+        ggplot2::labs(x = xl("Dose"), y = xl("Estimated effect"))
     if (!is.null(ggtheme))
         p <- p + ggtheme
     p

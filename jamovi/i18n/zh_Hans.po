@@ -3,64 +3,49 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2021-07-26 12:08:06+01000\n"
+"POT-Creation-Date: 2026-11-23 00:00:00+0900\n"
 "Plural-Forms: nplurals=2; plural=(n!=1);\n"
 "Language: zh_Hans\n"
 
 #: package/datasets/Simulatedtwo-periodDiD.description
-msgid ""
-"2000 units observed before (2010) and after (2015) with trends that depend "
-"on covariate x; true effect 1.5. Classic DiD (2x2) - outcome y, treated "
-"group treated, period year, unit id id, covariates x and region."
-msgstr ""
+msgid "2000 units observed before (2010) and after (2015) with trends that depend on covariate x; true effect 1.5. Classic DiD (2x2) - outcome y, treated group treated, period year, unit id id, covariates x and region."
+msgstr "2000 个个体，在 2010 年（之前）和 2015 年（之后）被观测，时间趋势取决于协变量 x，真实效应为 1.5。用于经典 DiD（2x2）：结果变量 y，处理组 treated，时期 year，个体 ID id，协变量 x 和 region。"
 
 #: didiag/results/bacon.columns.title
 msgid "2x2 comparisons"
 msgstr "2×2比较数"
 
+#: package/datasets/Simulatedtreatmentthatswitchesonandoff.description
+msgid "300 groups, 2001-2010; the treatment switches on in 218 groups (2004-2007) and off again in about a third of them. Treatment Switching On and Off - outcome y, group id, period year, treatment D. The effect of the treatment is 2."
+msgstr "300 个组，2001 至 2010 年；处理在 218 个组中（2004 至 2007 年）开启，其中约三分之一后来又关闭。用于“处理的开启与关闭”：结果变量 y，组 ID group，时期 year，处理 D。处理效应为 2。"
+
 #: package/datasets/CastleDoctrinelawsandhomicide(Cheng&Hoekstra).description
-msgid ""
-"50 US states 2000-2010; staggered adoption of castle doctrine laws, 29 "
-"states never treated. Compare DiD Estimators or DiD Diagnostics - outcome "
-"l_homicide, unit state, period year, treatment post (indicator) or effyear "
-"(first treated period, 0 = never); covariates population, income, "
-"unemployrt, poverty, police; weights pop2000 (population in 2000). Source - "
-"bacondecomp package, from Cheng and Hoekstra (2013)."
-msgstr ""
+msgid "50 US states 2000-2010; staggered adoption of castle doctrine laws, 29 states never treated. Compare DiD Estimators or DiD Diagnostics - outcome l_homicide, unit state, period year, treatment post (indicator) or effyear (first treated period, 0 = never); covariates population, income, unemployrt, poverty, police; weights pop2000 (population in 2000). Source - bacondecomp package, from Cheng and Hoekstra (2013)."
+msgstr "美国 50 个州，2000 至 2010 年；各州陆续出台城堡法（castle doctrine），29 个州从未被处理。用于“DiD 估计量比较”或“DiD 诊断”：结果变量 l_homicide，个体 state，时期 year，处理 post（指示变量）或 effyear（首次被处理的时期，0 = 从未被处理）；协变量 population、income、unemployrt、poverty、police；权重 pop2000（2000 年的人口）。来源：bacondecomp 包，Cheng and Hoekstra (2013)。"
 
 #: package/datasets/Minimumwageandteenemployment(mpdta,Callaway&Sant'Anna).description
-msgid ""
-"500 US counties 2003-2007, staggered minimum-wage increases. Compare DiD "
-"Estimators - outcome lemp, unit countyreal, period year, treatment "
-"first.treat with type First treated period (0 = never); covariate lpop. "
-"Source - did package."
-msgstr ""
+msgid "500 US counties 2003-2007, staggered minimum-wage increases. Compare DiD Estimators - outcome lemp, unit countyreal, period year, treatment first.treat with type First treated period (0 = never); covariate lpop. Source - did package."
+msgstr "美国 500 个县，2003 至 2007 年，最低工资陆续上调。用于“DiD 估计量比较”：结果变量 lemp，个体 countyreal，时期 year，处理 first.treat（类型为“首次被处理的时期”，0 = 从未被处理）；协变量 lpop。来源：did 包。"
 
 #: package/datasets/Simulatedstaggeredadoption.description
-msgid ""
-"600 units, 12 periods, three treatment cohorts with growing effects, so TWFE "
-"is biased (true average effect on the treated about 1.7). Compare DiD "
-"Estimators or DiD Diagnostics - outcome y, unit id, period year, treatment D "
-"(indicator) or g (first treated period)."
-msgstr ""
+msgid "600 units, 12 periods, three treatment cohorts with growing effects, so TWFE is biased (true average effect on the treated about 1.7). Compare DiD Estimators or DiD Diagnostics - outcome y, unit id, period year, treatment D (indicator) or g (first treated period)."
+msgstr "600 个个体，12 个时期，三个处理队列，效应逐步增大，因此 TWFE 有偏（对被处理者的真实平均效应约为 1.7）。用于“DiD 估计量比较”或“DiD 诊断”：结果变量 y，个体 id，时期 year，处理 D（指示变量）或 g（首次被处理的时期）。"
+
+#: package/datasets/Simulatedstaggeredcounts.description
+msgid "600 units, 8 periods, a count outcome y, staggered adoption (cohorts 4, 5, 6 and never treated) and a covariate x1 that raises the outcome and the effect. Extended TWFE (Wooldridge) - outcome y, unit id, period year, first treated period g, covariate x1, model Poisson."
+msgstr "600 个个体，8 个时期，计数型结果变量 y，交错处理（队列 4、5、6 以及从未被处理的个体），协变量 x1 会提高结果变量和效应。用于扩展 TWFE（Wooldridge）：结果变量 y，个体 id，时期 year，首次被处理的时期 g，协变量 x1，模型选泊松。"
 
 #: package/datasets/Simulatedtripledifferences.description
-msgid ""
-"800 units in treated and untreated groups with a group-wide shock that also "
-"hits ineligible units; true effect on eligible units about 1.49. Triple "
-"Differences (DDD) - outcome y, unit id, period year, first treated period g, "
-"eligibility elig."
-msgstr ""
+msgid "800 units in treated and untreated groups with a group-wide shock that also hits ineligible units; true effect on eligible units about 1.49. Triple Differences (DDD) - outcome y, unit id, period year, first treated period g, eligibility elig."
+msgstr "800 个个体，分属处理组和未处理组，存在也会影响不符合条件者的整组冲击，对符合条件者的真实效应约为 1.49。用于三重差分（DDD）：结果变量 y，个体 id，时期 year，首次被处理的时期 g，资格 elig。"
 
 #: package/datasets/Simulatedcontinuoustreatment.description
-msgid ""
-"800 units, 4 periods, dose between 0.1 and 1 for treated units; the effect "
-"of dose d is 2d plus d squared. Continuous Treatment DiD - outcome y, unit "
-"id, period year, first treated period g, dose dose."
-msgstr ""
+msgid "800 units, 4 periods, dose between 0.1 and 1 for treated units; the effect of dose d is 2d plus d squared. Continuous Treatment DiD - outcome y, unit id, period year, first treated period g, dose dose."
+msgstr "800 个个体，4 个时期，处理组的剂量在 0.1 到 1 之间；剂量 d 的效应为 2d 加 d 的平方。用于连续处理 DiD：结果变量 y，个体 id，时期 year，首次被处理的时期 g，剂量 dose。"
 
 #: didbjs/results/notes.title
 #: didcs/results/notes.title
+#: didetwfe/results/notes.title
 #: didgardner/results/notes.title
 #: didsa/results/notes.title
 #: didstacked/results/notes.title
@@ -68,13 +53,10 @@ msgstr ""
 msgid "About this estimator"
 msgstr "关于该估计量"
 
-#: dosedid/results/curve.columns.title
-msgid "ACRT(d)"
-msgstr "ACRT(d)"
-
 #: didbjs/ui[3].label
 #: didcompare/ui[5].label
 #: didcs/ui[4].label
+#: didetwfe/ui[4].label
 #: didgardner/ui[3].label
 #: didsa/ui[3].label
 #: didstacked/ui[3].label
@@ -89,22 +71,6 @@ msgstr "之后"
 #: didiag/results/honest.columns.title
 msgid "Allowed violation of parallel trends"
 msgstr "允许的平行趋势偏离"
-
-#: dddcompare/results/summary.columns.title
-#: did22/results/summary.columns.title
-#: didbjs/results/summary.columns.title
-#: didcompare/results/summary.columns.title
-#: didcs/results/summary.columns.title
-#: didgardner/results/summary.columns.title
-#: didsa/results/summary.columns.title
-#: didstacked/results/summary.columns.title
-#: didtwfe/results/summary.columns.title
-msgid "ATT"
-msgstr "ATT"
-
-#: dosedid/results/curve.columns.title
-msgid "ATT(d)"
-msgstr "ATT(d)"
 
 #: dosedid/results/summary.title
 msgid "Average effects over all treated units"
@@ -135,18 +101,22 @@ msgstr "DiD诊断与敏感性分析"
 msgid "Before"
 msgstr "之前"
 
+#: didiag/results/ptPost.columns.title
+msgid "Bias, hypothesized slope"
+msgstr "偏差，假设的斜率"
+
+#: didiag/results/ptPost.columns.title
+msgid "Bias, slope with 50% power"
+msgstr "偏差，功效为 50% 的斜率"
+
+#: didiag/results/ptPost.columns.title
+msgid "Bias, slope with 80% power"
+msgstr "偏差，功效为 80% 的斜率"
+
 #: didcompare/options/bootReps.title
 #: didcs/options/bootReps.title
 msgid "Bootstrap draws"
 msgstr "Bootstrap抽样次数"
-
-#: didcompare/results/dynamic.columns.superTitle
-msgid "Borusyak-Jaravel-Spiess"
-msgstr "Borusyak-Jaravel-Spiess"
-
-#: didcompare/options/bjs.title
-msgid "Borusyak, Jaravel & Spiess (imputation)"
-msgstr "Borusyak, Jaravel & Spiess(插补法)"
 
 #: package/analyses/didbjs.title
 #: package/analyses/didbjs.menuTitle
@@ -157,24 +127,14 @@ msgstr "Borusyak, Jaravel & Spiess(插补法)"
 msgid "Borusyak, Jaravel & Spiess (Imputation)"
 msgstr "Borusyak, Jaravel & Spiess(插补法)"
 
+#: didcompare/options/bjs.title
+msgid "Borusyak, Jaravel & Spiess (imputation)"
+msgstr "Borusyak, Jaravel & Spiess(插补法)"
+
 #: package/analyses/didbjs.description
 #: didbjs/options.description.main
-msgid ""
-"Borusyak, Jaravel and Spiess imputation estimator: unit and period effects "
-"are fitted on untreated observations and used to impute treated "
-"counterfactuals, with a pre-trend test on untreated observations."
-msgstr ""
-
-#: package/analyses/didcs.title
-#: package/analyses/didcs.menuTitle
-#: didcompare/options/cs.title
-#: didcs/options.title
-#: didcs/options.menuTitle
-#: didcs/ui.title
-#: didcs/results.title
-#: didiag/options/honestBase/cs.title
-msgid "Callaway & Sant'Anna"
-msgstr "Callaway & Sant'Anna"
+msgid "Borusyak, Jaravel and Spiess imputation estimator: unit and period effects are fitted on untreated observations and used to impute treated counterfactuals, with a pre-trend test on untreated observations."
+msgstr "Borusyak, Jaravel and Spiess 插补估计量：在未处理的观测上拟合个体和时期效应，并用它们为被处理的观测插补反事实；附带在未处理观测上做的事前趋势检验。"
 
 #: didcompare/options/bootstrap.title
 msgid "Callaway & Sant'Anna bootstrap standard errors"
@@ -213,16 +173,8 @@ msgstr "Callaway & Sant'Anna 设置"
 
 #: package/analyses/didcs.description
 #: didcs/options.description.main
-msgid ""
-"Callaway and Sant'Anna group-time effects with never-treated or "
-"not-yet-treated controls, doubly robust, IPW or outcome-regression "
-"estimation, multiplier bootstrap, and aggregation to overall, event-time, "
-"cohort and calendar effects."
-msgstr ""
-
-#: didcompare/results/dynamic.columns.superTitle
-msgid "Callaway-Sant'Anna"
-msgstr "Callaway-Sant'Anna"
+msgid "Callaway and Sant'Anna group-time effects with never-treated or not-yet-treated controls, doubly robust, IPW or outcome-regression estimation, multiplier bootstrap, and aggregation to overall, event-time, cohort and calendar effects."
+msgstr "Callaway and Sant'Anna 的组-时期效应：以从未被处理或尚未被处理的个体为对照，可用双重稳健、IPW 或结果回归估计，带乘数自助法，并汇总为总体、事件时间、队列和日历时间的效应。"
 
 #: package/datasets/CastleDoctrinelawsandhomicide(Cheng&Hoekstra).name
 msgid "Castle Doctrine laws and homicide (Cheng & Hoekstra)"
@@ -238,10 +190,20 @@ msgstr "检查"
 
 #: package/analyses/didsetup.description
 #: didsetup/options.description.main
-msgid ""
-"Checks a panel before estimation (balance, duplicates, gaps, missing values, "
-"absorbing treatment, cohorts) and plots treatment status by unit and period."
-msgstr ""
+msgid "Checks a panel before estimation (balance, duplicates, gaps, missing values, absorbing treatment, cohorts) and plots treatment status by unit and period."
+msgstr "在估计之前检查面板（平衡性、重复、缺口、缺失值、吸收性处理、队列），并绘制各个体、各时期的处理状态。"
+
+#: dcdh/results/tests.columns.title
+msgid "Chi-squared"
+msgstr "卡方"
+
+#: dcdh/results/effects.columns.title
+msgid "CI lower"
+msgstr "置信区间下限"
+
+#: dcdh/results/effects.columns.title
+msgid "CI upper"
+msgstr "置信区间上限"
 
 #: package/analyses/did22.title
 #: package/analyses/did22.menuTitle
@@ -254,10 +216,8 @@ msgstr "经典DiD(2×2)"
 
 #: package/analyses/did22.description
 #: did22/options.description.main
-msgid ""
-"Classic two-group, two-period difference-in-differences: group means, "
-"regression DiD and doubly robust, IPW and outcome-regression estimators."
-msgstr ""
+msgid "Classic two-group, two-period difference-in-differences: group means, regression DiD and doubly robust, IPW and outcome-regression estimators."
+msgstr "经典的两组两期双重差分：各组均值、回归 DiD，以及双重稳健、IPW 和结果回归估计量。"
 
 #: didbjs/options/cluster.title
 #: didbjs/ui[0][5].label
@@ -265,6 +225,8 @@ msgstr ""
 #: didcompare/ui[0][5].label
 #: didcs/options/cluster.title
 #: didcs/ui[0][5].label
+#: didetwfe/options/cluster.title
+#: didetwfe/ui[0][5].label
 #: didgardner/options/cluster.title
 #: didgardner/ui[0][5].label
 #: didsa/options/cluster.title
@@ -279,6 +241,7 @@ msgstr "聚类变量(可选)"
 #: didbjs/results/summary.columns.title
 #: didcompare/results/summary.columns.title
 #: didcs/results/summary.columns.title
+#: didetwfe/results/summary.columns.title
 #: didgardner/results/summary.columns.title
 #: didsa/results/summary.columns.title
 #: didstacked/results/summary.columns.title
@@ -288,14 +251,17 @@ msgstr "聚类数"
 
 #: didcompare/results/groupTab.columns.title
 #: didcs/results/groupTab.columns.title
+#: didetwfe/results/groupTab.columns.title
 msgid "Cohort (first treated period)"
 msgstr "队列(首次处理时期)"
 
+#: dcdh/options/plotPalette/color.title
 #: dddcompare/options/plotPalette/color.title
 #: did22/options/plotPalette/color.title
 #: didbjs/options/plotPalette/color.title
 #: didcompare/options/plotPalette/color.title
 #: didcs/options/plotPalette/color.title
+#: didetwfe/options/plotPalette/color.title
 #: didgardner/options/plotPalette/color.title
 #: didiag/options/plotPalette/color.title
 #: didsa/options/plotPalette/color.title
@@ -321,21 +287,13 @@ msgid "Compare DiD Estimators"
 msgstr "DiD估计量比较"
 
 #: package.description
-msgid ""
-"Compare difference-in-differences estimators side by side: TWFE, "
-"Callaway-Sant'Anna, Sun-Abraham, Borusyak-Jaravel-Spiess, Gardner and "
-"stacked DiD, with panel diagnostics, classic 2x2 DiD, Goodman-Bacon "
-"decomposition, TWFE weights, pre-trend tests, HonestDiD, triple differences, "
-"continuous treatment and reproducible R code."
-msgstr ""
+msgid "Compare difference-in-differences estimators side by side: TWFE, Callaway-Sant'Anna, Sun-Abraham, Borusyak-Jaravel-Spiess, Gardner and stacked DiD, with panel diagnostics, classic 2x2 DiD, Goodman-Bacon decomposition, TWFE weights, pre-trend tests, HonestDiD, triple differences, continuous treatment and reproducible R code."
+msgstr "并排比较双重差分估计量：TWFE、Callaway-Sant'Anna、Sun-Abraham、Borusyak-Jaravel-Spiess、Gardner 和堆叠 DiD；还包括面板诊断、经典 2x2 DiD、Goodman-Bacon 分解、TWFE 权重、事前趋势检验、HonestDiD、三重差分、连续处理和可复现的 R 代码。"
 
 #: package/analyses/didcompare.description
 #: didcompare/options.description.main
-msgid ""
-"Compares difference-in-differences estimators on one panel: two-way fixed "
-"effects, Callaway and Sant'Anna, Sun and Abraham, Borusyak-Jaravel-Spiess, "
-"Gardner and stacked DiD, with overall and event-study effects."
-msgstr ""
+msgid "Compares difference-in-differences estimators on one panel: two-way fixed effects, Callaway and Sant'Anna, Sun and Abraham, Borusyak-Jaravel-Spiess, Gardner and stacked DiD, with overall and event-study effects."
+msgstr "在同一个面板上比较双重差分估计量：双向固定效应、Callaway and Sant'Anna、Sun and Abraham、Borusyak-Jaravel-Spiess、Gardner 和堆叠 DiD，给出总体效应和事件研究效应。"
 
 #: didiag/results/bacon.columns.title
 msgid "Comparison"
@@ -345,6 +303,7 @@ msgstr "比较"
 #: didbjs/results/summary.columns.title
 #: didcompare/results/summary.columns.title
 #: didcs/results/summary.columns.title
+#: didetwfe/results/summary.columns.title
 #: didgardner/results/summary.columns.title
 #: didsa/results/summary.columns.title
 #: didstacked/results/summary.columns.title
@@ -363,6 +322,10 @@ msgstr "比较组"
 #: didcs/results/dynamic.columns.superTitle
 #: didcs/results/groupTab.columns.superTitle
 #: didcs/results/calTab.columns.superTitle
+#: didetwfe/results/summary.columns.superTitle
+#: didetwfe/results/dynamic.columns.superTitle
+#: didetwfe/results/groupTab.columns.superTitle
+#: didetwfe/results/calTab.columns.superTitle
 #: didgardner/results/summary.columns.superTitle
 #: didgardner/results/dynamic.columns.superTitle
 #: didiag/results/honest.columns.superTitle
@@ -376,11 +339,14 @@ msgstr "比较组"
 msgid "Confidence interval"
 msgstr "置信区间"
 
+#: dcdh/options/level.title
+#: dcdh/ui[1][0]/level.label
 #: dddcompare/options/ciLevel.title
 #: did22/options/ciLevel.title
 #: didbjs/options/ciLevel.title
 #: didcompare/options/ciLevel.title
 #: didcs/options/ciLevel.title
+#: didetwfe/options/ciLevel.title
 #: didgardner/options/ciLevel.title
 #: didiag/options/ciLevel.title
 #: didsa/options/ciLevel.title
@@ -401,6 +367,7 @@ msgstr "连续处理DiD"
 
 #: dddcompare/options/csControl.title
 #: didcs/options/csControl.title
+#: didetwfe/options/etControl.title
 #: dosedid/options/csControl.title
 msgid "Control group"
 msgstr "对照组"
@@ -412,6 +379,7 @@ msgstr "对照组"
 #: didbjs/options/covs.title
 #: didcompare/options/covs.title
 #: didcs/options/covs.title
+#: didetwfe/options/covs.title
 #: didgardner/options/covs.title
 #: didsa/options/covs.title
 #: didstacked/options/covs.title
@@ -422,6 +390,7 @@ msgstr "协变量"
 #: didbjs/ui[0][4].label
 #: didcompare/ui[0][4].label
 #: didcs/ui[0][4].label
+#: didetwfe/ui[0][4].label
 #: didgardner/ui[0][4].label
 #: didsa/ui[0][4].label
 #: didstacked/ui[0][4].label
@@ -429,10 +398,42 @@ msgstr "协变量"
 msgid "Covariates (optional)"
 msgstr "协变量(可选)"
 
+#: dcdh/options/showGuide.title
+#: dcdh/results/guide.title
+#: dddcompare/options/showGuide.title
+#: dddcompare/results/guide.title
+#: did22/options/showGuide.title
+#: did22/results/guide.title
+#: didbjs/options/showGuide.title
+#: didbjs/results/guide.title
+#: didcompare/options/showGuide.title
+#: didcompare/results/guide.title
+#: didcs/options/showGuide.title
+#: didcs/results/guide.title
+#: didetwfe/options/showGuide.title
+#: didetwfe/results/guide.title
+#: didgardner/options/showGuide.title
+#: didgardner/results/guide.title
+#: didiag/options/showGuide.title
+#: didiag/results/guide.title
+#: didsa/options/showGuide.title
+#: didsa/results/guide.title
+#: didsetup/options/showGuide.title
+#: didsetup/results/guide.title
+#: didstacked/options/showGuide.title
+#: didstacked/results/guide.title
+#: didtwfe/options/showGuide.title
+#: didtwfe/results/guide.title
+#: dosedid/options/showGuide.title
+#: dosedid/results/guide.title
+msgid "Data and setup guide"
+msgstr "数据与设置指南"
+
 #: did22/results/info.title
 msgid "Data summary"
 msgstr "数据概况"
 
+#: dcdh/results/tests.columns.title
 #: didiag/results/pretest.columns.title
 msgid "df"
 msgstr "自由度"
@@ -444,6 +445,8 @@ msgstr "诊断"
 #: package/analyses/didiag.menuSubgroup
 #: package/analyses/dosedid.menuSubgroup
 #: package/analyses/dddcompare.menuSubgroup
+#: package/analyses/dcdh.menuSubgroup
+#: dcdh/options.menuSubgroup
 #: dddcompare/options.menuSubgroup
 #: didiag/options.menuSubgroup
 #: dosedid/options.menuSubgroup
@@ -452,41 +455,8 @@ msgstr "诊断与扩展"
 
 #: package/analyses/didiag.description
 #: didiag/options.description.main
-msgid ""
-"Diagnostics for staggered-adoption designs: Goodman-Bacon decomposition, "
-"TWFE weights, joint pre-trend tests and HonestDiD sensitivity analysis."
-msgstr ""
-
-#: package/analyses/didsetup.menuGroup
-#: package/analyses/did22.menuGroup
-#: package/analyses/didtwfe.menuGroup
-#: package/analyses/didcs.menuGroup
-#: package/analyses/didsa.menuGroup
-#: package/analyses/didbjs.menuGroup
-#: package/analyses/didgardner.menuGroup
-#: package/analyses/didstacked.menuGroup
-#: package/analyses/didcompare.menuGroup
-#: package/analyses/didiag.menuGroup
-#: package/analyses/dosedid.menuGroup
-#: package/analyses/dddcompare.menuGroup
-#: dddcompare/options.menuGroup
-#: did22/options.menuGroup
-#: didbjs/options.menuGroup
-#: didcompare/options.menuGroup
-#: didcs/options.menuGroup
-#: didgardner/options.menuGroup
-#: didiag/options.menuGroup
-#: didsa/options.menuGroup
-#: didsetup/options.menuGroup
-#: didstacked/options.menuGroup
-#: didtwfe/options.menuGroup
-#: dosedid/options.menuGroup
-msgid "DiD"
-msgstr "DiD"
-
-#: package.title
-msgid "Difference-in-Differences Family"
-msgstr "双重差分家族"
+msgid "Diagnostics for staggered-adoption designs: Goodman-Bacon decomposition, TWFE weights, joint pre-trend tests and HonestDiD sensitivity analysis."
+msgstr "交错处理设计的诊断：Goodman-Bacon 分解、TWFE 权重、联合事前趋势检验和 HonestDiD 敏感性分析。"
 
 #: did22/results/summary.title
 msgid "DiD estimates (effect on the treated)"
@@ -500,12 +470,14 @@ msgstr "DiD(仅符合条件者)"
 msgid "DiD, ineligible only"
 msgstr "DiD(仅不符合条件者)"
 
+#: package.title
+msgid "Difference-in-Differences Family"
+msgstr "双重差分家族"
+
 #: package/analyses/dosedid.description
 #: dosedid/options.description.main
-msgid ""
-"Difference-in-differences with a continuous treatment: dose-response ATT(d) "
-"and the marginal effect ACRT(d) with their averages."
-msgstr ""
+msgid "Difference-in-differences with a continuous treatment: dose-response ATT(d) and the marginal effect ACRT(d) with their averages."
+msgstr "连续处理的双重差分：剂量反应 ATT(d) 与边际效应 ACRT(d)，及其平均值。"
 
 #: dosedid/results/curve.columns.title
 msgid "Dose"
@@ -538,10 +510,22 @@ msgstr "双重稳健(改进版)"
 msgid "Doubly robust (traditional)"
 msgstr "双重稳健(传统版)"
 
+#: package/analyses/dcdh.title
+#: dcdh/options.title
+#: dcdh/ui.title
+#: dcdh/results.title
+msgid "Dynamic DiD for Treatments that Switch"
+msgstr "处理可开可关的动态 DiD"
+
+#: dcdh/results/effects.title
+msgid "Dynamic effects and placebos"
+msgstr "动态效应与安慰剂"
+
 #: dddcompare/results/dynamic.title
 #: didbjs/results/dynamic.title
 #: didcompare/results/dynamic.title
 #: didcs/results/dynamic.title
+#: didetwfe/results/dynamic.title
 #: didgardner/results/dynamic.title
 #: didsa/results/dynamic.title
 #: didstacked/results/dynamic.title
@@ -549,17 +533,30 @@ msgstr "双重稳健(传统版)"
 msgid "Dynamic effects by event time (reference period = -1)"
 msgstr "分事件时间的动态效应(基准期 = -1)"
 
+#: package/analyses/dcdh.description
+#: dcdh/options.description.main
+msgid "Dynamic effects of a binary treatment that can switch on and off, with placebo tests (de Chaisemartin and D'Haultfoeuille, 2024)."
+msgstr "可以开启也可以关闭的二元处理的动态效应，附带安慰剂检验（de Chaisemartin and D'Haultfoeuille, 2024）。"
+
 #: didiag/options/honestTarget.title
 msgid "Effect of interest"
 msgstr "关注的效应"
 
+#: dcdh/results/plot.title
+msgid "Effects and placebos by distance to the first switch"
+msgstr "按与首次切换的距离给出的效应与安慰剂"
+
 #: didcs/options/aggCalendar.title
 #: didcs/results/calTab.title
+#: didetwfe/options/aggCalendar.title
+#: didetwfe/results/calTab.title
 msgid "Effects by calendar time"
 msgstr "分日历时间的效应"
 
 #: didcs/options/aggGroup.title
 #: didcs/results/groupTab.title
+#: didetwfe/options/aggGroup.title
+#: didetwfe/results/groupTab.title
 msgid "Effects by cohort"
 msgstr "分队列的效应"
 
@@ -572,6 +569,7 @@ msgstr "符合条件(0/1)"
 #: didbjs/options/plotCI/bars.title
 #: didcompare/options/plotCI/bars.title
 #: didcs/options/plotCI/bars.title
+#: didetwfe/options/plotCI/bars.title
 #: didgardner/options/plotCI/bars.title
 #: didsa/options/plotCI/bars.title
 #: didstacked/options/plotCI/bars.title
@@ -579,6 +577,7 @@ msgstr "符合条件(0/1)"
 msgid "Error bars"
 msgstr "误差线"
 
+#: dcdh/results/effects.columns.title
 #: dddcompare/results/dynamic.columns.title
 #: didbjs/results/dynamic.columns.title
 #: didcompare/results/dynamic.columns.title
@@ -587,6 +586,9 @@ msgstr "误差线"
 #: didcs/results/dynamic.columns.title
 #: didcs/results/groupTab.columns.title
 #: didcs/results/calTab.columns.title
+#: didetwfe/results/dynamic.columns.title
+#: didetwfe/results/groupTab.columns.title
+#: didetwfe/results/calTab.columns.title
 #: didgardner/results/dynamic.columns.title
 #: didsa/results/dynamic.columns.title
 #: didstacked/results/dynamic.columns.title
@@ -594,6 +596,14 @@ msgstr "误差线"
 #: dosedid/results/summary.columns.title
 msgid "Estimate"
 msgstr "估计值"
+
+#: didiag/results/ptPost.columns.title
+msgid "Estimated effect"
+msgstr "估计的效应"
+
+#: dcdh/ui[1].label
+msgid "Estimation"
+msgstr "估计"
 
 #: dddcompare/options/csMethod.title
 msgid "Estimation method"
@@ -608,6 +618,7 @@ msgstr "估计方法(含协变量)"
 #: didbjs/results/summary.columns.title
 #: didcompare/results/summary.columns.title
 #: didcs/results/summary.columns.title
+#: didetwfe/results/summary.columns.title
 #: didgardner/results/summary.columns.title
 #: didiag/results/pretest.columns.title
 #: didsa/results/summary.columns.title
@@ -622,9 +633,11 @@ msgstr "估计量"
 #: package/analyses/didbjs.menuSubgroup
 #: package/analyses/didgardner.menuSubgroup
 #: package/analyses/didstacked.menuSubgroup
+#: package/analyses/didetwfe.menuSubgroup
 #: didbjs/options.menuSubgroup
 #: didcompare/ui[2].label
 #: didcs/options.menuSubgroup
+#: didetwfe/options.menuSubgroup
 #: didgardner/options.menuSubgroup
 #: didsa/options.menuSubgroup
 #: didstacked/options.menuSubgroup
@@ -634,6 +647,7 @@ msgstr "估计量"
 
 #: didbjs/results/plot.title
 #: didcs/results/plot.title
+#: didetwfe/results/plot.title
 #: didgardner/results/plot.title
 #: didsa/results/plot.title
 #: didstacked/results/plot.title
@@ -641,12 +655,21 @@ msgstr "估计量"
 msgid "Event study"
 msgstr "事件研究"
 
+#: didiag/results/ptPlot.title
+msgid "Event study and trends the pre-test would miss"
+msgstr "事件研究，以及事前检验会漏掉的趋势"
+
 #: dddcompare/results/plot.title
 #: didcompare/results/plot.title
 msgid "Event study comparison"
 msgstr "事件研究比较"
 
+#: dcdh/options/plot.title
+msgid "Event study plot"
+msgstr "事件研究图"
+
 #: didiag/options/honestBase.title
+#: didiag/options/ptBase.title
 msgid "Event study to analyse"
 msgstr "要分析的事件研究"
 
@@ -654,7 +677,9 @@ msgstr "要分析的事件研究"
 #: didbjs/results/dynamic.columns.title
 #: didcompare/results/dynamic.columns.title
 #: didcs/results/dynamic.columns.title
+#: didetwfe/results/dynamic.columns.title
 #: didgardner/results/dynamic.columns.title
+#: didiag/results/ptPost.columns.title
 #: didsa/results/dynamic.columns.title
 #: didstacked/results/dynamic.columns.title
 #: didtwfe/results/dynamic.columns.title
@@ -664,6 +689,7 @@ msgstr "事件时间"
 #: didbjs/ui[2].label
 #: didcompare/ui[4].label
 #: didcs/ui[3].label
+#: didetwfe/ui[3].label
 #: didgardner/ui[2].label
 #: didsa/ui[2].label
 #: didstacked/ui[2].label
@@ -671,7 +697,7 @@ msgstr "事件时间"
 msgid "Event window and confidence level"
 msgstr "事件窗口与置信水平"
 
-#: didiag/ui[4].label
+#: didiag/ui[5].label
 msgid "Event window and settings"
 msgstr "事件窗口与设置"
 
@@ -679,6 +705,7 @@ msgstr "事件窗口与设置"
 #: didbjs/options/minE.title
 #: didcompare/options/minE.title
 #: didcs/options/minE.title
+#: didetwfe/options/minE.title
 #: didgardner/options/minE.title
 #: didiag/options/minE.title
 #: didsa/options/minE.title
@@ -691,6 +718,7 @@ msgstr "事件窗口:起点"
 #: didbjs/options/maxE.title
 #: didcompare/options/maxE.title
 #: didcs/options/maxE.title
+#: didetwfe/options/maxE.title
 #: didgardner/options/maxE.title
 #: didiag/options/maxE.title
 #: didsa/options/maxE.title
@@ -698,6 +726,15 @@ msgstr "事件窗口:起点"
 #: didtwfe/options/maxE.title
 msgid "Event window, to"
 msgstr "事件窗口:终点"
+
+#: package/analyses/didetwfe.title
+#: package/analyses/didetwfe.menuTitle
+#: didetwfe/options.title
+#: didetwfe/options.menuTitle
+#: didetwfe/ui.title
+#: didetwfe/results.title
+msgid "Extended TWFE (Wooldridge)"
+msgstr "扩展 TWFE（Wooldridge）"
 
 #: didiag/options/honestTarget/first.title
 msgid "First post-treatment period (e = 0)"
@@ -714,6 +751,7 @@ msgstr "首次处理时期"
 #: didbjs/options/treatType/cohort.title
 #: didcompare/options/treatType/cohort.title
 #: didcs/options/treatType/cohort.title
+#: didetwfe/options/treatType/cohort.title
 #: didgardner/options/treatType/cohort.title
 #: didiag/options/treatType/cohort.title
 #: didsa/options/treatType/cohort.title
@@ -727,14 +765,6 @@ msgstr "首次处理时期(0或缺失 = 从未处理)"
 msgid "Forest plot of overall ATT"
 msgstr "总体ATT森林图"
 
-#: didcompare/results/dynamic.columns.superTitle
-msgid "Gardner (did2s)"
-msgstr "Gardner (did2s)"
-
-#: didcompare/options/gardner.title
-msgid "Gardner two-stage (did2s)"
-msgstr "Gardner 两阶段估计(did2s)"
-
 #: package/analyses/didgardner.title
 #: package/analyses/didgardner.menuTitle
 #: didgardner/options.title
@@ -744,13 +774,14 @@ msgstr "Gardner 两阶段估计(did2s)"
 msgid "Gardner Two-Stage (did2s)"
 msgstr "Gardner 两阶段估计(did2s)"
 
+#: didcompare/options/gardner.title
+msgid "Gardner two-stage (did2s)"
+msgstr "Gardner 两阶段估计(did2s)"
+
 #: package/analyses/didgardner.description
 #: didgardner/options.description.main
-msgid ""
-"Gardner two-stage difference-in-differences: untreated outcomes are "
-"residualised on unit and period effects, then regressed on treatment, with "
-"corrected clustered standard errors."
-msgstr ""
+msgid "Gardner two-stage difference-in-differences: untreated outcomes are residualised on unit and period effects, then regressed on treatment, with corrected clustered standard errors."
+msgstr "Gardner 两阶段双重差分：把未处理的结果变量对个体和时期效应取残差，再对处理做回归；使用校正后的聚类标准误。"
 
 #: didiag/options/bacon.title
 msgid "Goodman-Bacon decomposition"
@@ -760,11 +791,13 @@ msgstr "Goodman-Bacon分解"
 msgid "Goodman-Bacon decomposition of the TWFE estimate"
 msgstr "TWFE估计值的Goodman-Bacon分解"
 
+#: dcdh/options/plotPalette/gray.title
 #: dddcompare/options/plotPalette/gray.title
 #: did22/options/plotPalette/gray.title
 #: didbjs/options/plotPalette/gray.title
 #: didcompare/options/plotPalette/gray.title
 #: didcs/options/plotPalette/gray.title
+#: didetwfe/options/plotPalette/gray.title
 #: didgardner/options/plotPalette/gray.title
 #: didiag/options/plotPalette/gray.title
 #: didsa/options/plotPalette/gray.title
@@ -778,6 +811,11 @@ msgstr "灰度(便于黑白印刷)"
 #: did22/results/means.columns.title
 msgid "Group"
 msgstr "组"
+
+#: dcdh/options/id.title
+#: dcdh/ui[0][1].label
+msgid "Group ID"
+msgstr "组 ID"
 
 #: did22/results/plot.title
 msgid "Group means before and after"
@@ -809,6 +847,10 @@ msgstr "诊断结果的解读"
 msgid "How to read these results"
 msgstr "结果的解读"
 
+#: didiag/options/ptSlope.title
+msgid "Hypothesized trend (slope per period)"
+msgstr "假设的趋势（每期的斜率）"
+
 #: dddcompare/options/csMethod/ipw.title
 #: did22/options/ipw.title
 #: didcompare/options/csMethod/ipw.title
@@ -824,6 +866,10 @@ msgstr "事前趋势联合检验"
 msgid "Joint test of pre-treatment effects (null: all equal zero)"
 msgstr "处理前效应联合检验(原假设:全部为0)"
 
+#: dcdh/results/tests.title
+msgid "Joint tests"
+msgstr "联合检验"
+
 #: didiag/options/honestMbar.title
 msgid "Largest relative magnitude (Mbar)"
 msgstr "相对幅度上限(Mbar)"
@@ -831,6 +877,14 @@ msgstr "相对幅度上限(Mbar)"
 #: dosedid/results/curve.columns.superTitle
 msgid "Level effect"
 msgstr "水平效应"
+
+#: didetwfe/options/etFamily/gaussian.title
+msgid "Linear (any outcome)"
+msgstr "线性（任何结果变量）"
+
+#: didetwfe/options/etFamily/logit.title
+msgid "Logit (0/1 outcomes)"
+msgstr "Logit（0/1 结果变量）"
 
 #: dddcompare/results/summary.columns.title
 #: did22/results/summary.columns.title
@@ -843,6 +897,10 @@ msgstr "水平效应"
 #: didcs/results/dynamic.columns.title
 #: didcs/results/groupTab.columns.title
 #: didcs/results/calTab.columns.title
+#: didetwfe/results/summary.columns.title
+#: didetwfe/results/dynamic.columns.title
+#: didetwfe/results/groupTab.columns.title
+#: didetwfe/results/calTab.columns.title
 #: didgardner/results/summary.columns.title
 #: didgardner/results/dynamic.columns.title
 #: didiag/results/honest.columns.title
@@ -864,9 +922,31 @@ msgstr "边际效应"
 msgid "Mean outcome by group and period"
 msgstr "分组与时期的结果变量均值"
 
+#: dcdh/options/showHelp.title
+#: dcdh/results/notes.title
+#: dddcompare/options/showHelp.title
+#: did22/options/showHelp.title
+#: didbjs/options/showHelp.title
+#: didcompare/options/showHelp.title
+#: didcs/options/showHelp.title
+#: didetwfe/options/showHelp.title
+#: didgardner/options/showHelp.title
+#: didiag/options/showHelp.title
+#: didsa/options/showHelp.title
+#: didsetup/options/showHelp.title
+#: didstacked/options/showHelp.title
+#: didtwfe/options/showHelp.title
+#: dosedid/options/showHelp.title
+msgid "Method notes"
+msgstr "方法说明"
+
 #: package/datasets/Minimumwageandteenemployment(mpdta,Callaway&Sant'Anna).name
 msgid "Minimum wage and teen employment (mpdta, Callaway & Sant'Anna)"
 msgstr "最低工资与青少年就业(mpdta,Callaway & Sant'Anna)"
+
+#: didetwfe/options/etFamily.title
+msgid "Model for the outcome"
+msgstr "结果变量的模型"
 
 #: didcs/options/bootstrap.title
 msgid "Multiplier bootstrap standard errors"
@@ -882,6 +962,7 @@ msgstr "负权重观测数"
 
 #: didcompare/options/csControl/nevertreated.title
 #: didcs/options/csControl/nevertreated.title
+#: didetwfe/options/etControl/nevertreated.title
 #: didiag/options/csControl/nevertreated.title
 #: dosedid/options/csControl/nevertreated.title
 msgid "Never treated"
@@ -893,6 +974,7 @@ msgstr "从未处理的组"
 
 #: didcompare/options/csControl/notyettreated.title
 #: didcs/options/csControl/notyettreated.title
+#: didetwfe/options/etControl/notyettreated.title
 #: didiag/options/csControl/notyettreated.title
 #: dosedid/options/csControl/notyettreated.title
 msgid "Not yet treated"
@@ -907,9 +989,11 @@ msgstr "尚未处理的组"
 #: didbjs/results/summary.columns.title
 #: didcompare/results/summary.columns.title
 #: didcs/results/summary.columns.title
+#: didetwfe/results/summary.columns.title
 #: didgardner/results/summary.columns.title
 #: didiag/results/pretest.columns.title
 #: didiag/results/honest.columns.title
+#: didiag/results/ptTable.columns.title
 #: didsa/results/summary.columns.title
 #: didstacked/results/summary.columns.title
 #: didtwfe/results/summary.columns.title
@@ -917,14 +1001,46 @@ msgstr "尚未处理的组"
 msgid "Note"
 msgstr "备注"
 
+#: dcdh/ui[3].label
+#: dddcompare/ui[7].label
+#: did22/ui[4].label
+#: didbjs/ui[5].label
+#: didcompare/ui[7].label
+#: didcs/ui[6].label
+#: didetwfe/ui[6].label
+#: didgardner/ui[5].label
+#: didiag/ui[7].label
+#: didsa/ui[5].label
+#: didsetup/ui[3].label
+#: didstacked/ui[5].label
+#: didtwfe/ui[5].label
+#: dosedid/ui[6].label
+msgid "Notes and guide"
+msgstr "说明与指南"
+
+#: dcdh/results/tests.columns.title
+msgid "Null hypothesis"
+msgstr "原假设"
+
+#: dcdh/options/effects.title
+#: dcdh/ui[1][0]/effects.label
+msgid "Number of effects"
+msgstr "效应个数"
+
 #: dosedid/options/knots.title
 msgid "Number of interior knots"
 msgstr "内部节点数"
+
+#: dcdh/options/placebo.title
+#: dcdh/ui[1][0]/placebo.label
+msgid "Number of placebos"
+msgstr "安慰剂个数"
 
 #: did22/results/means.columns.title
 #: didbjs/results/summary.columns.title
 #: didcompare/results/summary.columns.title
 #: didcs/results/summary.columns.title
+#: didetwfe/results/summary.columns.title
 #: didgardner/results/summary.columns.title
 #: didsa/results/summary.columns.title
 #: didstacked/results/summary.columns.title
@@ -932,6 +1048,8 @@ msgstr "内部节点数"
 msgid "Observations"
 msgstr "观测数"
 
+#: dcdh/options/dep.title
+#: dcdh/ui[0][0].label
 #: dddcompare/options/dep.title
 #: dddcompare/ui[0][0].label
 #: did22/options/dep.title
@@ -942,6 +1060,8 @@ msgstr "观测数"
 #: didcompare/ui[0][0].label
 #: didcs/options/dep.title
 #: didcs/ui[0][0].label
+#: didetwfe/options/dep.title
+#: didetwfe/ui[0][0].label
 #: didgardner/options/dep.title
 #: didgardner/ui[0][0].label
 #: didiag/options/dep.title
@@ -972,6 +1092,7 @@ msgstr "结果回归"
 #: dddcompare/results/summary.title
 #: didbjs/results/summary.title
 #: didcs/results/summary.title
+#: didetwfe/results/summary.title
 #: didgardner/results/summary.title
 #: didsa/results/summary.title
 #: didstacked/results/summary.title
@@ -983,6 +1104,14 @@ msgstr "总体ATT"
 #: didcompare/results/forest.title
 msgid "Overall ATT by estimator"
 msgstr "各估计量的总体ATT"
+
+#: dcdh/results/info.title
+msgid "Panel"
+msgstr "面板"
+
+#: didsetup/results/info.title
+msgid "Panel check"
+msgstr "面板"
 
 #: didsetup/results/checks.title
 msgid "Panel checks"
@@ -1001,6 +1130,7 @@ msgstr "DiD面板诊断"
 #: didbjs/results/info.title
 #: didcompare/results/info.title
 #: didcs/results/info.title
+#: didetwfe/results/info.title
 #: didgardner/results/info.title
 #: didiag/results/info.title
 #: didsa/results/info.title
@@ -1016,6 +1146,7 @@ msgstr "参数"
 
 #: didcompare/results/calTab.columns.title
 #: didcs/results/calTab.columns.title
+#: didetwfe/results/calTab.columns.title
 msgid "Period"
 msgstr "时期"
 
@@ -1024,11 +1155,17 @@ msgstr "时期"
 msgid "Period (two values)"
 msgstr "时期(两个取值)"
 
+#: dcdh/results/effects.columns.title
+msgid "Periods from the switch"
+msgstr "距切换的期数"
+
+#: dcdh/options/plotPalette.title
 #: dddcompare/options/plotPalette.title
 #: did22/options/plotPalette.title
 #: didbjs/options/plotPalette.title
 #: didcompare/options/plotPalette.title
 #: didcs/options/plotPalette.title
+#: didetwfe/options/plotPalette.title
 #: didgardner/options/plotPalette.title
 #: didiag/options/plotPalette.title
 #: didsa/options/plotPalette.title
@@ -1039,13 +1176,15 @@ msgstr "时期(两个取值)"
 msgid "Plot colors"
 msgstr "图的颜色"
 
+#: dcdh/ui[2].label
 #: dddcompare/ui[6].label
 #: did22/ui[3].label
 #: didbjs/ui[4].label
 #: didcompare/ui[6].label
 #: didcs/ui[5].label
+#: didetwfe/ui[5].label
 #: didgardner/ui[4].label
-#: didiag/ui[5].label
+#: didiag/ui[6].label
 #: didsa/ui[4].label
 #: didsetup/ui[2].label
 #: didstacked/ui[4].label
@@ -1054,13 +1193,29 @@ msgstr "图的颜色"
 msgid "Plot style"
 msgstr "图的样式"
 
+#: didetwfe/options/etFamily/poisson.title
+msgid "Poisson (counts, non-negative outcomes)"
+msgstr "泊松（计数、非负结果变量）"
+
 #: didsetup/results/cohorts.columns.title
 msgid "Post-treatment periods"
 msgstr "处理后时期数"
 
+#: didiag/results/ptTable.title
+msgid "Power of the pre-trend test"
+msgstr "事前趋势检验的功效"
+
+#: didiag/options/ptpower.title
+msgid "Power of the pre-trend test (Roth 2022)"
+msgstr "事前趋势检验的功效"
+
 #: didsetup/results/cohorts.columns.title
 msgid "Pre-treatment periods"
 msgstr "处理前时期数"
+
+#: didiag/ui[4].label
+msgid "Pre-trend power"
+msgstr "事前趋势的功效"
 
 #: didcompare/options/seed.title
 #: didcs/options/seed.title
@@ -1074,6 +1229,7 @@ msgstr "回归DiD(OLS)"
 #: didbjs/results/code.title
 #: didcompare/results/code.title
 #: didcs/results/code.title
+#: didetwfe/results/code.title
 #: didgardner/results/code.title
 #: didsa/results/code.title
 #: didstacked/results/code.title
@@ -1113,6 +1269,10 @@ msgstr "抽样权重(可选)"
 #: didcs/results/dynamic.columns.title
 #: didcs/results/groupTab.columns.title
 #: didcs/results/calTab.columns.title
+#: didetwfe/results/summary.columns.title
+#: didetwfe/results/dynamic.columns.title
+#: didetwfe/results/groupTab.columns.title
+#: didetwfe/results/calTab.columns.title
 #: didgardner/results/summary.columns.title
 #: didgardner/results/dynamic.columns.title
 #: didsa/results/summary.columns.title
@@ -1135,6 +1295,7 @@ msgid "Sensitivity of the effect to violations of parallel trends"
 msgstr "效应对平行趋势偏离的敏感性"
 
 #: didcs/ui[2].label
+#: didetwfe/ui[2].label
 msgid "Settings"
 msgstr "设置"
 
@@ -1142,6 +1303,7 @@ msgstr "设置"
 #: didbjs/options/plotCI/ribbon.title
 #: didcompare/options/plotCI/ribbon.title
 #: didcs/options/plotCI/ribbon.title
+#: didetwfe/options/plotCI/ribbon.title
 #: didgardner/options/plotCI/ribbon.title
 #: didsa/options/plotCI/ribbon.title
 #: didstacked/options/plotCI/ribbon.title
@@ -1157,6 +1319,7 @@ msgstr "个体占比"
 #: didbjs/options/plotCI.title
 #: didcompare/options/plotCI.title
 #: didcs/options/plotCI.title
+#: didetwfe/options/plotCI.title
 #: didgardner/options/plotCI.title
 #: didsa/options/plotCI.title
 #: didstacked/options/plotCI.title
@@ -1167,6 +1330,7 @@ msgstr "置信区间的显示方式"
 #: didbjs/options/showCode.title
 #: didcompare/options/showCode.title
 #: didcs/options/showCode.title
+#: didetwfe/options/showCode.title
 #: didgardner/options/showCode.title
 #: didsa/options/showCode.title
 #: didstacked/options/showCode.title
@@ -1212,38 +1376,29 @@ msgstr "堆叠DiD"
 
 #: package/analyses/didstacked.description
 #: didstacked/options.description.main
-msgid ""
-"Stacked difference-in-differences: one sub-experiment per treatment cohort "
-"with clean controls, stacked with unit-by-experiment and "
-"period-by-experiment fixed effects."
-msgstr ""
+msgid "Stacked difference-in-differences: one sub-experiment per treatment cohort with clean controls, stacked with unit-by-experiment and period-by-experiment fixed effects."
+msgstr "堆叠双重差分：每个处理队列构成一个子实验，配以干净的对照，再堆叠起来；使用个体×子实验和时期×子实验的固定效应。"
 
 #: didsetup/results/checks.columns.title
 msgid "Status"
 msgstr "状态"
 
-#: package/analyses/didsa.title
-#: package/analyses/didsa.menuTitle
-#: didcompare/options/sa.title
-#: didiag/options/honestBase/sa.title
-#: didsa/options.title
-#: didsa/options.menuTitle
-#: didsa/ui.title
-#: didsa/results.title
-msgid "Sun & Abraham"
-msgstr "Sun & Abraham"
+#: dcdh/results/effects.columns.title
+#: didiag/results/ptPost.columns.title
+msgid "Std. error"
+msgstr "标准误"
 
 #: package/analyses/didsa.description
 #: didsa/options.description.main
-msgid ""
-"Sun and Abraham interaction-weighted estimator with cohort-by-event-time "
-"effects and never-treated controls, with overall and event-study effects."
-msgstr ""
+msgid "Sun and Abraham interaction-weighted estimator with cohort-by-event-time effects and never-treated controls, with overall and event-study effects."
+msgstr "Sun and Abraham 交互加权估计量：含队列×事件时间的效应，以从未被处理的个体为对照，给出总体效应和事件研究效应。"
 
-#: didcompare/results/dynamic.columns.superTitle
-msgid "Sun-Abraham"
-msgstr "Sun-Abraham"
+#: dcdh/results/effects.columns.title
+msgid "Switchers"
+msgstr "切换者数"
 
+#: dcdh/options/time.title
+#: dcdh/ui[0][2].label
 #: dddcompare/options/time.title
 #: dddcompare/ui[0][2].label
 #: didbjs/options/time.title
@@ -1252,6 +1407,8 @@ msgstr "Sun-Abraham"
 #: didcompare/ui[0][2].label
 #: didcs/options/time.title
 #: didcs/ui[0][2].label
+#: didetwfe/options/time.title
+#: didetwfe/ui[0][2].label
 #: didgardner/options/time.title
 #: didgardner/ui[0][2].label
 #: didiag/options/time.title
@@ -1282,6 +1439,11 @@ msgstr "处理组(0/1)"
 msgid "Treated obs."
 msgstr "受处理观测数"
 
+#: dcdh/options/treat.title
+#: dcdh/ui[0][3].label
+msgid "Treatment (0/1)"
+msgstr "处理（0/1）"
+
 #: didiag/results/weights.columns.title
 msgid "Treatment cohort"
 msgstr "处理队列"
@@ -1293,6 +1455,7 @@ msgstr "处理队列"
 #: didbjs/options/treatType/indicator.title
 #: didcompare/options/treatType/indicator.title
 #: didcs/options/treatType/indicator.title
+#: didetwfe/options/treatType/indicator.title
 #: didgardner/options/treatType/indicator.title
 #: didiag/options/treatType/indicator.title
 #: didsa/options/treatType/indicator.title
@@ -1306,12 +1469,19 @@ msgstr "处理指示变量 D(0/1)"
 msgid "Treatment status by unit and period"
 msgstr "分个体与时期的处理状态"
 
+#: package/analyses/dcdh.menuTitle
+#: dcdh/options.menuTitle
+msgid "Treatment Switching On and Off"
+msgstr "处理的开启与关闭"
+
 #: didbjs/options/treat.title
 #: didbjs/ui[0][3].label
 #: didcompare/options/treat.title
 #: didcompare/ui[0][3].label
 #: didcs/options/treat.title
 #: didcs/ui[0][3].label
+#: didetwfe/options/treat.title
+#: didetwfe/ui[0][3].label
 #: didgardner/options/treat.title
 #: didgardner/ui[0][3].label
 #: didiag/options/treat.title
@@ -1330,6 +1500,7 @@ msgstr "处理变量"
 #: didbjs/options/treatType.title
 #: didcompare/options/treatType.title
 #: didcs/options/treatType.title
+#: didetwfe/options/treatType.title
 #: didgardner/options/treatType.title
 #: didiag/options/treatType.title
 #: didsa/options/treatType.title
@@ -1354,23 +1525,13 @@ msgstr "三重差分(DDD)"
 
 #: package/analyses/dddcompare.description
 #: dddcompare/options.description.main
-msgid ""
-"Triple differences with an eligibility variable, shown next to "
-"difference-in-differences on eligible-only and ineligible-only units."
-msgstr ""
-
-#: didcompare/results/dynamic.columns.superTitle
-msgid "TWFE"
-msgstr "TWFE"
+msgid "Triple differences with an eligibility variable, shown next to difference-in-differences on eligible-only and ineligible-only units."
+msgstr "使用资格变量的三重差分，并与仅符合条件者、仅不符合条件者的 DiD 并列给出。"
 
 #: didiag/options/weights.title
 #: didiag/results/weights.title
 msgid "TWFE weights on treated observations"
 msgstr "受处理观测的TWFE权重"
-
-#: didcompare/options/twfe.title
-msgid "Two-way fixed effects (TWFE)"
-msgstr "双向固定效应(TWFE)"
 
 #: package/analyses/didtwfe.title
 #: package/analyses/didtwfe.menuTitle
@@ -1381,13 +1542,14 @@ msgstr "双向固定效应(TWFE)"
 msgid "Two-Way Fixed Effects (TWFE)"
 msgstr "双向固定效应(TWFE)"
 
+#: didcompare/options/twfe.title
+msgid "Two-way fixed effects (TWFE)"
+msgstr "双向固定效应(TWFE)"
+
 #: package/analyses/didtwfe.description
 #: didtwfe/options.description.main
-msgid ""
-"Two-way fixed effects regression of the outcome on the treatment indicator "
-"with unit and period fixed effects, static and event study, with a warning "
-"that TWFE can be biased under staggered adoption."
-msgstr ""
+msgid "Two-way fixed effects regression of the outcome on the treatment indicator with unit and period fixed effects, static and event study, with a warning that TWFE can be biased under staggered adoption."
+msgstr "把结果变量对处理指示变量及个体和时期固定效应做回归的双向固定效应回归，含静态版本和事件研究版本，并提示在交错处理下 TWFE 可能有偏。"
 
 #: dddcompare/options/id.title
 #: dddcompare/ui[0][1].label
@@ -1397,6 +1559,8 @@ msgstr ""
 #: didcompare/ui[0][1].label
 #: didcs/options/id.title
 #: didcs/ui[0][1].label
+#: didetwfe/options/id.title
+#: didetwfe/ui[0][1].label
 #: didgardner/options/id.title
 #: didgardner/ui[0][1].label
 #: didiag/options/id.title
@@ -1434,6 +1598,10 @@ msgstr "个体数"
 #: didcs/results/dynamic.columns.title
 #: didcs/results/groupTab.columns.title
 #: didcs/results/calTab.columns.title
+#: didetwfe/results/summary.columns.title
+#: didetwfe/results/dynamic.columns.title
+#: didetwfe/results/groupTab.columns.title
+#: didetwfe/results/calTab.columns.title
 #: didgardner/results/summary.columns.title
 #: didgardner/results/dynamic.columns.title
 #: didiag/results/honest.columns.title
@@ -1446,6 +1614,10 @@ msgstr "个体数"
 #: dosedid/results/summary.columns.title
 msgid "Upper"
 msgstr "上限"
+
+#: didiag/results/ptPost.title
+msgid "Violation of parallel trends that the test misses (bias it would put in the post-treatment effects)"
+msgstr "检验会漏掉的平行趋势偏离（它会给处理后的效应带来的偏差）"
 
 #: didiag/results/pretest.columns.title
 msgid "Wald chi-square"
@@ -1462,3 +1634,1893 @@ msgstr "各估计量所估计的对象"
 #: didsetup/results/notes.title
 msgid "What to look for"
 msgstr "需要关注的要点"
+
+#: package/analyses/didetwfe.description
+#: didetwfe/options.description.main
+msgid "Wooldridge's extended two-way fixed effects: cohort-by-period treatment effects with covariates interacted with cohort, for linear, Poisson and logit models, aggregated to an overall effect, an event study and effects by cohort and calendar time."
+msgstr "Wooldridge 的扩展双向固定效应：估计分队列×时期的处理效应，协变量与队列交互；适用于线性、泊松和 logit 模型，并汇总为总体效应、事件研究以及按队列和日历时间的效应。"
+
+#: R code
+msgid "The period variable must have exactly two values (before and after); it has %d."
+msgstr "时期变量必须恰好有两个取值（之前和之后），而现在有 %d 个。"
+
+#: R code
+msgid "The outcome variable must be numeric: %s values such as '%s' are not numbers."
+msgstr "结果变量必须是数值型：有 %s 个取值（例如“%s”）不是数字。"
+
+#: R code
+msgid "The treated-group variable must be numeric 0/1: %s values such as '%s' are not numbers. Recode it to 0 and 1."
+msgstr "处理组变量必须是数值型 0/1：有 %s 个取值（例如“%s”）不是数字。请重新编码为 0 和 1。"
+
+#: R code
+msgid "The group variable must contain only 0 (comparison group) and 1 (treated group)."
+msgstr "组变量只能包含 0（比较组）和 1（处理组）。"
+
+#: R code
+msgid "Some units have more than one row in the same period."
+msgstr "有些个体在同一时期有多于一行。"
+
+#: R code
+msgid "With a unit ID every unit must be observed in both periods (balanced two-period panel). Remove the unit ID to treat the data as repeated cross-sections."
+msgstr "有个体 ID 时，每个个体都必须在两个时期都被观测到（平衡的两期面板）。去掉个体 ID，就会把数据当作重复横截面处理。"
+
+#: R code
+msgid "The group variable must be constant within each unit."
+msgstr "组变量在每个个体内部必须保持不变。"
+
+#: R code
+msgid "Each combination of group and period needs at least one observation."
+msgstr "每个组与时期的组合至少需要一个观测。"
+
+#: R code
+msgid "Too few complete observations."
+msgstr "完整的观测太少。"
+
+#: R code
+msgid "The treatment must be binary (0/1)."
+msgstr "处理必须是二元的（0/1）。"
+
+#: R code
+msgid "Each group may appear only once per period."
+msgstr "每个组在每个时期只能出现一次。"
+
+#: R code
+msgid "No group changes its treatment, so no effect can be estimated."
+msgstr "没有任何组改变其处理状态，因此无法估计效应。"
+
+#: R code
+msgid "Effect_%d"
+msgstr "效应_%d"
+
+#: R code
+msgid "Placebo_%d"
+msgstr "安慰剂_%d"
+
+#: R code
+msgid "No never-treated groups: choose 'Not yet treated' as control group."
+msgstr "没有从未被处理的组：请把对照组选为“尚未被处理”。"
+
+#: R code
+msgid "The Goodman-Bacon decomposition requires a balanced panel."
+msgstr "Goodman-Bacon 分解需要平衡面板。"
+
+#: R code
+msgid "No pre-treatment periods in the event window."
+msgstr "事件窗口中没有处理前的时期。"
+
+#: R code
+msgid "No never-treated units: choose 'Not yet treated' as control group."
+msgstr "没有从未被处理的个体：请把对照组选为“尚未被处理”。"
+
+#: R code
+msgid "The pre-test is not available (no pre-treatment group-time effects)."
+msgstr "无法进行事前检验（没有处理前的组-时期效应）。"
+
+#: R code
+msgid "Tests all pre-treatment ATT(g,t) jointly"
+msgstr "对处理前所有 ATT(g,t) 做联合检验"
+
+#: R code
+msgid "HonestDiD needs at least one pre-treatment period besides e = -1 (widen the event window)."
+msgstr "HonestDiD 除了 e = -1 之外，至少还需要一个处理前的时期（请放宽事件窗口）。"
+
+#: R code
+msgid "HonestDiD needs at least one post-treatment period."
+msgstr "HonestDiD 至少需要一个处理后的时期。"
+
+#: R code
+msgid "HonestDiD needs consecutive pre- and post-treatment event times; some are missing in the window."
+msgstr "HonestDiD 需要连续的处理前后事件时间，而窗口中缺了一些。"
+
+#: R code
+msgid "Incompatible dimensions between X and Y"
+msgstr "X 与 Y 的维数不一致"
+
+#: R code
+msgid "Corrected Clustered (%s)"
+msgstr "校正后的聚类（%s）"
+
+#: R code
+msgid "Never + not-yet treated (implicit weights)"
+msgstr "从未被处理 + 尚未被处理（隐含权重）"
+
+#: R code
+msgid "Sun-Abraham in this module needs a never-treated group."
+msgstr "本模块中的 Sun-Abraham 需要从未被处理的组。"
+
+#: R code
+msgid "Could not identify cohort-by-event-time coefficients."
+msgstr "无法识别队列×事件时间的系数。"
+
+#: R code
+msgid "; bootstrap SE ("
+msgstr "；自助法标准误（"
+
+#: R code
+msgid " draws)"
+msgstr " 次抽样）"
+
+#: R code
+msgid "; %d units with missing periods set aside"
+msgstr "；已搁置有缺失时期的 %d 个个体"
+
+#: R code
+msgid "didimputation has no sampling weights, so Borusyak-Jaravel-Spiess is skipped when a weight variable is used."
+msgstr "didimputation 不支持抽样权重，因此使用权重变量时会跳过 Borusyak-Jaravel-Spiess。"
+
+#: R code
+msgid "Untreated observations (imputed counterfactual)"
+msgstr "未处理的观测（插补的反事实）"
+
+#: R code
+msgid "No cohort has clean controls inside the event window."
+msgstr "在事件窗口内，没有任何队列拥有干净的对照。"
+
+#: R code
+msgid "Clean controls per cohort (%d sub-experiments)"
+msgstr "各队列的干净对照（%d 个子实验）"
+
+#: R code
+msgid "The Poisson model needs a non-negative outcome."
+msgstr "泊松模型需要非负的结果变量。"
+
+#: R code
+msgid "The logit model needs an outcome that takes only the values 0 and 1."
+msgstr "logit 模型需要只取 0 和 1 的结果变量。"
+
+#: R code
+msgid "There are no treated cohorts."
+msgstr "没有被处理的队列。"
+
+#: R code
+msgid "There are no treated cohort-by-period cells to estimate."
+msgstr "没有可供估计的、被处理的队列×时期单元格。"
+
+#: R code
+msgid "Never-treated units"
+msgstr "从未被处理的个体"
+
+#: R code
+msgid "Not-yet-treated and never-treated units"
+msgstr "尚未被处理和从未被处理的个体"
+
+#: R code
+msgid "Field"
+msgstr "字段"
+
+#: R code
+msgid "Set to"
+msgstr "设置为"
+
+#: R code
+msgid "<h4>Data layout</h4><p>One row per unit and period. Illustrative example:</p>"
+msgstr "<h4>数据格式</h4><p>每个个体、每个时期一行。示例：</p>"
+
+#: R code
+msgid "<li>Long panel: every unit appears once per period. Rows with a missing value in a variable used are dropped (the panel summary says how many). Units already treated in the first period are dropped because they have no pre-period.</li>"
+msgstr "<li>长面板：每个个体在每个时期出现一次。所用变量中有缺失值的行会被剔除（面板摘要会说明数量）。在第一个时期就已被处理的个体因没有事前时期而被剔除。</li>"
+
+#: R code
+msgid "<li><b>Treatment variable</b>: a 0/1 indicator that turns on at the treatment date and never turns off, or the first treated period (0 or missing = never treated). Pick which under <i>Treatment variable is</i>.</li>"
+msgstr "<li><b>处理变量</b>：在处理时点开启且不再关闭的 0/1 指示变量，或首次被处理的时期（0 或缺失 = 从未被处理）。用 <i>处理变量类型</i> 选择是哪一种。</li>"
+
+#: R code
+msgid "<li><b>Variable types in jamovi</b>: outcome Continuous; unit ID of type ID (or Nominal); time period Continuous with whole-number values (a year or a period number); treatment Continuous or Ordinal; covariates Continuous; cluster variable ID or Nominal; sampling weights Continuous and positive.</li>"
+msgstr "<li><b>jamovi 中的变量类型</b>：结果变量为连续；个体 ID 为 ID（或名义）；时期为取整数值的连续（年份或期数）；处理为连续或有序；协变量为连续；聚类变量为 ID 或名义；抽样权重为连续且为正。</li>"
+
+#: R code
+msgid "<li>The cluster variable and the weights must be constant within a unit. Without a cluster variable, standard errors are clustered by unit.</li>"
+msgstr "<li>聚类变量和权重在个体内部必须保持不变。没有聚类变量时，标准误按个体聚类。</li>"
+
+#: R code
+msgid ": data and setup</h3><p>"
+msgstr "：数据与设置</h3><p>"
+
+#: R code
+msgid "<h4>Sample data 1: simulated staggered adoption</h4>"
+msgstr "<h4>示例数据 1：模拟的交错处理</h4>"
+
+#: R code
+msgid "A 0/1 indicator"
+msgstr "0/1 指示变量"
+
+#: R code
+msgid "<p>600 units, 12 periods, three cohorts (treated from period 5, 7 and 9) and 149 never-treated units. "
+msgstr "<p>600 个个体，12 个时期，三个队列（分别从第 5、7、9 期开始被处理）和 149 个从未被处理的个体。"
+
+#: R code
+msgid "<h4>Sample data 2: minimum wage and teen employment</h4>"
+msgstr "<h4>示例数据 2：最低工资与青少年就业</h4>"
+
+#: R code
+msgid "lpop (optional)"
+msgstr "lpop（可选）"
+
+#: R code
+msgid "<p>500 counties, 2003 to 2007, cohorts 2004, 2006 and 2007. The 2004 to 2007 range gives a short event window: use Event window from -3 to 3.</p>"
+msgstr "<p>500 个县，2003 至 2007 年，队列为 2004、2006 和 2007 年。2004 至 2007 年的范围使事件窗口较短：请把事件窗口设为 -3 到 3。</p>"
+
+#: R code
+msgid "<h4>Sample data 3: Castle Doctrine laws and homicide</h4>"
+msgstr "<h4>示例数据 3：城堡法与凶杀案</h4>"
+
+#: R code
+msgid "pop2000 (optional)"
+msgstr "pop2000（可选）"
+
+#: R code
+msgid "<p>50 states, 2000 to 2010; cohorts 2005 to 2009 have only a few states each.</p>"
+msgstr "<p>50 个州，2000 至 2010 年；2005 至 2009 年的各队列只有少数几个州。</p>"
+
+#: R code
+msgid "<h3>Panel Structure Check: data and setup</h3>"
+msgstr "<h3>面板结构检查：数据与设置</h3>"
+
+#: R code
+msgid "<p>Run this first. It reports whether the panel can be used by the estimators and what they will do with it.</p>"
+msgstr "<p>请先运行这个分析。它会报告估计量能否使用该面板，以及它们会如何处理。</p>"
+
+#: R code
+msgid "<h4>Sample data</h4>"
+msgstr "<h4>示例数据</h4>"
+
+#: R code
+msgid "<p>Expected: 7200 usable rows, 600 units, 12 periods; balanced panel; treatment never turns off; 149 never-treated units (25%); staggered adoption in 3 cohorts (5, 7, 9) and all checks OK. With <i>Castle Doctrine laws and homicide</i> (unit state, time year, treatment post) the cohort table shows the few-units-per-cohort warning.</p>"
+msgstr "<p>预期结果：7200 个可用行，600 个个体，12 个时期；平衡面板；处理不会关闭；149 个从未被处理的个体（25%）；3 个队列（5、7、9）的交错处理，所有检查均为 OK。使用 <i>Castle Doctrine laws and homicide</i>（个体 state，时间 year，处理 post）时，队列表会显示每个队列个体很少的警告。</p>"
+
+#: R code
+msgid "<li>The outcome is optional; with it the check also looks for missing and constant outcomes.</li>"
+msgstr "<li>结果变量是可选的；指定后，检查还会查找缺失和恒定的结果变量。</li>"
+
+#: R code
+msgid "<h3>Classic DiD (2x2): data and setup</h3>"
+msgstr "<h3>经典 DiD（2x2）：数据与设置</h3>"
+
+#: R code
+msgid "<p>One treated group, one comparison group, two periods. Gives regression DiD and the Sant'Anna-Zhao estimators in one table.</p>"
+msgstr "<p>一个处理组、一个比较组、两个时期。在一张表中给出回归 DiD 和 Sant'Anna-Zhao 估计量。</p>"
+
+#: R code
+msgid "<h4>Sample data: simulated two-period DiD</h4>"
+msgstr "<h4>示例数据：模拟的两期 DiD</h4>"
+
+#: R code
+msgid "id (optional)"
+msgstr "id（可选）"
+
+#: R code
+msgid "<p>Expected with covariate x: regression DiD 1.82, doubly robust (improved) 1.48, inverse probability weighting 1.50, outcome regression 1.47. The regression DiD is larger because it ignores the covariate imbalance between the groups.</p>"
+msgstr "<p>使用协变量 x 时的预期结果：回归 DiD 1.82，双重稳健（改进版）1.48，逆概率加权 1.50，结果回归 1.47。回归 DiD 偏大，是因为它忽略了两组之间协变量的失衡。</p>"
+
+#: R code
+msgid "<li>The treated-group variable is 0/1 and constant within a unit: 1 = the group that receives the treatment.</li>"
+msgstr "<li>处理组变量取 0/1，在个体内部保持不变：1 = 接受处理的组。</li>"
+
+#: R code
+msgid "<li>Exactly two period values are used (before and after). Without a unit ID, the data are treated as repeated cross-sections.</li>"
+msgstr "<li>恰好使用两个时期的取值（之前和之后）。没有个体 ID 时，数据按重复横截面处理。</li>"
+
+#: R code
+msgid "<li><b>Variable types in jamovi</b>: outcome and covariates Continuous; treated group and period Nominal or Ordinal; unit ID ID or Nominal.</li>"
+msgstr "<li><b>jamovi 中的变量类型</b>：结果变量和协变量为连续；处理组和时期为名义或有序；个体 ID 为 ID 或名义。</li>"
+
+#: R code
+msgid "Runs up to six estimators on the same panel and puts their overall effects and event studies side by side."
+msgstr "在同一个面板上最多运行六个估计量，并把它们的总体效应与事件研究并列呈现。"
+
+#: R code
+msgid "Expected overall ATT: TWFE 1.44, Callaway-Sant'Anna 1.64, Sun-Abraham 1.64, Borusyak-Jaravel-Spiess 1.61, Gardner 1.61, stacked 1.56. TWFE is lower because it uses already-treated units as controls while effects grow over time."
+msgstr "预期的总体 ATT：TWFE 1.44，Callaway-Sant'Anna 1.64，Sun-Abraham 1.64，Borusyak-Jaravel-Spiess 1.61，Gardner 1.61，堆叠 1.56。TWFE 偏低，是因为在效应随时间增大时，它把已被处理的个体当作了对照。"
+
+#: R code
+msgid "<p>Expected with covariate lpop, treatment as first treated period: Callaway-Sant'Anna about -0.042 (se 0.012). With the castle data TWFE gives 0.08 and Callaway-Sant'Anna 0.11.</p>"
+msgstr "<p>使用协变量 lpop、处理取首次被处理的时期时的预期结果：Callaway-Sant'Anna 约为 -0.042（标准误 0.012）。用 castle 数据时，TWFE 为 0.08，Callaway-Sant'Anna 为 0.11。</p>"
+
+#: R code
+msgid "The conventional regression with unit and period fixed effects, with an event-study version."
+msgstr "含个体和时期固定效应的传统回归，并有事件研究版本。"
+
+#: R code
+msgid "Expected: overall ATT 1.44 (se 0.034). For comparison the robust estimators give about 1.6."
+msgstr "预期结果：总体 ATT 1.44（标准误 0.034）。作为比较，稳健估计量约为 1.6。"
+
+#: R code
+msgid "<p>Expected for the TWFE overall ATT without covariates: about -0.037.</p>"
+msgstr "<p>不含协变量时 TWFE 总体 ATT 的预期结果：约 -0.037。</p>"
+
+#: R code
+msgid "Group-time effects ATT(g,t) aggregated to an overall effect and an event study."
+msgstr "把组-时期效应 ATT(g,t) 汇总为总体效应和事件研究。"
+
+#: R code
+msgid "Expected (never-treated controls, no covariates): overall ATT 1.64 (se 0.051)."
+msgstr "预期结果（以从未被处理的个体为对照，无协变量）：总体 ATT 1.64（标准误 0.051）。"
+
+#: R code
+msgid "<p>Expected with covariate lpop and the doubly robust method: overall ATT about -0.042 (se 0.012).</p>"
+msgstr "<p>使用协变量 lpop 和双重稳健方法时的预期结果：总体 ATT 约为 -0.042（标准误 0.012）。</p>"
+
+#: R code
+msgid "Interaction-weighted estimator with cohort-by-event-time effects; never-treated units are the controls."
+msgstr "含队列×事件时间效应的交互加权估计量；以从未被处理的个体为对照。"
+
+#: R code
+msgid "Expected: overall ATT 1.64 (se 0.038)."
+msgstr "预期结果：总体 ATT 1.64（标准误 0.038）。"
+
+#: R code
+msgid "<p>Sun and Abraham needs never-treated units; the panel check tells you whether there are any.</p>"
+msgstr "<p>Sun and Abraham 需要从未被处理的个体；面板检查会告诉您有没有这样的个体。</p>"
+
+#: R code
+msgid "Imputes each treated observation's untreated outcome from a model fitted on untreated observations only."
+msgstr "用只在未处理观测上拟合的模型，为每个被处理的观测插补其未被处理时的结果。"
+
+#: R code
+msgid "Expected: overall ATT 1.61 (se 0.024)."
+msgstr "预期结果：总体 ATT 1.61（标准误 0.024）。"
+
+#: R code
+msgid "<p>This analysis has no sampling-weights field because the underlying package does not support weights.</p>"
+msgstr "<p>本分析没有抽样权重字段，因为底层的包不支持权重。</p>"
+
+#: R code
+msgid "Two-stage imputation estimator; point estimates equal the imputation estimator."
+msgstr "两阶段插补估计量；点估计与插补估计量相同。"
+
+#: R code
+msgid "Expected: overall ATT 1.61 (se 0.040); the same estimate as Borusyak-Jaravel-Spiess with a different standard error."
+msgstr "预期结果：总体 ATT 1.61（标准误 0.040）；估计值与 Borusyak-Jaravel-Spiess 相同，标准误不同。"
+
+#: R code
+msgid "Cohort-by-period treatment effects in a regression with cohort and period effects, with covariates, for linear, Poisson (counts) and logit (0/1) outcomes."
+msgstr "在含队列和时期效应的回归中估计分队列×时期的处理效应，可含协变量，适用于线性、泊松（计数）和 logit（0/1）结果变量。"
+
+#: R code
+msgid "Expected (linear model, not-yet-treated controls): overall ATT 1.61 (se 0.024), the same as the imputation estimators; with never-treated controls 1.64 (se 0.038) and pre-treatment effects -0.066 and -0.044 at e = -3 and -2."
+msgstr "预期结果（线性模型，以尚未被处理的个体为对照）：总体 ATT 1.61（标准误 0.024），与插补估计量相同；以从未被处理的个体为对照时为 1.64（标准误 0.038），e = -3 和 -2 时处理前的效应为 -0.066 和 -0.044。"
+
+#: R code
+msgid "<p>With covariate lpop and the linear model: overall ATT -0.051 (se 0.012), effects -0.033 at e = 0, -0.057 at e = 1 and -0.138 at e = 2.</p>"
+msgstr "<p>使用协变量 lpop 和线性模型时：总体 ATT 为 -0.051（标准误 0.012），e = 0 时效应为 -0.033，e = 1 时为 -0.057，e = 2 时为 -0.138。</p>"
+
+#: R code
+msgid "<h4>Sample data 4: counts</h4>"
+msgstr "<h4>示例数据 4：计数</h4>"
+
+#: R code
+msgid "Poisson"
+msgstr "泊松"
+
+#: R code
+msgid "<p>600 units, 8 periods, cohorts 4, 5 and 6 and never-treated units, counts averaging 4.3. Expected (Poisson, not-yet-treated controls, Event window from -3 to 4): overall effect 2.60 additional events (se 0.144), by event time 1.76 (e = 0), 2.22 (e = 1), 2.78 (e = 2); by cohort 2.86 (cohort 4), 2.54 (5), 2.14 (6). With never-treated controls: overall 2.51 (se 0.184) and pre-treatment effects -0.124 (e = -3) and 0.062 (e = -2), close to zero. With the linear model the overall effect is 2.72 (se 0.130).</p>"
+msgstr "<p>600 个个体，8 个时期，队列 4、5、6 以及从未被处理的个体，计数平均为 4.3。预期结果（泊松，以尚未被处理的个体为对照，事件窗口 -3 到 4）：总体效应为额外 2.60 次事件（标准误 0.144），按事件时间为 1.76（e = 0）、2.22（e = 1）、2.78（e = 2），按队列为 2.86（队列 4）、2.54（5）、2.14（6）。以从未被处理的个体为对照时：总体为 2.51（标准误 0.184），处理前的效应为 -0.124（e = -3）和 0.062（e = -2），接近于零。用线性模型时，总体效应为 2.72（标准误 0.130）。</p>"
+
+#: R code
+msgid "One sub-experiment per cohort with clean controls, stacked and estimated with sub-experiment fixed effects."
+msgstr "每个队列配以干净的对照构成一个子实验，堆叠后用子实验固定效应估计。"
+
+#: R code
+msgid "Expected: overall ATT 1.56 (se 0.029); 3 sub-experiments, 7795 stacked observations."
+msgstr "预期结果：总体 ATT 1.56（标准误 0.029）；3 个子实验，7795 个堆叠观测。"
+
+#: R code
+msgid "<h3>Bacon, Pre-trend and HonestDiD: data and setup</h3>"
+msgstr "<h3>DiD 诊断与敏感性分析：数据与设置</h3>"
+
+#: R code
+msgid "<p>Diagnoses how much to trust the TWFE estimate and how robust the event study is to violations of parallel trends.</p>"
+msgstr "<p>诊断 TWFE 估计值有多可信，以及事件研究对平行趋势偏离有多稳健。</p>"
+
+#: R code
+msgid "ticked"
+msgstr "已勾选"
+
+#: R code
+msgid "<p>Expected: the Bacon decomposition reproduces the TWFE estimate 1.44 from nine 2x2 comparisons: treated vs untreated (weight 0.58, estimate 1.79), earlier vs later treated (0.21, 0.59) and later vs earlier treated (0.21, 1.33). Joint pre-trend tests: TWFE rejects (chi-squared 75.9, p &lt; .001), Sun-Abraham p = 0.36, Callaway-Sant'Anna p = 0.52. Tick <i>HonestDiD sensitivity analysis</i> only when you need it: it is slow.</p>"
+msgstr "<p>预期结果：Bacon 分解由九个 2x2 比较复现出 TWFE 估计值 1.44：被处理对未处理（权重 0.58，估计值 1.79），较早被处理对较晚被处理（0.21，0.59），较晚被处理对较早被处理（0.21，1.33）。联合事前趋势检验：TWFE 拒绝（卡方 75.9，p &lt; .001），Sun-Abraham p = 0.36，Callaway-Sant'Anna p = 0.52。<i>HonestDiD 敏感性分析</i>较慢，只在需要时才勾选。</p>"
+
+#: R code
+msgid "<p><b>Pre-trend power</b> (Roth 2022): tick it in the section <i>Pre-trend power</i> (event study Sun &amp; Abraham, hypothesized trend 0.1). Expected: largest |t| among the pre-treatment effects 1.598 (the test passes), joint Wald p 0.362, size 0.123 (with three pre-treatment effects a true-parallel-trends sample is rejected 12.3% of the time), power against a trend of 0.1 per period 1.000, and trends of 0.026 and 0.040 per period detected with 50% and 80% power. The estimated effects are 0.611 at e = 0 and 1.157 at e = 1, so the trends that the test could miss are small compared with them.</p>"
+msgstr "<p><b>事前趋势的功效</b>（Roth 2022）：在 <i>事前趋势的功效</i> 一节中勾选（事件研究选 Sun &amp; Abraham，假设的趋势为 0.1）。预期结果：处理前效应中最大的 |t| 为 1.598（检验通过），联合 Wald p 为 0.362，检验水平（size）为 0.123（有三个处理前效应时，平行趋势成立的样本也会有 12.3% 的概率被拒绝），对每期 0.1 的趋势的功效为 1.000，每期 0.026 和 0.040 的趋势分别以 50% 和 80% 的功效被检出。估计的效应在 e = 0 时为 0.611，e = 1 时为 1.157，因此检验可能漏掉的趋势与之相比很小。</p>"
+
+#: R code
+msgid "<li>The Goodman-Bacon decomposition needs a balanced panel and a treatment that does not turn off.</li>"
+msgstr "<li>Goodman-Bacon 分解需要平衡面板，以及不会关闭的处理。</li>"
+
+#: R code
+msgid "<h3>Continuous Treatment DiD: data and setup</h3>"
+msgstr "<h3>连续处理 DiD：数据与设置</h3>"
+
+#: R code
+msgid "<p>The treatment has an intensity (a dose). Estimates the dose-response ATT(d) and the marginal effect ACRT(d).</p>"
+msgstr "<p>处理有强度（剂量）。估计剂量反应 ATT(d) 和边际效应 ACRT(d)。</p>"
+
+#: R code
+msgid "<h4>Sample data: simulated continuous treatment</h4>"
+msgstr "<h4>示例数据：模拟的连续处理</h4>"
+
+#: R code
+msgid "<p>Expected with the default linear spline: average effect (ATT) 1.44 (se 0.043), average marginal effect of dose (ACRT) 3.10 (se 0.037).</p>"
+msgstr "<p>使用默认线性样条时的预期结果：平均效应（ATT）1.44（标准误 0.043），剂量的平均边际效应（ACRT）3.10（标准误 0.037）。</p>"
+
+#: R code
+msgid "<li><b>First treated period</b>: 0 = never treated. <b>Dose</b>: constant within a unit, positive for treated units and 0 for the untreated.</li>"
+msgstr "<li><b>首次被处理的时期</b>：0 = 从未被处理。<b>剂量</b>：在个体内部保持不变，被处理的个体为正，未处理的为 0。</li>"
+
+#: R code
+msgid "<li>The estimator needs units observed in every period; units with gaps are set aside and counted in the notes.</li>"
+msgstr "<li>该估计量需要在每个时期都被观测到的个体；有缺口的个体会被搁置，并在说明中计数。</li>"
+
+#: R code
+msgid "<li><b>Variable types in jamovi</b>: outcome and dose Continuous; unit ID ID; time period Continuous (whole numbers).</li>"
+msgstr "<li><b>jamovi 中的变量类型</b>：结果变量和剂量为连续；个体 ID 为 ID；时期为连续（整数）。</li>"
+
+#: R code
+msgid "<h3>Triple Differences (DDD): data and setup</h3>"
+msgstr "<h3>三重差分（DDD）：数据与设置</h3>"
+
+#: R code
+msgid "<p>Compares eligible with ineligible units, in treated versus untreated groups, to remove a shock that hits the whole treated group.</p>"
+msgstr "<p>在处理组和未处理组中，比较符合条件与不符合条件的个体，以消除影响整个处理组的冲击。</p>"
+
+#: R code
+msgid "<h4>Sample data: simulated triple differences</h4>"
+msgstr "<h4>示例数据：模拟的三重差分</h4>"
+
+#: R code
+msgid "<p>Expected: triple difference 1.51 (se 0.059); the DiD for eligible units alone is 2.32 and for ineligible units alone 0.80, so a group-wide shock of about 0.8 is removed.</p>"
+msgstr "<p>预期结果：三重差分 1.51（标准误 0.059）；仅符合条件的个体的 DiD 为 2.32，仅不符合条件的个体为 0.80，因此消除了约 0.8 的整组冲击。</p>"
+
+#: R code
+msgid "<li><b>First treated period</b> belongs to the group (0 = never-treated group); <b>Eligibility</b> is 0/1 within every group, constant within a unit.</li>"
+msgstr "<li><b>首次被处理的时期</b>属于组（0 = 从未被处理的组）；<b>资格</b>在每个组内取 0/1，并在个体内部保持不变。</li>"
+
+#: R code
+msgid "<li>Both eligible and ineligible units are needed in treated and in untreated groups.</li>"
+msgstr "<li>处理组和未处理组中都需要既有符合条件的个体，也有不符合条件的个体。</li>"
+
+#: R code
+msgid "<h3>Treatment Switching On and Off: data and setup</h3>"
+msgstr "<h3>处理的开启与关闭：数据与设置</h3>"
+
+#: R code
+msgid "<p>Dynamic effects of a binary treatment that can turn on and off again, with placebo tests (de Chaisemartin and D'Haultfoeuille, 2024). The other analyses need a treatment that never turns off.</p>"
+msgstr "<p>可以开启又关闭的二元处理的动态效应，附带安慰剂检验（de Chaisemartin and D'Haultfoeuille, 2024）。其他分析要求处理不会关闭。</p>"
+
+#: R code
+msgid "<h4>Sample data: simulated switching treatment</h4>"
+msgstr "<h4>示例数据：模拟的开关处理</h4>"
+
+#: R code
+msgid "<p>300 groups, 2001 to 2010. 218 groups switch the treatment on between 2004 and 2007 and about a third of them switch it off again two periods later; 82 never switch. The effect of the treatment is 2. Expected: effect 1 = 1.995 (s.e. 0.108), effect 2 = 1.891 (0.119), effect 3 = 1.168 (0.134), which falls because part of the switchers have left the treatment by then; placebos -0.096 (0.112) and 0.026 (0.113), joint placebo test p = 0.57.</p>"
+msgstr "<p>300 个组，2001 至 2010 年。218 个组在 2004 至 2007 年间开启处理，其中约三分之一在两期之后又关闭；82 个组从未切换。处理的效应为 2。预期结果：效应 1 = 1.995（标准误 0.108），效应 2 = 1.891（0.119），效应 3 = 1.168（0.134），它下降是因为到那时一部分切换者已经退出了处理；安慰剂为 -0.096（0.112）和 0.026（0.113），联合安慰剂检验 p = 0.57。</p>"
+
+#: R code
+msgid "<li>Long panel: one row per group and period. The treatment is 0/1 and <b>may switch on and off</b>; a nominal treatment with two values is read with the second value as treated.</li>"
+msgstr "<li>长面板：每个组、每个时期一行。处理为 0/1，<b>可以开启和关闭</b>；有两个取值的名义处理，以第二个取值为被处理。</li>"
+
+#: R code
+msgid "<li>Periods are whole numbers. Missing periods are allowed (groups are compared when observed); rows with missing values are dropped.</li>"
+msgstr "<li>时期为整数。允许缺失时期（在被观测到时对组进行比较）；有缺失值的行会被剔除。</li>"
+
+#: R code
+msgid "<li>Needed: groups that change the treatment, and comparison groups with the same starting treatment that have not changed it yet.</li>"
+msgstr "<li>需要：改变处理状态的组，以及起始处理状态相同、尚未改变处理状态的比较组。</li>"
+
+#: R code
+msgid "</p><p><i>Open the sample data from File &gt; Open &gt; Data Library &gt; Difference-in-Differences Family; the library lists each data set by the name shown below.</i></p>"
+msgstr "</p><p><i>示例数据请从 文件 &gt; 打开 &gt; 数据库 &gt; Difference-in-Differences Family 中打开；库中各数据集以下面所示的名称列出。</i></p>"
+
+#: R code
+msgid "<h2>Data</h2>"
+msgstr "<h2>数据</h2>"
+
+#: R code
+msgid "<p>The data must be a <b>long panel</b>: one row per unit and period. Rows with missing values in the variables used are dropped; units treated in the first period are dropped because they have no pre-period.</p><ul>"
+msgstr "<p>数据必须是<b>长面板</b>：每个个体、每个时期一行。所用变量中有缺失值的行会被剔除；在第一个时期就被处理的个体因没有事前时期而被剔除。</p><ul>"
+
+#: R code
+msgid "<li><b>Outcome</b>: numeric variable to analyse.</li>"
+msgstr "<li><b>结果变量</b>：要分析的数值型变量。</li>"
+
+#: R code
+msgid "<li><b>Unit ID</b>: identifier of the unit (for example county or state).</li>"
+msgstr "<li><b>个体 ID</b>：个体的标识（例如县或州）。</li>"
+
+#: R code
+msgid "<li><b>Time period</b>: whole-number period (year or period index).</li>"
+msgstr "<li><b>时期</b>：整数时期（年份或期数）。</li>"
+
+#: R code
+msgid "<li><b>Treatment variable</b>: a 0/1 indicator that switches on and stays on, or the first treated period (0 or missing = never treated). <b>Treatment variable is</b> tells the module which one you supplied.</li>"
+msgstr "<li><b>处理变量</b>：开启后一直保持开启的 0/1 指示变量，或首次被处理的时期（0 或缺失 = 从未被处理）。<b>处理变量类型</b>用来告诉模块您提供的是哪一种。</li>"
+
+#: R code
+msgid "<li><b>Covariates</b> (optional): variables that make the comparison more credible. How they enter depends on the estimator (see below).</li>"
+msgstr "<li><b>协变量</b>（可选）：使比较更可信的变量。它们如何进入取决于估计量（见下文）。</li>"
+
+#: R code
+msgid "<li><b>Cluster variable</b> (optional): standard errors are clustered on it; it must be constant within a unit. The default is the unit.</li>"
+msgstr "<li><b>聚类变量</b>（可选）：标准误按它聚类；它在个体内部必须保持不变。默认是个体。</li>"
+
+#: R code
+msgid "<li><b>Sampling weights</b> (optional): positive, constant within a unit.</li>"
+msgstr "<li><b>抽样权重</b>（可选）：为正，在个体内部保持不变。</li>"
+
+#: R code
+msgid "<h2>Event window and confidence level</h2><ul>"
+msgstr "<h2>事件窗口与置信水平</h2><ul>"
+
+#: R code
+msgid "<li><b>Event window, from / to</b>: the leads and lags shown in the dynamic table and the plot. Event time e = 0 is the first treated period; the reference period is e = -1 (its effect is fixed at zero). The window must contain e = -1 and e = 0.</li>"
+msgstr "<li><b>事件窗口（起点／终点）</b>：动态表和图中显示的先导和滞后期。事件时间 e = 0 是首次被处理的时期；基准期是 e = -1（其效应固定为零）。窗口必须包含 e = -1 和 e = 0。</li>"
+
+#: R code
+msgid "<li><b>Confidence level (%)</b>: for the intervals and p-values.</li></ul>"
+msgstr "<li><b>置信水平（%）</b>：用于区间和 p 值。</li></ul>"
+
+#: R code
+msgid "<h2>Plot style</h2><ul><li><b>Plot colors</b>: color or gray scale (for print).</li>"
+msgstr "<h2>图的样式</h2><ul><li><b>图的颜色</b>：彩色或灰度（用于打印）。</li>"
+
+#: R code
+msgid "<li><b>Show confidence intervals as</b>: error bars or a shaded ribbon.</li>"
+msgstr "<li><b>置信区间的显示方式</b>：误差线或阴影带。</li>"
+
+#: R code
+msgid "<li><b>Spacing between estimators</b>: horizontal offset of the error bars so they do not overlap.</li>"
+msgstr "<li><b>估计量之间的间距</b>：误差线的水平偏移量，使它们互不重叠。</li>"
+
+#: R code
+msgid "<li><b>Show reproducible R code</b>: prints a script that repeats the estimation outside jamovi with the same settings.</li>"
+msgstr "<li><b>显示可复现的 R 代码</b>：输出一段脚本，在 jamovi 之外用相同设置重复估计。</li>"
+
+#: R code
+msgid "<h2>Reading the results</h2><ul>"
+msgstr "<h2>如何阅读结果</h2><ul>"
+
+#: R code
+msgid "<li><b>Inference</b>: standard errors are clustered at the unit (or the cluster variable); "
+msgstr "<li><b>推断</b>：标准误按个体（或聚类变量）聚类；"
+
+#: R code
+msgid "confidence intervals and p-values use t(G-1) critical values with G clusters, as fixest and Stata's reghdfe do. "
+msgstr "置信区间和 p 值使用带 G 个聚类的 t(G-1) 临界值，与 fixest 和 Stata 的 reghdfe 相同。"
+
+#: R code
+msgid "confidence intervals and p-values use the normal approximation, as in the underlying package. With few clusters (the panel summary warns you) they can be too optimistic.</li>"
+msgstr "置信区间和 p 值使用正态近似，与底层的包相同。聚类很少时（面板摘要会提醒您），它们可能过于乐观。</li>"
+
+#: R code
+msgid "<h2>Estimation</h2><ul>"
+msgstr "<h2>估计</h2><ul>"
+
+#: R code
+msgid "<h2>Additional output</h2><ul>"
+msgstr "<h2>其他输出</h2><ul>"
+
+#: R code
+msgid "<b>Overall ATT</b>: the average effect on treated units after treatment, with its standard error, confidence interval and p-value."
+msgstr "<b>总体 ATT</b>：处理之后对被处理个体的平均效应，附带标准误、置信区间和 p 值。"
+
+#: R code
+msgid "<b>Dynamic effects</b>: one effect per event time. Leads (e &lt; 0) should be close to zero if parallel trends is plausible; lags (e &ge; 0) show how the effect evolves."
+msgstr "<b>动态效应</b>：每个事件时间一个效应。若平行趋势合理，先导期（e &lt; 0）应接近零；滞后期（e &ge; 0）显示效应如何演变。"
+
+#: R code
+msgid "<b>Event study plot</b>: the dynamic effects with their intervals; the reference period -1 is fixed at zero."
+msgstr "<b>事件研究图</b>：动态效应及其区间；基准期 -1 固定为零。"
+
+#: R code
+msgid "<h2>Notes and limitations</h2><ul>"
+msgstr "<h2>说明与局限</h2><ul>"
+
+#: R code
+msgid "<li>To compare this estimator with the others on the same panel, use <i>Compare DiD Estimators</i>.</li></ul>"
+msgstr "<li>要在同一个面板上把该估计量与其他估计量比较，请使用 <i>DiD 估计量比较</i>。</li></ul>"
+
+#: R code
+msgid "Describes the panel before any estimation: size, balance, duplicates, treatment timing and cohorts."
+msgstr "在任何估计之前描述面板：规模、平衡性、重复、处理时点和队列。"
+
+#: R code
+msgid "<li><b>Outcome</b> is optional here: with it, the check also looks for missing and constant outcomes.</li>"
+msgstr "<li>这里<b>结果变量</b>是可选的：指定后，检查还会查找缺失和恒定的结果变量。</li>"
+
+#: R code
+msgid "<h2>Plot style</h2><ul><li><b>Plot colors</b>: color or gray scale.</li></ul>"
+msgstr "<h2>图的样式</h2><ul><li><b>图的颜色</b>：彩色或灰度。</li></ul>"
+
+#: R code
+msgid "<b>Panel checks</b>: <i>Problem</i> means the estimators will refuse the data or give wrong answers; <i>Check</i> means something will be dropped or inferred; <i>Note</i> is informational."
+msgstr "<b>面板检查</b>：<i>问题（Problem）</i>表示估计量会拒绝这些数据或给出错误的答案；<i>检查（Check）</i>表示有些内容会被剔除或推断；<i>说明（Note）</i>仅供参考。"
+
+#: R code
+msgid "<b>Treatment cohorts</b>: units per cohort and periods before and after treatment. Few units per cohort make cohort-specific estimates noisy."
+msgstr "<b>处理队列</b>：各队列的个体数，以及处理前后的时期数。每个队列的个体很少时，分队列的估计会有很大噪声。"
+
+#: R code
+msgid "<b>Treatment status plot</b>: each row is a unit and each column a period. With staggered adoption the treated cells form a staircase; a single block means one treatment date. With many units an evenly spaced sample is drawn."
+msgstr "<b>处理状态图</b>：每一行是一个个体，每一列是一个时期。交错处理时，被处理的单元格呈阶梯状；单一方块表示只有一个处理时点。个体很多时，会等间隔抽取样本来绘制。"
+
+#: R code
+msgid "<li>No never-treated units, or very short pre-periods, limit which estimators are reliable (Sun-Abraham needs never-treated units).</li>"
+msgstr "<li>没有从未被处理的个体，或事前时期很短，会限制哪些估计量可靠（Sun-Abraham 需要从未被处理的个体）。</li>"
+
+#: R code
+msgid "<li>Run this first, then pick an estimator from the Estimators menu or use <i>Compare DiD Estimators</i>.</li></ul>"
+msgstr "<li>请先运行这个分析，然后在“估计量”菜单中选一个估计量，或使用 <i>DiD 估计量比较</i>。</li></ul>"
+
+#: R code
+msgid "Compares the change in the outcome of the treated group between two periods with the change in the comparison group. The estimate is the average effect on the treated (ATT); it needs parallel trends (without the treatment the groups would have changed alike) and no anticipation."
+msgstr "把处理组结果变量在两个时期之间的变化与比较组的变化相比较。估计值是对被处理者的平均效应（ATT）；它需要平行趋势（没有处理时两组的变化相同）以及没有预期效应。"
+
+#: R code
+msgid "<h2>Data</h2><ul>"
+msgstr "<h2>数据</h2><ul>"
+
+#: R code
+msgid "<li><b>Outcome</b>: numeric variable.</li><li><b>Treated group (0/1)</b>: 1 = the group that receives the treatment.</li>"
+msgstr "<li><b>结果变量</b>：数值型变量。</li><li><b>处理组（0/1）</b>：1 = 接受处理的组。</li>"
+
+#: R code
+msgid "<li><b>Period (two values)</b>: before and after.</li>"
+msgstr "<li><b>时期（两个取值）</b>：之前和之后。</li>"
+
+#: R code
+msgid "<li><b>Unit ID</b> (optional): with it the data are treated as a panel; without it as repeated cross-sections.</li>"
+msgstr "<li><b>个体 ID</b>（可选）：指定后数据按面板处理；不指定则按重复横截面处理。</li>"
+
+#: R code
+msgid "<li><b>Covariates</b> (optional): used by the doubly robust, inverse probability weighting and outcome-regression estimators; regression DiD enters them linearly.</li></ul>"
+msgstr "<li><b>协变量</b>（可选）：双重稳健、逆概率加权和结果回归估计量会使用它们；回归 DiD 以线性方式纳入。</li></ul>"
+
+#: R code
+msgid "<h2>Estimators</h2><ul>"
+msgstr "<h2>估计量</h2><ul>"
+
+#: R code
+msgid "<li><b>Regression DiD (OLS)</b>: the outcome regressed on group, period and their interaction; the interaction is the ATT and equals the difference in changes of the group means when there are no covariates.</li>"
+msgstr "<li><b>回归 DiD（OLS）</b>：把结果变量对组、时期及其交互项做回归；交互项就是 ATT，没有协变量时等于各组均值变化之差。</li>"
+
+#: R code
+msgid "<li><b>Doubly robust (improved)</b>: Sant'Anna and Zhao's locally efficient estimator; it is consistent if the propensity-score model or the outcome model is right.</li>"
+msgstr "<li><b>双重稳健（改进版）</b>：Sant'Anna 和 Zhao 的局部有效估计量；只要倾向得分模型或结果模型之一正确，它就是一致的。</li>"
+
+#: R code
+msgid "<li><b>Doubly robust (traditional)</b>: the earlier doubly robust form, without the efficiency improvement.</li>"
+msgstr "<li><b>双重稳健（传统版）</b>：没有效率改进的早期双重稳健形式。</li>"
+
+#: R code
+msgid "<li><b>Inverse probability weighting</b>: reweights the comparison group to resemble the treated group on the covariates, using a propensity score.</li>"
+msgstr "<li><b>逆概率加权</b>：用倾向得分对比较组重新加权，使其在协变量上与处理组相似。</li>"
+
+#: R code
+msgid "<li><b>Outcome regression</b>: predicts the treated group's change from the comparison group's covariate relationship.</li></ul>"
+msgstr "<li><b>结果回归</b>：根据比较组中结果与协变量的关系，预测处理组的变化。</li></ul>"
+
+#: R code
+msgid "<h2>Confidence level and plot</h2><ul><li><b>Confidence level (%)</b>: for the intervals and p-values.</li><li><b>Plot colors</b>: color or gray scale.</li></ul>"
+msgstr "<h2>置信水平与图</h2><ul><li><b>置信水平（%）</b>：用于区间和 p 值。</li><li><b>图的颜色</b>：彩色或灰度。</li></ul>"
+
+#: R code
+msgid "<b>Mean outcome by group and period</b>: the four cell means behind the 2x2 comparison."
+msgstr "<b>分组分时期的结果均值</b>：2x2 比较背后的四个单元格均值。"
+
+#: R code
+msgid "<b>DiD estimates</b>: the ATT from each selected estimator with its standard error, interval and p-value. Without covariates all estimators coincide."
+msgstr "<b>DiD 估计值</b>：各个所选估计量给出的 ATT，及其标准误、区间和 p 值。没有协变量时所有估计量一致。"
+
+#: R code
+msgid "<b>Group means plot</b>: the two groups before and after; parallel lines would indicate no effect."
+msgstr "<b>各组均值图</b>：两个组在之前和之后的情况；平行的线表示没有效应。"
+
+#: R code
+msgid "<li>Two periods cannot test parallel trends; use the staggered-adoption analyses with several pre-periods for that.</li>"
+msgstr "<li>两个时期无法检验平行趋势；为此请使用有多个事前时期的交错处理分析。</li>"
+
+#: R code
+msgid "<li>If the estimates differ a lot between regression DiD and the covariate-adjusted ones, the groups differ in covariates that matter.</li></ul>"
+msgstr "<li>如果回归 DiD 与经协变量调整的估计值相差很大，说明两组在重要的协变量上存在差异。</li></ul>"
+
+#: R code
+msgid "Runs the heterogeneity-robust estimators and TWFE on the same panel so that overall effects and event studies can be compared directly."
+msgstr "在同一个面板上运行对异质性稳健的估计量和 TWFE，以便直接比较总体效应和事件研究。"
+
+#: R code
+msgid "<li>Sampling weights are not used by Borusyak-Jaravel-Spiess (the underlying package has none); that row is skipped when weights are given.</li>"
+msgstr "<li>Borusyak-Jaravel-Spiess 不使用抽样权重（底层的包不支持）；给出权重时该行会被跳过。</li>"
+
+#: R code
+msgid "<h2>Estimators</h2><p>Tick the estimators to include. What each does:</p><ul>"
+msgstr "<h2>估计量</h2><p>勾选要包含的估计量。各自的作用如下：</p><ul>"
+
+#: R code
+msgid "<h2>Callaway &amp; Sant'Anna settings</h2><ul>"
+msgstr "<h2>Callaway &amp; Sant'Anna 的设置</h2><ul>"
+
+#: R code
+msgid "<li><b>Control group</b>: never-treated units, or not-yet-treated units.</li>"
+msgstr "<li><b>对照组</b>：从未被处理的个体，或尚未被处理的个体。</li>"
+
+#: R code
+msgid "<li><b>Estimation method (with covariates)</b>: doubly robust, inverse probability weighting or outcome regression.</li>"
+msgstr "<li><b>估计方法（有协变量时）</b>：双重稳健、逆概率加权或结果回归。</li>"
+
+#: R code
+msgid "<li><b>Bootstrap standard errors</b>, <b>Bootstrap draws</b>, <b>Random seed</b>: multiplier bootstrap in place of analytical standard errors; the seed makes it reproducible.</li></ul>"
+msgstr "<li><b>自助法标准误</b>、<b>自助法抽样次数</b>、<b>随机种子</b>：用乘数自助法代替解析标准误；种子使其可以复现。</li></ul>"
+
+#: R code
+msgid "<li><b>Forest plot of overall ATT</b>: the overall effects with intervals, one row per estimator.</li>"
+msgstr "<li><b>总体 ATT 的森林图</b>：各估计量一行，给出总体效应及其区间。</li>"
+
+#: R code
+msgid "<li><b>Group-time effects (heat map)</b>, <b>Effects by cohort</b>, <b>Effects by calendar time</b>: Callaway &amp; Sant'Anna aggregations.</li>"
+msgstr "<li><b>组-时期效应（热图）</b>、<b>分队列的效应</b>、<b>分日历时间的效应</b>：Callaway &amp; Sant'Anna 的汇总。</li>"
+
+#: R code
+msgid "<b>Overall ATT by estimator</b>: the average post-treatment effect from each estimator. Large gaps between TWFE and the robust estimators point to heterogeneous or dynamic effects."
+msgstr "<b>各估计量的总体 ATT</b>：各估计量给出的处理后平均效应。TWFE 与稳健估计量相差很大，说明存在异质性效应或动态效应。"
+
+#: R code
+msgid "<b>Dynamic effects</b> and the <b>event study comparison</b>: all estimators on one scale; leads should be near zero."
+msgstr "<b>动态效应</b>与<b>事件研究比较</b>：所有估计量放在同一尺度上；先导期应接近零。"
+
+#: R code
+msgid "Estimators that cannot run (for example Sun-Abraham without never-treated units) show a note instead of numbers."
+msgstr "无法运行的估计量（例如没有从未被处理的个体时的 Sun-Abraham）会显示一条说明，而不是数字。"
+
+#: R code
+msgid "<li>The estimators have different control groups and weighting, so overall ATTs need not agree even when all are valid.</li>"
+msgstr "<li>各估计量的对照组和加权方式不同，所以即使都有效，总体 ATT 也不一定一致。</li>"
+
+#: R code
+msgid "<li>Each estimator also has its own analysis in the Estimators menu, with identical numbers.</li></ul>"
+msgstr "<li>每个估计量在“估计量”菜单中也有自己的分析，数值相同。</li></ul>"
+
+#: R code
+msgid "<li>The static estimate is the coefficient on the treatment indicator in a regression with unit and period fixed effects. The event study replaces it by leads and lags with e = -1 omitted. Covariates enter linearly.</li>"
+msgstr "<li>静态估计值是在含个体和时期固定效应的回归中处理指示变量的系数。事件研究则把它替换为去掉 e = -1 的先导和滞后项。协变量以线性方式纳入。</li>"
+
+#: R code
+msgid "<li>With staggered adoption and effects that differ across cohorts or grow over time, TWFE can put negative weights on some comparisons and differ from the robust estimators even in sign. <i>Bacon, Pre-trend and HonestDiD</i> shows the weights.</li>"
+msgstr "<li>交错处理且效应因队列而异或随时间增大时，TWFE 可能给某些比较赋予负权重，甚至与稳健估计量连符号都不同。<i>DiD 诊断与敏感性分析</i>可以显示这些权重。</li>"
+
+#: R code
+msgid "<li><b>Control group</b>: <i>Never treated</i> uses only units never treated; <i>Not yet treated</i> also uses units treated later, and needs fewer never-treated units.</li>"
+msgstr "<li><b>对照组</b>：<i>从未被处理</i>只使用从未被处理的个体；<i>尚未被处理</i>还使用之后才被处理的个体，所需的从未被处理的个体较少。</li>"
+
+#: R code
+msgid "<li><b>Estimation method (with covariates)</b>: doubly robust (default), inverse probability weighting or outcome regression.</li>"
+msgstr "<li><b>估计方法（有协变量时）</b>：双重稳健（默认）、逆概率加权或结果回归。</li>"
+
+#: R code
+msgid "<li><b>Multiplier bootstrap</b>, <b>Bootstrap draws</b>, <b>Random seed</b>: bootstrap standard errors in place of analytical ones. It is used automatically when clustering above the unit level.</li>"
+msgstr "<li><b>乘数自助法</b>、<b>自助法抽样次数</b>、<b>随机种子</b>：用自助法标准误代替解析标准误；在个体以上的层级聚类时会自动使用。</li>"
+
+#: R code
+msgid "<li><b>Group-time effects (heat map)</b>: ATT(g,t) for every cohort g and period t.</li>"
+msgstr "<li><b>组-时期效应（热图）</b>：每个队列 g 和每个时期 t 的 ATT(g,t)。</li>"
+
+#: R code
+msgid "<li><b>Effects by cohort</b>: the overall effect for each treatment cohort.</li>"
+msgstr "<li><b>分队列的效应</b>：每个处理队列的总体效应。</li>"
+
+#: R code
+msgid "<li><b>Effects by calendar time</b>: the average effect among treated units in each period.</li></ul>"
+msgstr "<li><b>分日历时间的效应</b>：每个时期被处理个体的平均效应。</li></ul>"
+
+#: R code
+msgid "<li>Universal base period (g-1). On unbalanced panels only units observed in every period are used. Cohorts with very few units give noisy ATT(g,t).</li>"
+msgstr "<li>采用统一的基准期（g-1）。在不平衡面板上只使用在每个时期都被观测到的个体。个体很少的队列会使 ATT(g,t) 噪声很大。</li>"
+
+#: R code
+msgid "<li>The regression interacts cohort with event-time dummies, which removes the contamination of TWFE. Never-treated units are the controls, so the analysis needs some. Covariates that vary within units enter linearly.</li>"
+msgstr "<li>回归让队列与事件时间虚拟变量交互，从而消除 TWFE 的污染。以从未被处理的个体为对照，因此分析需要有这样的个体。在个体内部变化的协变量以线性方式纳入。</li>"
+
+#: R code
+msgid "<li>Without never-treated units the estimator cannot run (the panel summary shows how many there are).</li>"
+msgstr "<li>没有从未被处理的个体时，该估计量无法运行（面板摘要会显示它们有多少）。</li>"
+
+#: R code
+msgid "<li>Unit and period effects (and covariate coefficients) are fitted on untreated observations only; each treated observation's counterfactual is imputed and the effect is the average treated-minus-imputed gap.</li>"
+msgstr "<li>个体和时期效应（以及协变量系数）只在未处理的观测上拟合；为每个被处理的观测插补反事实，效应就是被处理值减去插补值之差的平均。</li>"
+
+#: R code
+msgid "<li>Sampling weights are not available. Pre-treatment coefficients come from a separate pre-trend regression on untreated observations, so they are a real test of the assumption.</li>"
+msgstr "<li>不支持抽样权重。处理前的系数来自在未处理观测上做的单独的事前趋势回归，因此它是对假设的真正检验。</li>"
+
+#: R code
+msgid "<li>Stage 1 fits unit and period effects on untreated observations; stage 2 regresses the adjusted outcome on the treatment. Point estimates equal the imputation estimator; the variance estimator accounts for the first stage.</li>"
+msgstr "<li>第一阶段在未处理的观测上拟合个体和时期效应；第二阶段把调整后的结果变量对处理做回归。点估计与插补估计量相同；方差估计量考虑了第一阶段。</li>"
+
+#: R code
+msgid "<li>Pre-treatment coefficients are close to zero by construction (the first stage also uses the pre-periods), so they are not a pre-trend test.</li>"
+msgstr "<li>处理前的系数按构造就接近零（第一阶段也使用了事前时期），因此它们不是事前趋势检验。</li>"
+
+#: R code
+msgid "<li><b>Control group</b>: <i>Not yet treated</i> (default) uses units not yet treated as well as never-treated units; <i>Never treated</i> uses only never-treated units and also gives pre-treatment effects (leads) for the pre-trend check.</li>"
+msgstr "<li><b>对照组</b>：<i>尚未被处理</i>（默认）使用尚未被处理的个体以及从未被处理的个体；<i>从未被处理</i>只使用从未被处理的个体，并给出用于事前趋势检查的处理前效应（先导项）。</li>"
+
+#: R code
+msgid "<li><b>Model for the outcome</b>: linear for any outcome; Poisson for counts or other non-negative outcomes (effects are in the units of the outcome, not log points); logit for 0/1 outcomes (effects are in probability). The nonlinear models have no fixed effects, they use cohort and period dummies.</li>"
+msgstr "<li><b>结果变量的模型</b>：线性适用于任何结果变量；泊松适用于计数或其他非负结果变量（效应以结果变量的单位表示，而不是对数点）；logit 适用于 0/1 结果变量（效应以概率表示）。非线性模型没有固定效应，而是使用队列和时期虚拟变量。</li>"
+
+#: R code
+msgid "<li>Covariates are demeaned within cohort and interacted with the cell effects, so the effect can vary with them; the overall effect averages these effects over the treated observations.</li>"
+msgstr "<li>协变量在队列内去均值，并与单元格效应交互，因此效应可以随它们变化；总体效应是这些效应在被处理观测上的平均。</li>"
+
+#: R code
+msgid "<li><b>Effects by cohort</b> and <b>Effects by calendar time</b>: the same effects averaged over each cohort or each period.</li></ul>"
+msgstr "<li><b>分队列的效应</b>和<b>分日历时间的效应</b>：同样的效应按每个队列或每个时期取平均。</li></ul>"
+
+#: R code
+msgid "<li>No sampling weights. The overall effect weights observations equally, so it can differ from estimators that weight cohorts differently. Without covariates and with a linear model the point estimates equal the imputation estimators. The Poisson and logit standard errors are clustered and delta-method based.</li>"
+msgstr "<li>不支持抽样权重。总体效应对观测等权加权，因此可能与对队列另行加权的估计量不同。没有协变量且用线性模型时，点估计与插补估计量相同。泊松和 logit 的标准误按聚类计算，并基于 delta 方法。</li>"
+
+#: R code
+msgid "<li>One sub-experiment per cohort, with that cohort and its clean controls, stacked with unit-by-experiment and period-by-experiment fixed effects. The overall effect weights cohorts by size and by how many controls each uses.</li>"
+msgstr "<li>每个队列与其干净对照构成一个子实验，用个体×子实验和时期×子实验固定效应堆叠。总体效应按队列规模以及各队列所用对照的数量加权。</li>"
+
+#: R code
+msgid "<li>The overall ATT need not equal those of the other estimators because of the weighting.</li>"
+msgstr "<li>由于加权方式不同，总体 ATT 不一定与其他估计量相同。</li>"
+
+#: R code
+msgid "Diagnostics for staggered adoption: what the TWFE estimate is made of, whether pre-treatment effects are jointly zero, and how robust the effect is to violations of parallel trends."
+msgstr "交错处理的诊断：TWFE 估计值由什么构成，处理前的效应是否联合为零，以及效应对平行趋势偏离有多稳健。"
+
+#: R code
+msgid "<h2>Diagnostics</h2><ul>"
+msgstr "<h2>诊断</h2><ul>"
+
+#: R code
+msgid "<li><b>Goodman-Bacon decomposition</b>: the TWFE estimate is a weighted average of all 2x2 comparisons. Comparisons of later-treated with earlier-treated units use already-treated units as controls and can bias the estimate. Needs a balanced panel.</li>"
+msgstr "<li><b>Goodman-Bacon 分解</b>：TWFE 估计值是所有 2x2 比较的加权平均。把较晚被处理的个体与较早被处理的个体相比较时，会把已被处理的个体当作对照，可能使估计值产生偏差。需要平衡面板。</li>"
+
+#: R code
+msgid "<li><b>TWFE weights on treated observations</b>: how much each treated observation counts; negative weights mean TWFE can differ from robust estimators even in sign.</li>"
+msgstr "<li><b>被处理观测的 TWFE 权重</b>：每个被处理观测的分量有多大；负权重意味着 TWFE 可能与稳健估计量连符号都不同。</li>"
+
+#: R code
+msgid "<li><b>Joint pre-trend tests</b>: Wald tests that all pre-treatment effects are zero, for TWFE, Sun-Abraham and Callaway-Sant'Anna. Failing to reject is not proof of parallel trends because the test can have low power.</li></ul>"
+msgstr "<li><b>联合事前趋势检验</b>：针对 TWFE、Sun-Abraham 和 Callaway-Sant'Anna，检验处理前的效应是否全为零的 Wald 检验。未能拒绝并不证明平行趋势成立，因为检验的功效可能很低。</li></ul>"
+
+#: R code
+msgid "<h2>Sensitivity analysis</h2><ul>"
+msgstr "<h2>敏感性分析</h2><ul>"
+
+#: R code
+msgid "<li><b>HonestDiD sensitivity analysis</b> (slow, off by default): confidence intervals that stay valid when post-treatment violations of parallel trends are up to Mbar times the largest pre-treatment violation (relative magnitudes).</li>"
+msgstr "<li><b>HonestDiD 敏感性分析</b>（较慢，默认关闭）：当处理后对平行趋势的偏离至多为处理前所见最大偏离的 Mbar 倍（相对量级）时，仍然有效的置信区间。</li>"
+
+#: R code
+msgid "<li><b>Event study to analyse</b>: Callaway-Sant'Anna or Sun-Abraham.</li>"
+msgstr "<li><b>要分析的事件研究</b>：Callaway-Sant'Anna 或 Sun-Abraham。</li>"
+
+#: R code
+msgid "<h2>Pre-trend power</h2><ul><li><b>Power of the pre-trend test</b> (Roth 2022): the usual pre-test passes if no pre-treatment effect is individually significant. The table gives the probability that it rejects when trends are parallel (size, above the nominal level when there are several pre-treatment effects), the probability that it rejects against a linear trend you specify (<i>Hypothesized trend</i>, slope per period through the reference period e = -1), and the slopes it detects with 50 and 80 percent power. A second table shows the bias such trends would put in each post-treatment effect, to compare with the estimate; the plot draws the trends over the event study.</li></ul>"
+msgstr "<h2>事前趋势的功效</h2><ul><li><b>事前趋势检验的功效</b>（Roth 2022）：通常的事前检验在没有任何一个处理前效应单独显著时就算通过。表中给出趋势平行时它拒绝的概率（检验水平 size；有多个处理前效应时会高于名义水平）、它对您指定的线性趋势（<i>假设的趋势</i>，即过基准期 e = -1 的每期斜率）拒绝的概率，以及它以 50% 和 80% 的功效检出的斜率。第二张表给出这样的趋势会给每个处理后效应带来的偏差，便于与估计值比较；图则把这些趋势画在事件研究之上。</li></ul>"
+
+#: R code
+msgid "<li><b>Effect of interest</b>: the first post-treatment effect, or the average of the post-treatment effects.</li>"
+msgstr "<li><b>关注的效应</b>：处理后的第一个效应，或处理后各效应的平均。</li>"
+
+#: R code
+msgid "<li><b>Largest relative magnitude (Mbar)</b>: 0 reproduces the original interval; larger values allow bigger violations. The plot shows how the interval grows with Mbar.</li></ul>"
+msgstr "<li><b>最大相对量级（Mbar）</b>：0 复现原来的区间；越大就允许越大的偏离。图显示区间如何随 Mbar 变宽。</li></ul>"
+
+#: R code
+msgid "<h2>Event window and settings</h2><ul>"
+msgstr "<h2>事件窗口与设置</h2><ul>"
+
+#: R code
+msgid "<li><b>Callaway &amp; Sant'Anna control group</b>: never treated or not yet treated.</li>"
+msgstr "<li><b>Callaway &amp; Sant'Anna 的对照组</b>：从未被处理或尚未被处理。</li>"
+
+#: R code
+msgid "<li><b>Event window</b> and <b>Confidence level (%)</b>: as in the estimators.</li></ul>"
+msgstr "<li><b>事件窗口</b>和<b>置信水平（%）</b>：与各估计量中的相同。</li></ul>"
+
+#: R code
+msgid "A TWFE estimate that differs from the robust estimators, together with a large weight on later-vs-earlier comparisons or negative weights, indicates contamination."
+msgstr "TWFE 估计值与稳健估计量不同，同时“较晚对较早”的比较权重很大或存在负权重，说明存在污染。"
+
+#: R code
+msgid "A joint test that rejects for TWFE but not for the robust estimators suggests that the TWFE leads reflect contamination, not a pre-trend."
+msgstr "联合检验对 TWFE 拒绝而对稳健估计量不拒绝，说明 TWFE 的先导项反映的是污染，而不是事前趋势。"
+
+#: R code
+msgid "The HonestDiD breakdown value is the smallest Mbar at which the interval includes zero; a larger value means a more robust result."
+msgstr "HonestDiD 的临界值是使区间包含零的最小 Mbar；越大，结果越稳健。"
+
+#: R code
+msgid "<h2>Notes and limitations</h2><ul><li>HonestDiD is run on the event study, so its result depends on the window and the chosen estimator.</li></ul>"
+msgstr "<h2>说明与局限</h2><ul><li>HonestDiD 是在事件研究上运行的，所以结果取决于窗口和所选的估计量。</li></ul>"
+
+#: R code
+msgid "Callaway, Goodman-Bacon and Sant'Anna (2024). Estimates the dose-response ATT(d), the effect of dose d relative to no treatment, and the marginal effect ACRT(d) of one more unit of dose, with their averages."
+msgstr "Callaway, Goodman-Bacon and Sant'Anna (2024)。估计剂量反应 ATT(d)（剂量 d 相对于无处理的效应）、多一个单位剂量的边际效应 ACRT(d)，以及它们的平均值。"
+
+#: R code
+msgid "<li><b>Outcome</b>, <b>Unit ID</b>, <b>Time period</b>: as in the other analyses; the panel must be observed in every period.</li>"
+msgstr "<li><b>结果变量</b>、<b>个体 ID</b>、<b>时期</b>：与其他分析相同；面板必须在每个时期都被观测到。</li>"
+
+#: R code
+msgid "<li><b>First treated period</b>: 0 = never treated.</li>"
+msgstr "<li><b>首次被处理的时期</b>：0 = 从未被处理。</li>"
+
+#: R code
+msgid "<li><b>Dose</b>: treatment intensity, constant within a unit; positive for treated units and 0 for the untreated.</li></ul>"
+msgstr "<li><b>剂量</b>：处理强度，在个体内部保持不变；被处理的个体为正，未处理的为 0。</li></ul>"
+
+#: R code
+msgid "<li><b>Control group</b>: never-treated units or not-yet-treated units.</li>"
+msgstr "<li><b>对照组</b>：从未被处理的个体，或尚未被处理的个体。</li>"
+
+#: R code
+msgid "<li><b>Spline degree</b> and <b>Number of interior knots</b>: the dose-response is a B-spline of this degree. Degree 1 with no knots is a straight line; add knots or raise the degree for curvature.</li>"
+msgstr "<li><b>样条次数</b>和<b>内部结点个数</b>：剂量反应是这个次数的 B 样条。次数为 1 且没有结点时是一条直线；要表现曲率，可增加结点或提高次数。</li>"
+
+#: R code
+msgid "<li><b>Confidence level (%)</b> and <b>Plot colors</b>.</li></ul>"
+msgstr "<li><b>置信水平（%）</b>和<b>图的颜色</b>。</li></ul>"
+
+#: R code
+msgid "<b>Average effects over all treated units</b>: the overall ATT and the average marginal effect ACRT."
+msgstr "<b>所有被处理个体的平均效应</b>：总体 ATT 和平均边际效应 ACRT。"
+
+#: R code
+msgid "<b>Dose-response at selected doses</b>: ATT(d) and ACRT(d) at doses across the observed range."
+msgstr "<b>所选剂量处的剂量反应</b>：在观测范围内各剂量处的 ATT(d) 和 ACRT(d)。"
+
+#: R code
+msgid "<b>Dose-response curves</b>: the same as plots; pointwise intervals, not simultaneous bands."
+msgstr "<b>剂量反应曲线</b>：与图相同；是逐点区间，而不是同时置信带。"
+
+#: R code
+msgid "<li>ATT(d) needs parallel trends for untreated outcomes. Comparing ATT(d) across doses, and reading ACRT(d) as a causal marginal effect, needs the stronger assumption that there is no selection into dose on the size of the effect.</li>"
+msgstr "<li>ATT(d) 要求未处理结果满足平行趋势。若要在不同剂量之间比较 ATT(d)，或把 ACRT(d) 当作因果边际效应来解读，则需要更强的假设：不存在基于效应大小的剂量选择。</li>"
+
+#: R code
+msgid "<li>Covariates are not used here. If the curve looks off near the smallest doses, raise the degree or add knots and check that the shape is stable.</li></ul>"
+msgstr "<li>这里不使用协变量。如果曲线在最小剂量附近看起来不对，请提高次数或增加结点，并检查形状是否稳定。</li></ul>"
+
+#: R code
+msgid "Removes a shock that hits the whole treated group, eligible or not: DDD is the DiD for eligible units minus the DiD for ineligible units."
+msgstr "消除影响整个处理组（不论是否符合条件）的冲击：DDD 等于符合条件个体的 DiD 减去不符合条件个体的 DiD。"
+
+#: R code
+msgid "<li><b>First treated period</b> belongs to the group (0 = never-treated group); <b>Eligibility (0/1)</b>: 1 = eligible for the policy, constant within a unit.</li>"
+msgstr "<li><b>首次被处理的时期</b>属于组（0 = 从未被处理的组）；<b>资格（0/1）</b>：1 = 符合政策条件，在个体内部保持不变。</li>"
+
+#: R code
+msgid "<li><b>Control group</b>: never-treated groups or not-yet-treated groups.</li>"
+msgstr "<li><b>对照组</b>：从未被处理的组，或尚未被处理的组。</li>"
+
+#: R code
+msgid "<li><b>Estimation method</b>: doubly robust, inverse probability weighting or outcome regression (they differ only when covariates are used).</li></ul>"
+msgstr "<li><b>估计方法</b>：双重稳健、逆概率加权或结果回归（只有使用协变量时它们才有差别）。</li></ul>"
+
+#: R code
+msgid "<b>Overall ATT</b>: the triple-difference estimate next to the DiD for eligible units and the DiD for ineligible units. The ineligible DiD shows the size of the group-wide shock."
+msgstr "<b>总体 ATT</b>：三重差分估计值，与符合条件个体的 DiD 和不符合条件个体的 DiD 并列。不符合条件者的 DiD 显示整组冲击的大小。"
+
+#: R code
+msgid "<b>Dynamic effects</b> and the <b>event study comparison</b>: the three series by event time; the DDD leads should be near zero."
+msgstr "<b>动态效应</b>与<b>事件研究比较</b>：按事件时间给出的三条序列；DDD 的先导项应接近零。"
+
+#: R code
+msgid "<li>DDD needs parallel trends in the <i>difference</i> between eligible and ineligible units, not within each. It can hold even when the single DiDs fail.</li>"
+msgstr "<li>DDD 需要的是符合条件者与不符合条件者之间<i>差异</i>的平行趋势，而不是各自内部的平行趋势。即使单个 DiD 不成立，它也可能成立。</li>"
+
+#: R code
+msgid "<li>Both eligible and ineligible units are needed in treated and untreated groups.</li></ul>"
+msgstr "<li>处理组和未处理组中都需要既有符合条件的个体，也有不符合条件的个体。</li></ul>"
+
+#: R code
+msgid "de Chaisemartin and D'Haultfoeuille (2024). Estimates the effect of a binary treatment when groups can switch it on and off, which two-way fixed effects and the staggered-adoption estimators do not allow."
+msgstr "de Chaisemartin and D'Haultfoeuille (2024)。估计当各组可以开启也可以关闭处理时二元处理的效应，这是双向固定效应和交错处理估计量都做不到的。"
+
+#: R code
+msgid "<li><b>Outcome</b>, <b>Group ID</b>, <b>Time period</b>: a long panel with one row per group and period; periods are whole numbers.</li>"
+msgstr "<li><b>结果变量</b>、<b>组 ID</b>、<b>时期</b>：每个组、每个时期一行的长面板；时期为整数。</li>"
+
+#: R code
+msgid "<li><b>Treatment (0/1)</b>: may turn on and off. A group's <i>starting treatment</i> is its value in its first period; its <i>first change</i> is the first period with a different value.</li></ul>"
+msgstr "<li><b>处理（0/1）</b>：可以开启和关闭。组的<i>起始处理状态</i>是它在第一个时期的取值，<i>首次变化</i>是第一个取值不同的时期。</li></ul>"
+
+#: R code
+msgid "<li><b>Effect l</b>: for every group that changes its treatment, the change in the outcome from the period before the first change to l-1 periods after it, minus the same change for groups with the same starting treatment that had not changed it by then; averaged over those groups. Effect 1 is the change in the period of the first switch. Groups that switch off are counted with the sign reversed, so every effect is the effect of the treatment relative to no change.</li>"
+msgstr "<li><b>效应 l</b>：对每个改变了处理状态的组，取从首次变化前一期到其后 l-1 期的结果变量变化量，减去起始处理状态相同、且到那时仍未改变状态的组的同一变化量，再对这些组取平均。效应 1 是首次切换当期的变化。关闭处理的组按相反符号计入，因此每个效应都是处理相对于不变的效应。</li>"
+
+#: R code
+msgid "<li><b>Placebo l</b>: the same comparison l periods before the period preceding the first change. It should be near zero if groups that switch would have followed the same trend as groups that do not.</li>"
+msgstr "<li><b>安慰剂 l</b>：在首次变化前一期之前 l 期做的同样的比较。若切换的组本来会与不切换的组沿着相同的趋势变化，它应接近零。</li>"
+
+#: R code
+msgid "<li><b>Number of effects</b> and <b>Number of placebos</b>: how many are estimated; later ones use fewer groups.</li>"
+msgstr "<li><b>效应个数</b>和<b>安慰剂个数</b>：要估计多少个；越靠后的使用的组越少。</li>"
+
+#: R code
+msgid "<li><b>Confidence level (%)</b>: for the intervals; the standard errors are the influence-function estimates of the paper, which allow for the estimated comparison means.</li></ul>"
+msgstr "<li><b>置信水平（%）</b>：用于区间；标准误是论文中基于影响函数的估计，已考虑估计出的比较均值。</li></ul>"
+
+#: R code
+msgid "<h2>Plot style</h2><ul><li><b>Event study plot</b> shows the placebos (negative distances) and the effects; <b>Plot colors</b>: color or gray scale.</li></ul>"
+msgstr "<h2>图的样式</h2><ul><li><b>事件研究图</b>显示安慰剂（负距离）和效应；<b>图的颜色</b>：彩色或灰度。</li></ul>"
+
+#: R code
+msgid "<b>Effects</b>: the average effect of having switched, k periods after the switch. Because some groups switch back, later effects mix groups that are still treated and groups that left the treatment, so they need not equal the effect of a lasting treatment."
+msgstr "<b>效应</b>：切换之后第 k 期的、已切换的平均效应。由于部分组会切换回去，较靠后的效应混合了仍在被处理的组和已退出处理的组，所以不一定等于持续处理的效应。"
+
+#: R code
+msgid "<b>Placebos</b> and the joint test: a rejection signals that groups which switch were already on a different path."
+msgstr "<b>安慰剂</b>与联合检验：若被拒绝，说明进行切换的组本来就走在不同的路径上。"
+
+#: R code
+msgid "<b>Switchers</b>: the number of groups used by that estimate."
+msgstr "<b>切换者数</b>：该估计所用的组数。"
+
+#: R code
+msgid "<li>Binary treatment, no covariates, no weights in this version; use the estimators in this menu for staggered adoption with an absorbing treatment.</li>"
+msgstr "<li>此版本只支持二元处理，不含协变量，也没有权重；对于吸收性处理的交错处理，请使用本菜单中的估计量。</li>"
+
+#: R code
+msgid "<li>Results equal the R package DIDmultiplegtDYN and the Stata command did_multiplegt_dyn on the same data (balanced and unbalanced panels).</li></ul>"
+msgstr "<li>在相同数据上（平衡和不平衡面板），结果与 R 包 DIDmultiplegtDYN 和 Stata 命令 did_multiplegt_dyn 一致。</li></ul>"
+
+#: R code
+msgid "<h2>This run</h2>"
+msgstr "<h2>本次运行</h2>"
+
+#: R code
+msgid "Missing values"
+msgstr "缺失值"
+
+#: R code
+msgid "Time variable"
+msgstr "时期变量"
+
+#: R code
+msgid "some values are not numeric"
+msgstr "有些取值不是数值"
+
+#: R code
+msgid "Usable rows"
+msgstr "可用行"
+
+#: R code
+msgid "Size"
+msgstr "规模"
+
+#: R code
+msgid "%d usable rows, %d units, %d periods (%g to %g)"
+msgstr "%d 个可用行，%d 个个体，%d 个时期（%g 至 %g）"
+
+#: R code
+msgid "Time values"
+msgstr "时期取值"
+
+#: R code
+msgid "not integer-valued; use a period number or year"
+msgstr "不是整数值；请使用期数或年份"
+
+#: R code
+msgid "equally spaced, %g apart; recoded to 1, 2, 3, ... for estimation (event time counts periods)"
+msgstr "等间隔，间隔为 %g；为便于估计已重新编码为 1, 2, 3, ...（事件时间按期数计）"
+
+#: R code
+msgid "not equally spaced (missing from the sequence: %s); event time is in time units"
+msgstr "不是等间隔的（序列中缺少：%s）；事件时间以时间单位计"
+
+#: R code
+msgid "consecutive integers"
+msgstr "连续的整数"
+
+#: R code
+msgid "First period"
+msgstr "第一个时期"
+
+#: R code
+msgid "%g; recoded to start at 1 for estimation (0 is reserved for never treated)"
+msgstr "%g；为便于估计已重新编码为从 1 开始（0 保留给“从未被处理”）"
+
+#: R code
+msgid "Duplicates"
+msgstr "重复"
+
+#: R code
+msgid "%d repeated unit-period rows"
+msgstr "有 %d 个重复的个体-时期行"
+
+#: R code
+msgid "Balance"
+msgstr "平衡性"
+
+#: R code
+msgid "balanced panel (every unit observed in every period)"
+msgstr "平衡面板（每个个体在每个时期都被观测到）"
+
+#: R code
+msgid "unbalanced: %d of %d units miss at least one period"
+msgstr "不平衡：%2$d 个个体中有 %1$d 个至少缺少一个时期"
+
+#: R code
+msgid "Treatment"
+msgstr "处理"
+
+#: R code
+msgid "indicator must contain only 0 and 1"
+msgstr "指示变量只能包含 0 和 1"
+
+#: R code
+msgid "Absorbing treatment"
+msgstr "吸收性处理"
+
+#: R code
+msgid "%d units switch back to untreated; the estimators here need treatment that never turns off"
+msgstr "有 %d 个个体切换回未处理；这里的估计量要求处理不会关闭"
+
+#: R code
+msgid "treatment never turns off"
+msgstr "处理不会关闭"
+
+#: R code
+msgid "Cohort definition"
+msgstr "队列的定义"
+
+#: R code
+msgid "first treated period is inferred from observed rows; a missing first treated row would shift a unit's cohort"
+msgstr "首次被处理的时期是根据观测到的行推断的；若缺少首次被处理的那一行，该个体的队列就会错位"
+
+#: R code
+msgid "Treated"
+msgstr "被处理"
+
+#: R code
+msgid "Untreated"
+msgstr "未处理"
+
+#: R code
+msgid "Cohort variable"
+msgstr "队列变量"
+
+#: R code
+msgid "varies within %d units; it must be constant within a unit"
+msgstr "在 %d 个个体内部发生变化；它必须在个体内部保持不变"
+
+#: R code
+msgid "constant within units"
+msgstr "在个体内部保持不变"
+
+#: R code
+msgid "Treated from the first period"
+msgstr "从第一个时期起就被处理"
+
+#: R code
+msgid "%d units have no pre-period and are dropped by the estimators"
+msgstr "%d 个个体没有事前时期，会被估计量剔除"
+
+#: R code
+msgid "Treated after the sample"
+msgstr "样本结束之后才被处理"
+
+#: R code
+msgid "%d units are first treated after the last period and count as never treated"
+msgstr "%d 个个体在最后一个时期之后才首次被处理，按从未被处理计"
+
+#: R code
+msgid "Treatment timing"
+msgstr "处理的时点"
+
+#: R code
+msgid "no unit is treated inside the sample"
+msgstr "样本内没有任何个体被处理"
+
+#: R code
+msgid "single treatment period: a 2x2 design is enough (see Classic DiD)"
+msgstr "只有一个处理时期：2x2 设计就够了（见经典 DiD）"
+
+#: R code
+msgid "staggered adoption in %d cohorts"
+msgstr "%d 个队列的交错处理"
+
+#: R code
+msgid "Small cohorts"
+msgstr "小队列"
+
+#: R code
+msgid "smallest cohort has %d units; its estimates will be noisy"
+msgstr "最小的队列只有 %d 个个体，其估计会有较大噪声"
+
+#: R code
+msgid "Not observed"
+msgstr "未被观测到"
+
+#: R code
+msgid "Event time (periods relative to first treatment)"
+msgstr "事件时间（相对于首次处理的期数）"
+
+#: R code
+msgid "Reference period: e = -1"
+msgstr "基准期：e = -1"
+
+#: R code
+msgid "Weight in the TWFE estimate"
+msgstr "在 TWFE 估计值中的权重"
+
+#: R code
+msgid "2x2 DiD estimate"
+msgstr "2x2 DiD 估计值"
+
+#: R code
+msgid "Dashed line: static TWFE estimate"
+msgstr "虚线：静态 TWFE 估计值"
+
+#: R code
+msgid "Robust confidence interval"
+msgstr "稳健置信区间"
+
+#: R code
+msgid "Mbar: post-treatment violations at most Mbar times the largest pre-treatment violation"
+msgstr "Mbar：处理后的偏离至多是处理前最大偏离的 Mbar 倍"
+
+#: R code
+msgid "Overall ATT with confidence interval"
+msgstr "总体 ATT 及其置信区间"
+
+#: R code
+msgid "Mean outcome"
+msgstr "结果变量的均值"
+
+#: R code
+msgid "Dashed: treated group's path if it had changed like the comparison group"
+msgstr "虚线：处理组若像比较组那样变化时的路径"
+
+#: R code
+msgid "Units (sorted by cohort)"
+msgstr "个体（按队列排序）"
+
+#: R code
+msgid "Effect of dose d: ATT(d)"
+msgstr "剂量 d 的效应：ATT(d)"
+
+#: R code
+msgid "Marginal effect of dose: ACRT(d)"
+msgstr "剂量的边际效应：ACRT(d)"
+
+#: R code
+msgid "The time variable must be numeric (a year or a period number): %s values such as '%s' are not numbers. Dates and text are not supported; convert them to a period number first."
+msgstr "时期变量必须是数值型（年份或期数）：有 %s 个取值（例如“%s”）不是数字。不支持日期和文本，请先把它们转换为期数。"
+
+#: R code
+msgid "The treatment indicator must be numeric 0/1: %s values such as '%s' are not numbers. Recode it to 0 and 1."
+msgstr "处理指示变量必须是数值型 0/1：有 %s 个取值（例如“%s”）不是数字。请重新编码为 0 和 1。"
+
+#: R code
+msgid "The first treated period must be a number (0 or empty for never treated): %s values such as '%s' are not numbers."
+msgstr "首次被处理的时期必须是数字（0 或留空表示从未被处理）：有 %s 个取值（例如“%s”）不是数字。"
+
+#: R code
+msgid "The weight variable must be numeric: %s values such as '%s' are not numbers."
+msgstr "权重变量必须是数值型：有 %s 个取值（例如“%s”）不是数字。"
+
+#: R code
+msgid "No complete observations."
+msgstr "没有完整的观测。"
+
+#: R code
+msgid "Time variable must be integer-valued (for example a year or period number)."
+msgstr "时期变量必须取整数值（例如年份或期数）。"
+
+#: R code
+msgid "The cluster variable must be constant within each unit (cluster at the unit level or above)."
+msgstr "聚类变量在每个个体内部必须保持不变（按个体或更高层级聚类）。"
+
+#: R code
+msgid "Some unit-period combinations appear more than once."
+msgstr "有些个体-时期的组合出现了不止一次。"
+
+#: R code
+msgid "Weights must be positive."
+msgstr "权重必须为正。"
+
+#: R code
+msgid "The weight variable must be constant within each unit (for example a baseline population); time-varying weights are not supported."
+msgstr "权重变量在每个个体内部必须保持不变（例如基期人口）；不支持随时间变化的权重。"
+
+#: R code
+msgid "The eligibility (partition) variable must contain only 0 and 1."
+msgstr "资格（划分）变量只能包含 0 和 1。"
+
+#: R code
+msgid "The eligibility (partition) variable must be constant within each unit."
+msgstr "资格（划分）变量在每个个体内部必须保持不变。"
+
+#: R code
+msgid "Treatment indicator must contain only 0 and 1."
+msgstr "处理指示变量只能包含 0 和 1。"
+
+#: R code
+msgid "Treatment is not absorbing: some units switch back to untreated. The estimators in this module need staggered adoption (treatment never turns off)."
+msgstr "处理不具有吸收性：有些个体又切换回未处理。本模块的估计量要求交错处理（处理不会关闭）。"
+
+#: R code
+msgid "The first-treated-period variable must be constant within each unit."
+msgstr "首次被处理时期的变量在每个个体内部必须保持不变。"
+
+#: R code
+msgid "Some first treated periods are not observed periods (periods start at %g and are %g apart)."
+msgstr "有些首次被处理的时期不是被观测到的时期（时期从 %g 开始，间隔为 %g）。"
+
+#: R code
+msgid "The dose variable must be constant within each unit (the dose it receives once treated)."
+msgstr "剂量变量在每个个体内部必须保持不变（被处理之后所接受的剂量）。"
+
+#: R code
+msgid "Treated units need a positive dose."
+msgstr "被处理的个体需要有正的剂量。"
+
+#: R code
+msgid "All units are treated in the first period."
+msgstr "所有个体在第一个时期就被处理了。"
+
+#: R code
+msgid "No unit is treated inside the sample period (every unit is never treated), so there is nothing to estimate."
+msgstr "样本期间内没有个体被处理（所有个体都从未被处理），所以没有可估计的内容。"
+
+#: R code
+msgid "The outcome variable is constant, so there is nothing to estimate."
+msgstr "结果变量是常数，所以没有可估计的内容。"
+
+#: R code
+msgid "<b>%d</b> units, <b>%d</b> observations, periods %g to %g (%s panel)."
+msgstr "<b>%d</b> 个个体，<b>%d</b> 个观测，时期 %g 至 %g（%s面板）。"
+
+#: R code
+msgid "Treated units: <b>%d</b>; never-treated units: <b>%d</b>."
+msgstr "被处理的个体：<b>%d</b>；从未被处理的个体：<b>%d</b>。"
+
+#: R code
+msgid "Treatment cohorts (first treated period): %s."
+msgstr "处理队列（首次被处理的时期）：%s。"
+
+#: R code
+msgid "Periods are %g apart: they are recoded to 1, 2, 3, ... for estimation, so event time e counts periods (e = 1 is %g time units after treatment). Periods and cohorts are shown with their original values."
+msgstr "时期的间隔为 %g：为便于估计已重新编码为 1, 2, 3, ...，所以事件时间 e 按期数计（e = 1 是处理之后 %g 个时间单位）。时期和队列仍按原始取值显示。"
+
+#: R code
+msgid "Periods start at %g: they are recoded to start at 1 for estimation (0 is reserved for 'never treated'). Periods and cohorts are shown with their original values."
+msgstr "时期从 %g 开始：为便于估计已重新编码为从 1 开始（0 保留给“从未被处理”）。时期和队列仍按原始取值显示。"
+
+#: R code
+msgid "Periods are not equally spaced: event time is measured in time units, and estimators that need the period just before treatment may fail or compare unequal gaps."
+msgstr "时期不是等间隔的：事件时间以时间单位度量，需要处理前一期的估计量可能失败，或在不相等的间隔之间做比较。"
+
+#: R code
+msgid "Sampling weights: %s (constant within units). Borusyak-Jaravel-Spiess is skipped with weights (didimputation has none)."
+msgstr "抽样权重：%s（在个体内部保持不变）。有权重时会跳过 Borusyak-Jaravel-Spiess（didimputation 不支持权重）。"
+
+#: R code
+msgid "<b>Only %d clusters.</b> Cluster-robust standard errors can be unreliable with few clusters; Callaway-Sant'Anna's bootstrap and the t(G-1) intervals used for the regression estimators help only partly. Treat small p-values with caution."
+msgstr "<b>只有 %d 个聚类。</b>聚类很少时，聚类稳健标准误可能不可靠；Callaway-Sant'Anna 的自助法以及回归估计量所用的 t(G-1) 区间只能起到部分帮助。请谨慎对待很小的 p 值。"
+
+#: R code
+msgid "The smallest treatment cohort has only %d unit(s); its effects are imprecise and a single unit can drive the aggregates."
+msgstr "最小的处理队列只有 %d 个个体，其效应不精确，单个个体就能左右汇总结果。"
+
+#: R code
+msgid "Covariates: %s."
+msgstr "协变量：%s。"
+
+#: R code
+msgid "Time-invariant covariates (%s) are absorbed by unit fixed effects; only Callaway-Sant'Anna (and DDD) use them."
+msgstr "不随时间变化的协变量（%s）会被个体固定效应吸收；只有 Callaway-Sant'Anna（和 DDD）会使用它们。"
+
+#: R code
+msgid "Unbalanced panel: Callaway-Sant'Anna, DDD and the pre-trend/HonestDiD tests use only units observed in every period; the fixed-effects estimators use all rows."
+msgstr "不平衡面板：Callaway-Sant'Anna、DDD 以及事前趋势/HonestDiD 检验只使用在每个时期都被观测到的个体；固定效应估计量使用所有行。"
+
+#: R code
+msgid "Cohorts are inferred from the first observed treated period; if a unit's first treated row is missing, supply the first treated period as the treatment variable instead."
+msgstr "队列是根据首次观测到的被处理时期推断的；如果某个个体首次被处理的那一行缺失，请改为把首次被处理的时期作为处理变量提供。"
+
+#: R code
+msgid "Dropped %d rows with missing or infinite values."
+msgstr "已剔除有缺失值或无穷大值的 %d 行。"
+
+#: R code
+msgid "Dropped %d units already treated in the first period (no pre-period)."
+msgstr "已剔除在第一个时期就已被处理的 %d 个个体（没有事前时期）。"
+
+#: R code
+msgid "This estimator needs units observed in every period, and no unit has a complete record."
+msgstr "该估计量需要在每个时期都被观测到的个体，而没有任何个体的记录是完整的。"
+
+#: R code
+msgid "The pre-trend power needs at least one pre-treatment period besides the reference period."
+msgstr "事前趋势的功效除基准期之外，至少还需要一个处理前的时期。"
+
+#: R code
+msgid "<b>TWFE</b>: regression of the outcome on the treatment indicator with unit and period fixed effects. With staggered adoption and heterogeneous or dynamic effects the coefficient is a weighted average that can put negative weights on some units, so it can differ from the heterogeneity-robust estimators even in sign. The event-study version uses leads and lags with e = -1 omitted. Use 'Bacon, Pre-trend and HonestDiD' to see the weights, or 'Compare DiD Estimators' to compare with robust estimators."
+msgstr "<b>TWFE</b>：把结果变量对处理指示变量及个体和时期固定效应做回归。在交错处理且效应异质或动态变化时，该系数是一个可能给某些个体赋予负权重的加权平均，因此它甚至可能与对异质性稳健的估计量连符号都不同。事件研究版本使用去掉 e = -1 的先导和滞后项。要查看权重，请用“DiD 诊断与敏感性分析”；要与稳健估计量比较，请用“DiD 估计量比较”。"
+
+#: R code
+msgid "<b>Callaway &amp; Sant'Anna</b>: group-time effects ATT(g,t) compared with "
+msgstr "<b>Callaway &amp; Sant'Anna</b>：组-时期效应 ATT(g,t)，对照为"
+
+#: R code
+msgid "not-yet-treated units"
+msgstr "尚未被处理的个体"
+
+#: R code
+msgid "never-treated units"
+msgstr "从未被处理的个体"
+
+#: R code
+msgid "; the overall ATT averages post-treatment ATT(g,t) weighted by cohort size. Universal base period (g-1). On unbalanced panels it uses only units observed in every period. Covariates enter the propensity-score and outcome models (method chosen above). The multiplier bootstrap is used when selected or when clustering above the unit level."
+msgstr "。总体 ATT 是处理后 ATT(g,t) 按队列规模加权的平均。采用统一的基准期（g-1）。在不平衡面板上只使用在每个时期都被观测到的个体。协变量进入倾向得分和结果模型（方法见上方的选择）。当选择乘数自助法，或在个体以上的层级聚类时，会使用它。"
+
+#: R code
+msgid "<b>Sun &amp; Abraham</b>: interaction-weighted estimator with cohort-by-event-time effects and never-treated units as controls; the overall ATT averages them by cohort shares. Covariates that vary within units enter linearly."
+msgstr "<b>Sun &amp; Abraham</b>：含队列×事件时间效应的交互加权估计量，以从未被处理的个体为对照；总体 ATT 是它们按队列占比的平均。在个体内部变化的协变量以线性方式纳入。"
+
+#: R code
+msgid "<b>Borusyak, Jaravel &amp; Spiess</b>: unit and period effects are fitted on untreated observations only and used to impute each treated observation's counterfactual; the effect is the average treated-minus-imputed gap. Pre-treatment coefficients come from BJS's pre-trend regression on untreated observations only, so they are a genuine test of the assumption behind the imputation. Sampling weights are not available for this estimator."
+msgstr "<b>Borusyak, Jaravel &amp; Spiess</b>：个体和时期效应只在未处理的观测上拟合，并用来为每个被处理的观测插补反事实；效应是被处理值减去插补值之差的平均。处理前的系数来自 BJS 仅在未处理观测上做的事前趋势回归，因此它是对插补所依据假设的真正检验。该估计量不支持抽样权重。"
+
+#: R code
+msgid "<b>Gardner two-stage</b>: the same imputation as BJS, done as two regressions (did2s). Point estimates equal BJS; standard errors differ because of the variance estimator. Because the first stage also uses treated units' pre-periods, its pre-treatment coefficients are close to zero by construction and are not a pre-trend test."
+msgstr "<b>Gardner 两阶段估计</b>：与 BJS 相同的插补，通过两个回归完成（did2s）。点估计与 BJS 相同；由于方差估计量不同，标准误有差异。因为第一阶段也使用被处理个体的事前时期，所以其处理前的系数按构造就接近零，不是事前趋势检验。"
+
+#: R code
+msgid "<b>Extended TWFE (Wooldridge)</b>: one effect for every treated cohort-by-period cell, estimated in a regression with cohort and period effects (linear model) or with cohort and period dummies (Poisson and logit, no fixed effects); covariates enter demeaned within cohort and interacted with the cell effects, and also with cohort and period. Effects are the average change of the predicted outcome when the treatment is switched off, on the scale of the outcome, averaged over the treated observations (overall, by cohort, by calendar time and by event time), with delta-method standard errors. With linear models, no covariates and not-yet-treated controls it equals the imputation estimators; with covariates it differs from them, and Poisson and logit models suit counts and 0/1 outcomes. With never-treated controls pre-treatment effects are also estimated."
+msgstr "<b>扩展 TWFE（Wooldridge）</b>：对每个被处理的队列×时期单元格估计一个效应，用含队列和时期效应的回归（线性模型）或含队列和时期虚拟变量的回归（泊松和 logit，无固定效应）；协变量在队列内去均值后与单元格效应交互，也与队列和时期交互。效应是关闭处理时预测结果的平均变化，以结果变量的尺度表示，并对被处理的观测取平均（总体、按队列、按日历时间和按事件时间），标准误用 delta 方法。用线性模型、无协变量且以尚未被处理的个体为对照时，它等于插补估计量；有协变量时则不同；泊松和 logit 模型适用于计数和 0/1 结果变量。以从未被处理的个体为对照时，也会估计处理前的效应。"
+
+#: R code
+msgid "<b>Stacked DiD</b>: one sub-experiment per treatment cohort, using that cohort and clean controls (never treated, or not yet treated by the end of the event window), stacked with unit-by-experiment and period-by-experiment fixed effects. The aggregate weights cohorts by their size and by how many controls each uses, so it need not equal the other overall ATTs."
+msgstr "<b>堆叠 DiD</b>：每个处理队列与干净对照（从未被处理，或到事件窗口结束时仍未被处理的个体）构成一个子实验，用个体×子实验和时期×子实验固定效应堆叠。总体效应按队列规模和各队列所用对照的数量加权，所以不一定等于其他总体 ATT。"
+
+#: R code
+msgid "<p>Select an outcome, a unit ID, a time period and a treatment variable to estimate difference-in-differences effects.</p>"
+msgstr "<p>请选择结果变量、个体 ID、时期和处理变量，以估计双重差分效应。</p>"
+
+#: R code
+msgid "The event window must include at least one pre-period (e = -1) and one post-period (e = 0)."
+msgstr "事件窗口必须至少包含一个事前时期（e = -1）和一个事后时期（e = 0）。"
+
+#: R code
+msgid "Callaway & Sant'Anna did not run: %s"
+msgstr "Callaway & Sant'Anna 未能运行：%s"
+
+#: R code
+msgid "<p>%s: %s on %d units, standard errors clustered at the %s.</p>"
+msgstr "<p>%1$s：%2$s（%3$d 个个体），标准误按%4$s聚类。</p>"
+
+#: R code
+msgid "estimated"
+msgstr "已估计"
+
+#: R code
+msgid "did not run (%s)"
+msgstr "未能运行（%s）"
+
+#: R code
+msgid "level of the cluster variable"
+msgstr "聚类变量的层级"
+
+#: R code
+msgid "unit level"
+msgstr "个体层级"
+
+#: R code
+msgid "<p>Select an outcome, a group ID, a time period and a binary treatment. The treatment may switch on and off; groups that never change it serve as comparisons until they do.</p>"
+msgstr "<p>请选择结果变量、组 ID、时期和二元处理。处理可以开启也可以关闭；从未改变处理状态的组，在改变之前充当比较组。</p>"
+
+#: R code
+msgid "The treatment must have exactly two values (the second one is treated)."
+msgstr "处理必须恰好有两个取值（第二个取值为被处理）。"
+
+#: R code
+msgid "The time period must be whole numbers (a year or a period number)."
+msgstr "时期必须是整数（年份或期数）。"
+
+#: R code
+msgid "Fewer than 20 complete observations."
+msgstr "完整的观测少于 20 个。"
+
+#: R code
+msgid "<p>%d groups and %d periods. %d groups change their treatment (%d switch on from 0, %d switch off from 1); %d never change it."
+msgstr "<p>%d 个组，%d 个时期。有 %d 个组改变了处理状态（%d 个从 0 开启，%d 个从 1 关闭）；%d 个组从未改变。"
+
+#: R code
+msgid " %d row(s) with missing values were dropped."
+msgstr " 已剔除有缺失值的 %d 行。"
+
+#: R code
+msgid " Some periods are missing or unevenly spaced; the periods present are treated as consecutive, so check that this is what you intend."
+msgstr " 有些时期缺失或间隔不均匀；已出现的时期被当作连续的，请确认这符合您的意图。"
+
+#: R code
+msgid " The panel is unbalanced; groups are compared only in periods where they are observed."
+msgstr " 面板不平衡；各组只在被观测到的时期之间做比较。"
+
+#: R code
+msgid " Some effects or placebos cannot be estimated: no group has enough periods or comparison groups."
+msgstr " 有些效应或安慰剂无法估计：没有组拥有足够的时期或比较组。"
+
+#: R code
+msgid "Each effect compares, for groups that change their treatment, the change in the outcome from the period before the first change with the change of groups that have the same starting treatment and have not changed it yet. Effect 1 is the change in the period of the first switch (0 periods after it); placebos look the same number of periods before the switch. Effects of groups switching off are signed so that they estimate the effect of the treatment."
+msgstr "每个效应针对改变了处理状态的组，把结果变量自首次变化前一期以来的变化，与起始处理状态相同且尚未改变的组的变化相比较。效应 1 是首次切换当期（其后 0 期）的变化；安慰剂则在切换之前相同的期数处做同样的比较。关闭处理的组的效应已调整符号，使其估计的是处理的效应。"
+
+#: R code
+msgid "All placebos are zero"
+msgstr "所有安慰剂均为零"
+
+#: R code
+msgid "All effects are zero"
+msgstr "所有效应均为零"
+
+#: R code
+msgid "Placebo"
+msgstr "安慰剂"
+
+#: R code
+msgid "Effect"
+msgstr "效应"
+
+#: R code
+msgid "Periods from the first change in treatment"
+msgstr "距处理首次变化的期数"
+
+#: R code
+msgid "<p>Select an outcome, a unit ID, a time period, the first treated period of the unit's group (0 for never treated) and a 0/1 eligibility variable to estimate triple differences.</p>"
+msgstr "<p>请选择结果变量、个体 ID、时期、个体所在组首次被处理的时期（0 表示从未被处理）以及 0/1 的资格变量，以估计三重差分。</p>"
+
+#: R code
+msgid "<p>Eligible units: <b>%d</b>; ineligible units: <b>%d</b>.</p>"
+msgstr "<p>符合条件的个体：<b>%d</b>；不符合条件的个体：<b>%d</b>。</p>"
+
+#: R code
+msgid "The eligibility variable must contain both eligible (1) and ineligible (0) units."
+msgstr "资格变量必须同时包含符合条件的个体（1）和不符合条件的个体（0）。"
+
+#: R code
+msgid "<b>Triple difference (DDD)</b>: compares how the outcome of <i>eligible</i> units changes after the policy with how the outcome of <i>ineligible</i> units changes, in treated relative to control groups (Ortiz-Villavicencio &amp; Sant'Anna). It stays valid if a shock hits the whole treated group, as long as that shock would have affected eligible and ineligible units equally."
+msgstr "<b>三重差分（DDD）</b>：在处理组相对于控制组中，比较政策实施之后<i>符合条件</i>个体的结果变化与<i>不符合条件</i>个体的结果变化（Ortiz-Villavicencio &amp; Sant'Anna）。即使整个处理组受到冲击，只要这个冲击对符合条件和不符合条件的个体影响相同，它仍然有效。"
+
+#: R code
+msgid "<b>DiD, eligible only</b> ignores the ineligible units. If treated groups also experience a group-wide shock, this estimate absorbs it. <b>DiD, ineligible only</b> should be zero if the policy does not affect them; a non-zero estimate points to exactly such a shock, and is the amount by which the eligible-only DiD is off."
+msgstr "<b>DiD（仅符合条件者）</b>忽略不符合条件的个体。如果处理组同时遭遇整组冲击，该估计值会把它吸收进来。<b>DiD（仅不符合条件者）</b>在政策不影响他们时应为零；非零恰恰表明存在这样的冲击，其大小就是仅符合条件者的 DiD 的偏差。"
+
+#: R code
+msgid "Group-time effects use the "
+msgstr "组-时期效应以"
+
+#: R code
+msgid " groups as controls with a universal base period (g-1). Covariates enter the propensity-score and outcome models (method chosen above). Standard errors are analytical (influence-function based)."
+msgstr "组作为对照，并采用统一的基准期（g-1）。协变量进入倾向得分和结果模型（方法见上方的选择）。标准误是解析的（基于影响函数）。"
+
+#: R code
+msgid "<p>Select an outcome, a 0/1 variable marking the treated group, and a variable with the two periods (before and after). Add a unit ID if the same units are observed in both periods.</p>"
+msgstr "<p>请选择结果变量、标记处理组的 0/1 变量，以及含两个时期（之前和之后）的变量。若同一批个体在两个时期都被观测到，请加入个体 ID。</p>"
+
+#: R code
+msgid "<p>Select at least one estimator.</p>"
+msgstr "<p>请至少选择一个估计量。</p>"
+
+#: R code
+msgid "<b>%d</b> observations (%s). Before = <b>%s</b>, after = <b>%s</b>."
+msgstr "<b>%d</b> 个观测（%s）。之前 = <b>%s</b>，之后 = <b>%s</b>。"
+
+#: R code
+msgid "balanced panel of %d units"
+msgstr "%d 个个体的平衡面板"
+
+#: R code
+msgid "repeated cross-sections"
+msgstr "重复横截面"
+
+#: R code
+msgid "Dropped %d rows with missing values."
+msgstr "已剔除有缺失值的 %d 行。"
+
+#: R code
+msgid "Difference in changes"
+msgstr "变化量之差"
+
+#: R code
+msgid "<b>Regression DiD</b>: OLS of the outcome on group, period and their interaction (plus covariates entered linearly); the interaction is the ATT and equals the difference in changes of the group means when there are no covariates."
+msgstr "<b>回归 DiD</b>：把结果变量对组、时期及其交互项（以及以线性方式纳入的协变量）做 OLS 回归；交互项就是 ATT，没有协变量时等于各组均值变化之差。"
+
+#: R code
+msgid "<b>Doubly robust, IPW and outcome regression</b> (Sant'Anna &amp; Zhao 2020) use covariates to make the groups comparable before comparing their changes: IPW reweights the comparison group by a propensity score, outcome regression predicts the treated group's change from the comparison group, and the doubly robust estimators combine both and stay consistent if either model is right. Without covariates all estimators coincide."
+msgstr "<b>双重稳健、IPW 和结果回归</b>（Sant'Anna &amp; Zhao 2020）利用协变量使两组在比较其变化之前先变得可比：IPW 用倾向得分对比较组重新加权，结果回归由比较组预测处理组的变化，双重稳健估计量则把两者结合，只要其中一个模型正确就保持一致。没有协变量时所有估计量一致。"
+
+#: R code
+msgid "The identifying assumption is that, given the covariates, the treated group would have changed like the comparison group (parallel trends). With only two periods it cannot be tested from this data; the dashed line in the plot shows the counterfactual it implies."
+msgstr "识别假设是：给定协变量，处理组本会与比较组一样变化（平行趋势）。只有两个时期时，无法用这些数据来检验；图中的虚线显示它所隐含的反事实。"
+
+#: R code
+msgid "Standard errors are clustered by unit."
+msgstr "标准误按个体聚类。"
+
+#: R code
+msgid "Standard errors are heteroskedasticity-robust (repeated cross-sections)."
+msgstr "标准误对异方差稳健（重复横截面）。"
+
+#: R code
+msgid "<p>Select an outcome, a unit ID, a time period and a treatment variable to compare difference-in-differences estimators.</p>"
+msgstr "<p>请选择结果变量、个体 ID、时期和处理变量，以比较双重差分估计量。</p>"
+
+#: R code
+msgid "<b>TWFE</b>: regression of the outcome on the treatment indicator with unit and period fixed effects. With staggered adoption and heterogeneous or dynamic effects the coefficient is a weighted average that can put negative weights on some units, so it can differ from the other estimators even in sign. The event-study version uses leads and lags with e = -1 omitted."
+msgstr "<b>TWFE</b>：把结果变量对处理指示变量及个体和时期固定效应做回归。在交错处理且效应异质或动态变化时，该系数是一个可能给某些个体赋予负权重的加权平均，因此它甚至可能与其他估计量连符号都不同。事件研究版本使用去掉 e = -1 的先导和滞后项。"
+
+#: R code
+msgid "; the overall ATT averages post-treatment ATT(g,t) weighted by cohort size. Universal base period (g-1). On unbalanced panels it uses only units observed in every period."
+msgstr "。总体 ATT 是处理后 ATT(g,t) 按队列规模加权的平均。采用统一的基准期（g-1）。在不平衡面板上只使用在每个时期都被观测到的个体。"
+
+#: R code
+msgid "<b>Sun &amp; Abraham</b>: interaction-weighted estimator with cohort-by-event-time effects and never-treated units as controls; the overall ATT averages them by cohort shares."
+msgstr "<b>Sun &amp; Abraham</b>：含队列×事件时间效应的交互加权估计量，以从未被处理的个体为对照；总体 ATT 是它们按队列占比的平均。"
+
+#: R code
+msgid "<b>Borusyak, Jaravel &amp; Spiess</b>: unit and period effects are fitted on untreated observations only and used to impute each treated observation's counterfactual; the effect is the average treated-minus-imputed gap. The overall ATT averages over all treated observations. Pre-treatment coefficients come from BJS's pre-trend regression on untreated observations only, so they are a genuine test of the assumption behind the imputation."
+msgstr "<b>Borusyak, Jaravel &amp; Spiess</b>：个体和时期效应只在未处理的观测上拟合，并用来为每个被处理的观测插补反事实；效应是被处理值减去插补值之差的平均，总体 ATT 是对所有被处理观测的平均。处理前的系数来自 BJS 仅在未处理观测上做的事前趋势回归，因此它是对插补所依据假设的真正检验。"
+
+#: R code
+msgid "Wooldridge's extended TWFE is not listed separately: with never-treated controls its post-treatment effects equal the imputation estimates above, and with lead effects added it equals Sun &amp; Abraham."
+msgstr "Wooldridge 的扩展 TWFE 没有单独列出：以从未被处理的个体为对照时，它处理后的效应等于上面的插补估计值，加入先导项效应后则等于 Sun &amp; Abraham。"
+
+#: R code
+msgid "<b>Standard errors</b>: clustered at the %s. Callaway &amp; Sant'Anna uses its multiplier bootstrap (%s draws, seed %s) when bootstrap is selected or when clustering above the unit level, because the did package only supports such clustering through the bootstrap; the other estimators cluster analytically."
+msgstr "<b>标准误</b>：按%s聚类。当选择自助法，或在个体以上的层级聚类时，Callaway &amp; Sant'Anna 使用其乘数自助法（%s 次抽样，种子 %s），因为 did 包只能通过自助法支持这种聚类；其他估计量则解析地聚类。"
+
+#: R code
+msgid "<b>Covariates</b>: Callaway &amp; Sant'Anna uses them in the propensity-score and outcome models (method chosen above) and so can handle trends that depend on baseline characteristics. The other estimators enter covariates linearly in the regression (or first stage) next to the fixed effects, so only covariates that change over time within a unit matter for them."
+msgstr "<b>协变量</b>：Callaway &amp; Sant'Anna 把它们用在倾向得分和结果模型中（方法见上方的选择），因此能处理取决于基期特征的趋势。其他估计量把协变量以线性方式与固定效应一起放进回归（或第一阶段），所以只有在个体内部随时间变化的协变量才起作用。"
+
+#: R code
+msgid "<b>Inference</b>: TWFE, Sun-Abraham and stacked DiD use t(G-1) critical values and p-values with G clusters, as fixest and Stata's reghdfe do; Callaway-Sant'Anna, Borusyak-Jaravel-Spiess and Gardner use their packages' normal approximation. With few clusters (see the warning above) all of these can be too optimistic."
+msgstr "<b>推断</b>：TWFE、Sun-Abraham 和堆叠 DiD 与 fixest 及 Stata 的 reghdfe 一样，使用带 G 个聚类的 t(G-1) 临界值和 p 值；Callaway-Sant'Anna、Borusyak-Jaravel-Spiess 和 Gardner 使用各自的包所用的正态近似。聚类很少时（见上面的警告），它们都可能过于乐观。"
+
+#: R code
+msgid "Standard errors are clustered at the unit level. Differences between estimators can reflect different weighting of the same effects, different control groups, or bias from the TWFE specification, not only sampling error."
+msgstr "标准误按个体层级聚类。各估计量之间的差异，不仅可能来自抽样误差，也可能反映对同样效应的不同加权、不同的对照组，或 TWFE 设定带来的偏差。"
+
+#: R code
+msgid "<p>Select an outcome, a unit ID, a time period and a treatment variable to run difference-in-differences diagnostics.</p>"
+msgstr "<p>请选择结果变量、个体 ID、时期和处理变量，以运行双重差分诊断。</p>"
+
+#: R code
+msgid "<p>Select at least one diagnostic.</p>"
+msgstr "<p>请至少选择一项诊断。</p>"
+
+#: R code
+msgid "Static TWFE estimate"
+msgstr "静态 TWFE 估计值"
+
+#: R code
+msgid "All treated observations"
+msgstr "所有被处理的观测"
+
+#: R code
+msgid "Original (no violation allowed)"
+msgstr "原始值（不允许偏离）"
+
+#: R code
+msgid " (parallel trends)"
+msgstr "（平行趋势）"
+
+#: R code
+msgid "Original"
+msgstr "原始值"
+
+#: R code
+msgid "critical value %s: the test %s"
+msgstr "临界值 %s：检验%s"
+
+#: R code
+msgid "passes (no pre-treatment effect is significant)"
+msgstr "通过（没有处理前的效应显著）"
+
+#: R code
+msgid "rejects (at least one pre-treatment effect is significant)"
+msgstr "拒绝（至少有一个处理前的效应显著）"
+
+#: R code
+msgid "Joint Wald test of the pre-treatment effects, p"
+msgstr "处理前效应的联合 Wald 检验，p"
+
+#: R code
+msgid "chi-square %s with %d df"
+msgstr "卡方 %s，自由度 %d"
+
+#: R code
+msgid "Probability that the test rejects under parallel trends (size)"
+msgstr "平行趋势下检验拒绝的概率（size）"
+
+#: R code
+msgid "with %d pre-treatment effects the chance of a false alarm is above the nominal %s%%"
+msgstr "有 %d 个处理前效应时，误报的概率高于名义的 %s%%"
+
+#: R code
+msgid "Power against a trend of %s per period"
+msgstr "对每期 %s 的趋势的功效"
+
+#: R code
+msgid "a violation growing %s per period would be detected with this probability"
+msgstr "每期增大 %s 的偏离会以这个概率被检出"
+
+#: R code
+msgid "Slope detected with 50% power"
+msgstr "以 50% 的功效检出的斜率"
+
+#: R code
+msgid "per event period; the violation at event time e is slope x (e + 1)"
+msgstr "每个事件期；事件时间 e 处的偏离为 斜率 × (e + 1)"
+
+#: R code
+msgid "Slope detected with 80% power"
+msgstr "以 80% 的功效检出的斜率"
+
+#: R code
+msgid "If the bias in a post-treatment effect is as large as the estimated effect, a violation of parallel trends that the pre-test would usually miss could account for the whole effect."
+msgstr "如果处理后效应中的偏差与估计出的效应一样大，那么事前检验通常会漏掉的平行趋势偏离，就足以解释整个效应。"
+
+#: R code
+msgid "Detected with 50% power"
+msgstr "以 50% 的功效检出"
+
+#: R code
+msgid "Detected with 80% power"
+msgstr "以 80% 的功效检出"
+
+#: R code
+msgid "Hypothesized trend"
+msgstr "假设的趋势"
+
+#: R code
+msgid "Lines: linear violations of parallel trends through the reference period that the pre-test rejects with the stated probability"
+msgstr "线条：经过基准期的平行趋势的线性偏离，事前检验以所示概率拒绝它们"
+
+#: R code
+msgid "<b>Goodman-Bacon decomposition</b>: the static TWFE coefficient is a weighted average of all two-group, two-period comparisons. Comparisons of <i>later</i> against <i>earlier</i> treated units use already-treated units as controls and can bias the estimate when effects grow over time."
+msgstr "<b>Goodman-Bacon 分解</b>：静态 TWFE 系数是所有两组两期比较的加权平均。把<i>较晚</i>被处理的个体与<i>较早</i>被处理的个体相比较时，会把已被处理的个体当作对照，当效应随时间增大时，可能使估计值产生偏差。"
+
+#: R code
+msgid "Here %.0f%% of the TWFE weight is on later-vs-earlier-treated comparisons."
+msgstr "这里 TWFE 权重的 %.0f%% 落在“较晚对较早被处理”的比较上。"
+
+#: R code
+msgid "<b>TWFE weights</b>: the TWFE coefficient equals a weighted sum of the effects of all treated observations. Negative weights mean some treated observations enter with the wrong sign, so the coefficient need not be a sensible average of effects."
+msgstr "<b>TWFE 权重</b>：TWFE 系数等于所有被处理观测的效应的加权和。负权重意味着某些被处理的观测以相反的符号进入，因此该系数不一定是效应的合理平均。"
+
+#: R code
+msgid "Here %d of %d treated observations (%.1f%%) carry negative weight, summing to %.3f."
+msgstr "这里 %2$d 个被处理观测中有 %1$d 个（%3$.1f%%）带有负权重，权重之和为 %4$.3f。"
+
+#: R code
+msgid "<b>Pre-trend tests</b> are joint Wald tests that all pre-treatment effects are zero. TWFE pre-trends can be contaminated by effect heterogeneity just like its post-treatment estimates. Not rejecting does not prove parallel trends: pre-tests can have low power and passing them can distort later inference (Roth 2022). The Callaway-Sant'Anna test uses all pre-treatment group-time effects regardless of the event window."
+msgstr "<b>事前趋势检验</b>是检验处理前的效应是否全为零的联合 Wald 检验。TWFE 的事前趋势和它处理后的估计一样，可能被效应异质性污染。未能拒绝并不证明平行趋势成立：事前检验的功效可能很低，而通过它还可能扭曲后续的推断（Roth 2022）。Callaway-Sant'Anna 的检验使用全部处理前的组-时期效应，与事件窗口无关。"
+
+#: R code
+msgid "<b>HonestDiD</b> (Rambachan &amp; Roth 2023) reports confidence intervals that stay valid if parallel trends fail after treatment by up to Mbar times the largest violation seen before treatment. Mbar = 0 assumes parallel trends hold; the value of Mbar at which the interval first includes zero shows how robust the finding is."
+msgstr "<b>HonestDiD</b>（Rambachan &amp; Roth 2023）给出的置信区间，在处理后平行趋势被破坏的程度至多为处理前所见最大偏离的 Mbar 倍时仍然有效。Mbar = 0 假定平行趋势成立；区间首次包含零时的 Mbar 取值，显示该发现有多稳健。"
+
+#: R code
+msgid "<b>Pre-trend power</b> (Roth 2022): the usual pre-test passes if no pre-treatment effect is individually significant. This reports the probability that it would reject if parallel trends failed by a linear trend through the reference period (the bias at event time e is slope x (e + 1)), and the slopes that the test detects with 50 and 80 percent power. A pre-test with low power passes even when the trend is large enough to explain the whole effect; with several pre-treatment effects it also rejects too often when trends are parallel."
+msgstr "<b>事前趋势的功效</b>（Roth 2022）：通常的事前检验在没有任何一个处理前效应单独显著时就算通过。这里报告的是：若平行趋势因一条过基准期的线性趋势而被破坏（事件时间 e 处的偏差为 斜率 × (e + 1)），检验会拒绝的概率，以及检验以 50% 和 80% 的功效检出的斜率。功效低的事前检验，即使趋势大到足以解释整个效应也会通过；而且有多个处理前效应时，即使趋势平行，它也会拒绝得过于频繁。"
+
+#: R code
+msgid "<p>Select a unit ID, a time period and a treatment variable to check the panel before estimating. Problems are listed rather than stopping the analysis.</p>"
+msgstr "<p>请选择个体 ID、时期和处理变量，以便在估计之前检查面板。问题会被列出，而不会中止分析。</p>"
+
+#: R code
+msgid "Problem"
+msgstr "问题"
+
+#: R code
+msgid "Showing %d of %d units"
+msgstr "显示 %2$d 个个体中的 %1$d 个"
+
+#: R code
+msgid "<p>Select an outcome, a unit ID, a time period, the first treated period (0 for never treated) and a dose variable (the amount of treatment a unit receives once treated, 0 if untreated).</p>"
+msgstr "<p>请选择结果变量、个体 ID、时期、首次被处理的时期（0 表示从未被处理）和剂量变量（个体被处理后所接受的处理量，未处理为 0）。</p>"
+
+#: R code
+msgid "<p>Dose among treated units: min %.3g, median %.3g, max %.3g.</p>"
+msgstr "<p>被处理个体的剂量：最小 %.3g，中位数 %.3g，最大 %.3g。</p>"
+
+#: R code
+msgid "Average effect of the treatment (ATT)"
+msgstr "处理的平均效应（ATT）"
+
+#: R code
+msgid "Average marginal effect of dose (ACRT)"
+msgstr "剂量的平均边际效应（ACRT）"
+
+#: R code
+msgid "<p><b>ATT(d)</b> is the average effect on units that received dose d, compared with what would have happened with no treatment. <b>ACRT(d)</b> is the average marginal effect: how much the outcome changes per extra unit of dose around d. The overall ATT and ACRT average these over the treated units' doses.</p>"
+msgstr "<p><b>ATT(d)</b> 是对接受剂量 d 的个体、相对于没有处理时的平均效应。<b>ACRT(d)</b> 是平均边际效应：在 d 附近每多一个单位剂量，结果变量变化多少。总体 ATT 和 ACRT 是它们对被处理个体的剂量取平均。</p>"
+
+#: R code
+msgid "<p>Estimates use a B-spline dose-response of the chosen degree and number of interior knots (Callaway, Goodman-Bacon &amp; Sant'Anna 2024). The strong version of parallel trends needed to compare effects across doses is stronger than the usual assumption for a binary treatment: units with different doses must have shared the same untreated trend, so ATT(d) differences can also reflect selection into dose. Standard errors are analytical and pointwise (not simultaneous bands); covariates are not used here.</p>"
+msgstr "<p>估计使用所选次数和内部结点个数的 B 样条剂量反应（Callaway, Goodman-Bacon &amp; Sant'Anna 2024）。要在不同剂量之间比较效应所需的强形式平行趋势，比二元处理的常规假设更强：剂量不同的个体必须共享同样的未处理趋势，所以 ATT(d) 的差异也可能反映对剂量的选择。标准误是解析的、逐点的（不是同时置信带）；这里不使用协变量。</p>"
+
+#: R code
+msgid "<p>Treated units' doses start well above zero while control units sit at dose 0, so a low-degree curve can be too smooth near the smallest doses. If the curve looks off there, raise the spline degree or add interior knots and check that the shape is stable.</p>"
+msgstr "<p>被处理个体的剂量远高于零，而对照个体的剂量为 0，所以低次曲线在最小剂量附近可能过于平滑。如果曲线在那里看起来不对，请提高样条次数或增加内部结点，并检查形状是否稳定。</p>"
+
+#: R code
+msgid "<p>%d units with missing periods were set aside: the estimator needs units observed in every period.</p>"
+msgstr "<p>已搁置有缺失时期的 %d 个个体：该估计量需要在每个时期都被观测到的个体。</p>"
+
+#: R code
+msgid "Treated vs Untreated"
+msgstr "被处理对未处理"
+
+#: R code
+msgid "Earlier vs Later Treated"
+msgstr "较早对较晚被处理"
+
+#: R code
+msgid "Later vs Earlier Treated"
+msgstr "较晚对较早被处理"
+
+#: R code
+msgid "never-treated"
+msgstr "从未被处理的"
+
+#: R code
+msgid "not-yet-treated"
+msgstr "尚未被处理的"
+
+#: R code
+msgid "balanced"
+msgstr "平衡"
+
+#: R code
+msgid "unbalanced"
+msgstr "不平衡"
+
+#: R code
+msgid "none"
+msgstr "无"
+
+#: R code
+msgid "Largest |t| among the pre-treatment effects"
+msgstr "处理前效应中最大的 |t|"
+
+#: guide
+msgid "Dataset"
+msgstr "数据集"
+
+#: guide
+msgid "Sampling weights"
+msgstr "抽样权重"
+

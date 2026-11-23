@@ -1,3 +1,4 @@
+if (!exists("xl", mode = "function")) xl <- function(text) text   # translator; the full version is defined in core_prepare.R
 # Core layer: power of the conventional pre-trend test (Roth, 2022, "Pretest with caution").
 # The pre-test passes when no pre-treatment event-study coefficient is individually significant (the "no individually significant" test);
 # it rejects if any |beta_k| / se_k exceeds the critical value. Power against a hypothesized violation of parallel trends is the probability of
@@ -30,7 +31,7 @@ dc_pt_slope <- function(sigma_pre, e_pre, ref = -1, target = 0.5, crit = stats::
 dc_pretrend <- function(prep, slope = NA_real_, level = 0.95, targets = c(0.5, 0.8), ref = -1) {
     crit <- stats::qnorm(1 - (1 - level) / 2)
     pre <- which(prep$e < ref); post <- which(prep$e > ref)
-    if (!length(pre)) stop("The pre-trend power needs at least one pre-treatment period besides the reference period.", call. = FALSE)
+    if (!length(pre)) stop(xl("The pre-trend power needs at least one pre-treatment period besides the reference period."), call. = FALSE)
     sp <- as.matrix(prep$sigma)[pre, pre, drop = FALSE]; bp <- prep$beta[pre]; ep <- prep$e[pre]
     tstat <- bp / sqrt(diag(sp))
     size <- dc_pt_reject(rep(0, length(pre)), sp, crit)

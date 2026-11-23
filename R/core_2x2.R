@@ -1,3 +1,4 @@
+if (!exists("xl", mode = "function")) xl <- function(text) text   # translator; the full version is defined in core_prepare.R
 # Core layer: classic two-group, two-period DiD. No jamovi dependencies.
 #
 # `group`: 0/1 variable (1 = treated group); `period`: variable with exactly two values, the
@@ -8,7 +9,7 @@ dc_prepare22 <- function(data, y, group, period, id = NULL, covs = NULL) {
     pv <- data[[period]]
     lev <- if (is.factor(pv)) levels(droplevels(pv)) else sort(unique(pv[!is.na(pv)]))
     if (length(lev) != 2)
-        stop(sprintf("The period variable must have exactly two values (before and after); it has %d.", length(lev)))
+        stop(sprintf(xl("The period variable must have exactly two values (before and after); it has %d."), length(lev)))
     df <- data.frame(
         dc_y = dc_num(data[[y]]),
         dc_g = dc_num(data[[group]]),
@@ -17,10 +18,10 @@ dc_prepare22 <- function(data, y, group, period, id = NULL, covs = NULL) {
     df$dc_post[is.na(pv)] <- NA
     b <- dc_first_bad(data[[y]], df$dc_y)
     if (!is.null(b))
-        stop(sprintf("The outcome variable must be numeric: %s values such as '%s' are not numbers.", b[1], b[2]))
+        stop(sprintf(xl("The outcome variable must be numeric: %s values such as '%s' are not numbers."), b[1], b[2]))
     b <- dc_first_bad(data[[group]], df$dc_g)
     if (!is.null(b))
-        stop(sprintf("The treated-group variable must be numeric 0/1: %s values such as '%s' are not numbers. Recode it to 0 and 1.", b[1], b[2]))
+        stop(sprintf(xl("The treated-group variable must be numeric 0/1: %s values such as '%s' are not numbers. Recode it to 0 and 1."), b[1], b[2]))
     if (!is.null(id))
         df$dc_id <- as.character(data[[id]])
     cb <- dc_build_covs(data, covs)
@@ -30,23 +31,22 @@ dc_prepare22 <- function(data, y, group, period, id = NULL, covs = NULL) {
     df <- df[stats::complete.cases(df), , drop = FALSE]
     n_missing <- n_input - nrow(df)
     if (!all(df$dc_g %in% c(0, 1)))
-        stop("The group variable must contain only 0 (comparison group) and 1 (treated group).")
+        stop(xl("The group variable must contain only 0 (comparison group) and 1 (treated group)."))
     panel <- !is.null(id)
     if (panel) {
         df$dc_id <- match(df$dc_id, unique(df$dc_id))
         if (anyDuplicated(df[, c("dc_id", "dc_post")]))
-            stop("Some units have more than one row in the same period.")
+            stop(xl("Some units have more than one row in the same period."))
         cnt <- table(df$dc_id)
         if (any(cnt != 2))
-            stop("With a unit ID every unit must be observed in both periods (balanced two-period panel). ",
-                 "Remove the unit ID to treat the data as repeated cross-sections.")
+            stop(xl("With a unit ID every unit must be observed in both periods (balanced two-period panel). Remove the unit ID to treat the data as repeated cross-sections."))
         if (any(stats::ave(df$dc_g, df$dc_id, FUN = function(v) length(unique(v))) > 1))
-            stop("The group variable must be constant within each unit.")
+            stop(xl("The group variable must be constant within each unit."))
         df <- df[order(df$dc_id, df$dc_post), , drop = FALSE]
     }
     cells <- table(df$dc_g, df$dc_post)
     if (any(dim(cells) < 2) || any(cells == 0))
-        stop("Each combination of group and period needs at least one observation.")
+        stop(xl("Each combination of group and period needs at least one observation."))
     covmap <- cb$map
     list(data = df, panel = panel, labels = as.character(lev), covs = covmap,
          info = list(n_obs = nrow(df), n_units = if (panel) length(unique(df$dc_id)) else NA_integer_,

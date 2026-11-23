@@ -1,3 +1,4 @@
+if (!exists("xl", mode = "function")) xl <- function(text) text   # translator; the full version is defined in core_prepare.R
 # Core layer: estimator adapters. Each returns the same structure:
 #   list(method, ok, message, att, se, dynamic = data.frame(e, est, se), control)
 # `dynamic` always contains the reference period e = -1 (estimate 0, se NA).
@@ -67,7 +68,7 @@ dc_twfe <- function(d, min_e, max_e) {
         e <- as.numeric(sub(".*::", "", rownames(ce)))
         dc_out(method, att = ct["dc_d", 1], se = ct["dc_d", 2],
                dynamic = dc_dyn(e, ce[, 1], ce[, 2], min_e, max_e),
-               control = "Never + not-yet treated (implicit weights)",
+               control = xl("Never + not-yet treated (implicit weights)"),
                df = fixest::degrees_freedom(m, "t"), n_obs = stats::nobs(m), n_cl = length(unique(df$dc_cl)))
     }, error = function(e) dc_fail(method, e))
 }
@@ -82,7 +83,7 @@ dc_twfe <- function(d, min_e, max_e) {
 dc_sa_core <- function(d) {
     df <- d$data
     if (d$info$n_never == 0)
-        stop("Sun-Abraham in this module needs a never-treated group.")
+        stop(xl("Sun-Abraham in this module needs a never-treated group."))
     df$dc_gf <- factor(df$dc_g)   # factor so i() builds one coefficient per cohort
     cx <- dc_cov_expr(d)
     f <- if (is.null(cx)) dc_y ~ i(dc_rel, dc_gf, ref = -1, ref2 = "0") | dc_id + dc_t
@@ -93,7 +94,7 @@ dc_sa_core <- function(d) {
     mt <- regmatches(names(b), regexec("^dc_rel::(-?[0-9]+):dc_gf::([0-9]+)$", names(b)))
     ok <- lengths(mt) == 3
     if (!any(ok))
-        stop("Could not identify cohort-by-event-time coefficients.")
+        stop(xl("Could not identify cohort-by-event-time coefficients."))
     cells <- data.frame(idx = which(ok),
                         e = as.numeric(vapply(mt[ok], `[`, "", 2)),
                         g = as.numeric(vapply(mt[ok], `[`, "", 3)))
@@ -122,7 +123,7 @@ dc_sa <- function(d, min_e, max_e) {
         core <- dc_sa_core(d)
         dc_out(method, att = core$att, se = core$se_att,
                dynamic = dc_dyn(core$e, core$est, sqrt(diag(core$V)), min_e, max_e),
-               control = "Never treated", df = core$df, n_obs = core$n_obs,
+               control = xl("Never treated"), df = core$df, n_obs = core$n_obs,
                n_cl = length(unique(d$data$dc_cl)))
     }, error = function(e) dc_fail(method, e))
 }
@@ -148,7 +149,7 @@ dc_cs <- function(d, min_e, max_e, control = c("nevertreated", "notyettreated"),
         d <- dc_balanced_subset(d)
         df <- d$data
         if (control == "nevertreated" && d$info$n_never == 0)
-            stop("No never-treated units: choose 'Not yet treated' as control group.")
+            stop(xl("No never-treated units: choose 'Not yet treated' as control group."))
         cx <- dc_cov_expr(d, fe = FALSE)
         xf <- if (is.null(cx)) ~1 else eval(bquote(~ .(cx)))
         clustered <- isTRUE(d$info$cluster)
@@ -178,10 +179,10 @@ dc_cs <- function(d, min_e, max_e, control = c("nevertreated", "notyettreated"),
                 group = data.frame(g = grp$egt, est = grp$att.egt, se = grp$se.egt),
                 calendar = data.frame(t = cal$egt, est = cal$att.egt, se = cal$se.egt))
         }
-        ctl <- if (control == "nevertreated") "Never treated" else "Not yet treated"
-        if (use_boot) ctl <- paste0(ctl, "; bootstrap SE (", reps, " draws)")
+        ctl <- if (control == "nevertreated") xl("Never treated") else xl("Not yet treated")
+        if (use_boot) ctl <- paste0(ctl, xl("; bootstrap SE ("), reps, xl(" draws)"))
         if (!is.null(d$info$n_unbalanced_dropped))
-            ctl <- paste0(ctl, sprintf("; %d units with missing periods set aside", d$info$n_unbalanced_dropped))
+            ctl <- paste0(ctl, sprintf(xl("; %d units with missing periods set aside"), d$info$n_unbalanced_dropped))
         dc_out(method, att = simple$overall.att, se = simple$overall.se,
                dynamic = dc_dyn(dyn$egt, dyn$att.egt, dyn$se.egt, min_e, max_e),
                control = ctl, extra = extra, n_obs = nrow(df), n_cl = length(unique(df$dc_cl)))
@@ -199,7 +200,7 @@ dc_bjs <- function(d, min_e, max_e) {
     method <- "Borusyak-Jaravel-Spiess"
     tryCatch({
         if (isTRUE(d$info$weighted))
-            stop("didimputation has no sampling weights, so Borusyak-Jaravel-Spiess is skipped when a weight variable is used.")
+            stop(xl("didimputation has no sampling weights, so Borusyak-Jaravel-Spiess is skipped when a weight variable is used."))
         df <- d$data
         cx <- dc_cov_expr(d)
         fs <- if (is.null(cx)) NULL else eval(bquote(~ .(cx) | dc_id + dc_t))
@@ -234,7 +235,7 @@ dc_bjs <- function(d, min_e, max_e) {
         }
         dc_out(method, att = all[["est"]], se = all[["se"]],
                dynamic = dc_dyn(post, est, se, min_e, max_e),
-               control = "Untreated observations (imputed counterfactual)",
+               control = xl("Untreated observations (imputed counterfactual)"),
                n_obs = nrow(df), n_cl = length(unique(df$dc_cl)))
     }, error = function(e) dc_fail(method, e))
 }
@@ -265,7 +266,7 @@ dc_gardner <- function(d, min_e, max_e) {
         e <- es[match(rownames(cd), nm)]
         dc_out(method, att = cs["dc_d", 1], se = cs["dc_d", 2],
                dynamic = dc_dyn(e, cd[, 1], cd[, 2], min_e, max_e),
-               control = "Untreated observations (imputed counterfactual)",
+               control = xl("Untreated observations (imputed counterfactual)"),
                n_obs = nrow(df), n_cl = length(unique(df$dc_cl)))
     }, error = function(e) dc_fail(method, e))
 }
@@ -291,7 +292,7 @@ dc_stacked <- function(d, min_e, max_e) {
         })
         stacks <- stacks[!vapply(stacks, is.null, TRUE)]
         if (!length(stacks))
-            stop("No cohort has clean controls inside the event window.")
+            stop(xl("No cohort has clean controls inside the event window."))
         st <- do.call(rbind, stacks)
         st$dc_ue <- paste(st$dc_id, st$dc_stack)
         st$dc_te <- paste(st$dc_t, st$dc_stack)
@@ -310,7 +311,7 @@ dc_stacked <- function(d, min_e, max_e) {
         e <- as.numeric(sub("^dc_erel::(-?[0-9]+):dc_trt$", "\\1", rownames(ce)))
         dc_out(method, att = ct["dc_trtpost", 1], se = ct["dc_trtpost", 2],
                dynamic = dc_dyn(e, ce[, 1], ce[, 2], min_e, max_e),
-               control = sprintf("Clean controls per cohort (%d sub-experiments)", length(stacks)),
+               control = sprintf(xl("Clean controls per cohort (%d sub-experiments)"), length(stacks)),
                df = fixest::degrees_freedom(m, "t"), n_obs = stats::nobs(m), n_cl = length(unique(st$dc_cl)))
     }, error = function(e) dc_fail(method, e))
 }

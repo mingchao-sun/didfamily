@@ -1,3 +1,4 @@
+if (!exists("xl", mode = "function")) xl <- function(text) text   # translator; the full version is defined in core_prepare.R
 # Core layer: triple differences (DDD). Needs a first-treated-period variable defined for
 # the unit's group and a 0/1 eligibility (partition) variable within the group.
 # Only eligible units in treated groups are affected by the policy; ineligible units share
@@ -11,7 +12,7 @@ dc_ddd <- function(d, min_e, max_e, control = c("nevertreated", "notyettreated")
     tryCatch({
         d <- dc_balanced_subset(d)
         if (control == "nevertreated" && d$info$n_never == 0)
-            stop("No never-treated groups: choose 'Not yet treated' as control group.")
+            stop(xl("No never-treated groups: choose 'Not yet treated' as control group."))
         cx <- dc_cov_expr(d, fe = FALSE)
         xf <- if (is.null(cx)) ~1 else eval(bquote(~ .(cx)))
         fit <- triplediff::ddd(yname = "dc_y", tname = "dc_t", idname = "dc_id", gname = "dc_g",
@@ -22,7 +23,7 @@ dc_ddd <- function(d, min_e, max_e, control = c("nevertreated", "notyettreated")
         es <- triplediff::agg_ddd(fit, type = "eventstudy", min_e = min_e, max_e = max_e)$aggte_ddd
         dc_out(method, att = simple$overall.att, se = simple$overall.se,
                dynamic = dc_dyn(es$egt, es$att.egt, es$se.egt, min_e, max_e),
-               control = if (control == "nevertreated") "Never-treated groups" else "Not-yet-treated groups")
+               control = if (control == "nevertreated") xl("Never-treated groups") else xl("Not-yet-treated groups"))
     }, error = function(e) dc_fail(method, e))
 }
 

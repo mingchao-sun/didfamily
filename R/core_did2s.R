@@ -1,3 +1,4 @@
+if (!exists("xl", mode = "function")) xl <- function(text) text   # translator; the full version is defined in core_prepare.R
 # Two-stage difference-in-differences (Gardner 2022) with the GMM / influence-function
 # variance of Butts & Gardner. This is a port of the estimator in the 'did2s' package
 # (Kyle Butts, MIT licence, Copyright 2021 did2s authors): functions did2s(), did2s_estimate()
@@ -10,7 +11,7 @@ dc_robust_solve <- function(X, Y) {
     XtY <- if (is.vector(Y)) Matrix::crossprod(X, Y)
            else if (nrow(Y) == nrow(X)) Matrix::crossprod(X, Y)
            else if (nrow(Y) == ncol(X)) Y
-           else stop("Incompatible dimensions between X and Y")
+           else stop(xl("Incompatible dimensions between X and Y"))
     XtX <- Matrix::crossprod(X)
     tryCatch(Matrix::solve(XtX, XtY), error = function(e) {
         SVD <- svd(as.matrix(XtX))
@@ -67,6 +68,6 @@ dc_did2s <- function(data, yname, first_stage, second_stage, treatment, cluster_
         Matrix::tcrossprod(Matrix::rowSums(IF[, i, drop = FALSE]))))
     cov <- as.matrix(cov)
     rownames(cov) <- colnames(cov) <- names(est$second_stage$coefficients)
-    vl <- list(cov); names(vl) <- sprintf("Corrected Clustered (%s)", cluster_var)
+    vl <- list(cov); names(vl) <- sprintf(xl("Corrected Clustered (%s)"), cluster_var)
     base::suppressWarnings(summary(est$second_stage, vcov = vl))
 }

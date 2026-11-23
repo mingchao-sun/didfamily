@@ -1,3 +1,4 @@
+if (!exists("xl", mode = "function")) xl <- function(text) text   # translator; the full version is defined in core_prepare.R
 # Core layer: shared runner for the single-estimator analyses (TWFE, Callaway-Sant'Anna, Sun-Abraham,
 # Borusyak-Jaravel-Spiess, Gardner, stacked DiD). Each analysis class in R/did<key>.b.R is a thin
 # wrapper around dc_single_run(); the estimators themselves are the dc_* functions of
@@ -5,36 +6,19 @@
 
 dc_single_notes <- function(key, o) {
     switch(key,
-        twfe = paste0("<b>TWFE</b>: regression of the outcome on the treatment indicator with unit and period fixed effects. ",
-            "With staggered adoption and heterogeneous or dynamic effects the coefficient is a weighted average that can put negative weights ",
-            "on some units, so it can differ from the heterogeneity-robust estimators even in sign. The event-study version uses leads and lags ",
-            "with e = -1 omitted. Use 'Bacon, Pre-trend and HonestDiD' to see the weights, or 'Compare DiD Estimators' to compare with robust estimators."),
-        cs = paste0("<b>Callaway &amp; Sant'Anna</b>: group-time effects ATT(g,t) compared with ",
-            if (identical(o$csControl, "notyettreated")) "not-yet-treated units" else "never-treated units",
-            "; the overall ATT averages post-treatment ATT(g,t) weighted by cohort size. Universal base period (g-1). ",
-            "On unbalanced panels it uses only units observed in every period. Covariates enter the propensity-score and outcome models ",
-            "(method chosen above). The multiplier bootstrap is used when selected or when clustering above the unit level."),
-        sa = paste0("<b>Sun &amp; Abraham</b>: interaction-weighted estimator with cohort-by-event-time effects and never-treated units as controls; ",
-            "the overall ATT averages them by cohort shares. Covariates that vary within units enter linearly."),
-        bjs = paste0("<b>Borusyak, Jaravel &amp; Spiess</b>: unit and period effects are fitted on untreated observations only and used to impute each ",
-            "treated observation's counterfactual; the effect is the average treated-minus-imputed gap. Pre-treatment coefficients come from BJS's ",
-            "pre-trend regression on untreated observations only, so they are a genuine test of the assumption behind the imputation. ",
-            "Sampling weights are not available for this estimator."),
-        gardner = paste0("<b>Gardner two-stage</b>: the same imputation as BJS, done as two regressions (did2s). Point estimates equal BJS; ",
-            "standard errors differ because of the variance estimator. Because the first stage also uses treated units' pre-periods, its pre-treatment ",
-            "coefficients are close to zero by construction and are not a pre-trend test."),
-        etwfe = paste0("<b>Extended TWFE (Wooldridge)</b>: one effect for every treated cohort-by-period cell, estimated in a regression with cohort and period effects ",
-            "(linear model) or with cohort and period dummies (Poisson and logit, no fixed effects); covariates enter demeaned within cohort and interacted with the cell effects, ",
-            "and also with cohort and period. Effects are the average change of the predicted outcome when the treatment is switched off, on the scale of the outcome, averaged ",
-            "over the treated observations (overall, by cohort, by calendar time and by event time), with delta-method standard errors. With linear models, no covariates and not-yet-treated ",
-            "controls it equals the imputation estimators; with covariates it differs from them, and Poisson and logit models suit counts and 0/1 outcomes. With never-treated controls ",
-            "pre-treatment effects are also estimated."),
-        stacked = paste0("<b>Stacked DiD</b>: one sub-experiment per treatment cohort, using that cohort and clean controls (never treated, or not yet ",
-            "treated by the end of the event window), stacked with unit-by-experiment and period-by-experiment fixed effects. The aggregate weights ",
-            "cohorts by their size and by how many controls each uses, so it need not equal the other overall ATTs."))
+        twfe = paste0(xl("<b>TWFE</b>: regression of the outcome on the treatment indicator with unit and period fixed effects. With staggered adoption and heterogeneous or dynamic effects the coefficient is a weighted average that can put negative weights on some units, so it can differ from the heterogeneity-robust estimators even in sign. The event-study version uses leads and lags with e = -1 omitted. Use 'Bacon, Pre-trend and HonestDiD' to see the weights, or 'Compare DiD Estimators' to compare with robust estimators.")),
+        cs = paste0(xl("<b>Callaway &amp; Sant'Anna</b>: group-time effects ATT(g,t) compared with "),
+            if (identical(o$csControl, "notyettreated")) xl("not-yet-treated units") else xl("never-treated units"),
+            xl("; the overall ATT averages post-treatment ATT(g,t) weighted by cohort size. Universal base period (g-1). On unbalanced panels it uses only units observed in every period. Covariates enter the propensity-score and outcome models (method chosen above). The multiplier bootstrap is used when selected or when clustering above the unit level.")),
+        sa = paste0(xl("<b>Sun &amp; Abraham</b>: interaction-weighted estimator with cohort-by-event-time effects and never-treated units as controls; the overall ATT averages them by cohort shares. Covariates that vary within units enter linearly.")),
+        bjs = paste0(xl("<b>Borusyak, Jaravel &amp; Spiess</b>: unit and period effects are fitted on untreated observations only and used to impute each treated observation's counterfactual; the effect is the average treated-minus-imputed gap. Pre-treatment coefficients come from BJS's pre-trend regression on untreated observations only, so they are a genuine test of the assumption behind the imputation. Sampling weights are not available for this estimator.")),
+        gardner = paste0(xl("<b>Gardner two-stage</b>: the same imputation as BJS, done as two regressions (did2s). Point estimates equal BJS; standard errors differ because of the variance estimator. Because the first stage also uses treated units' pre-periods, its pre-treatment coefficients are close to zero by construction and are not a pre-trend test.")),
+        etwfe = paste0(xl("<b>Extended TWFE (Wooldridge)</b>: one effect for every treated cohort-by-period cell, estimated in a regression with cohort and period effects (linear model) or with cohort and period dummies (Poisson and logit, no fixed effects); covariates enter demeaned within cohort and interacted with the cell effects, and also with cohort and period. Effects are the average change of the predicted outcome when the treatment is switched off, on the scale of the outcome, averaged over the treated observations (overall, by cohort, by calendar time and by event time), with delta-method standard errors. With linear models, no covariates and not-yet-treated controls it equals the imputation estimators; with covariates it differs from them, and Poisson and logit models suit counts and 0/1 outcomes. With never-treated controls pre-treatment effects are also estimated.")),
+        stacked = paste0(xl("<b>Stacked DiD</b>: one sub-experiment per treatment cohort, using that cohort and clean controls (never treated, or not yet treated by the end of the event window), stacked with unit-by-experiment and period-by-experiment fixed effects. The aggregate weights cohorts by their size and by how many controls each uses, so it need not equal the other overall ATTs.")))
 }
 
 dc_single_run <- function(self, key) {
+    dc_tr_set(self)
     o <- self$options
     info <- self$results$info
     dc_hide_empty(self, c("dep", "id", "time", "treat"))
@@ -43,12 +27,11 @@ dc_single_run <- function(self, key) {
 
     if (is.null(o$dep) || is.null(o$id) || is.null(o$time) || is.null(o$treat)) {
         info$setContent(paste0(
-            "<p>Select an outcome, a unit ID, a time period and a treatment ",
-            "variable to estimate difference-in-differences effects.</p>"))
+            xl("<p>Select an outcome, a unit ID, a time period and a treatment variable to estimate difference-in-differences effects.</p>")))
         return()
     }
     if (o$maxE < 0 || o$minE > -1)
-        jmvcore::reject("The event window must include at least one pre-period (e = -1) and one post-period (e = 0).", code = "")
+        jmvcore::reject(xl("The event window must include at least one pre-period (e = -1) and one post-period (e = 0)."), code = "")
 
     wvar <- if (key %in% c("bjs", "etwfe")) NULL else o$weights
     d <- tryCatch(
@@ -115,7 +98,7 @@ dc_single_run <- function(self, key) {
             self$results$gtPlot$setState(gt)
         }
     } else if (is_cs && !r$ok) {
-        msg <- paste("Callaway & Sant'Anna did not run:", r$message)
+        msg <- sprintf(xl("Callaway & Sant'Anna did not run: %s"), r$message)
         if (isTRUE(o$aggGroup))    self$results$groupTab$setNote("err", msg)
         if (isTRUE(o$aggCalendar)) self$results$calTab$setNote("err", msg)
     }
@@ -136,13 +119,14 @@ dc_single_run <- function(self, key) {
         self$results$code$setContent(dc_code_compare(opts, d$info))
     }
 
-    run <- paste0("<p>", r$method, ": ", if (r$ok) "estimated" else paste("did not run (", r$message, ")"),
-        " on ", d$info$n_units, " units, standard errors clustered at the ",
-        if (length(o$cluster)) "level of the cluster variable" else "unit level", ".</p>")
+    run <- sprintf(xl("<p>%s: %s on %d units, standard errors clustered at the %s.</p>"), r$method,
+        if (r$ok) xl("estimated") else sprintf(xl("did not run (%s)"), r$message), d$info$n_units,
+        if (length(o$cluster)) xl("level of the cluster variable") else xl("unit level"))
     self$results$notes$setContent(dc_run_notes(paste0("did", key), o, run))
 }
 
 dc_single_plot <- function(image, ggtheme, o) {
+    dc_tr_set(o)
     state <- image$state
     if (is.null(state))
         return(FALSE)

@@ -1,3 +1,4 @@
+if (!exists("xl", mode = "function")) xl <- function(text) text   # translator; the full version is defined in core_prepare.R
 # Core layer: DiD with a continuous treatment (Callaway, Goodman-Bacon & Sant'Anna 2024) via contdid.
 # Needs a first-treated-period variable (0 = never treated) and a dose that is constant within
 # a unit (0 for untreated units).
@@ -15,7 +16,7 @@ dc_dose <- function(d, control = c("nevertreated", "notyettreated"), degree = 1,
     tryCatch({
         d <- dc_balanced_subset(d)
         if (control == "nevertreated" && d$info$n_never == 0)
-            stop("No never-treated units: choose 'Not yet treated' as control group.")
+            stop(xl("No never-treated units: choose 'Not yet treated' as control group."))
         fit <- contdid::cont_did(
             yname = "dc_y", dname = "dc_dose", gname = "dc_g", tname = "dc_t", idname = "dc_id",
             data = d$data, target_parameter = "level", aggregation = "dose",

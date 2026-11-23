@@ -1,3 +1,4 @@
+if (!exists("xl", mode = "function")) xl <- function(text) text   # translator; the full version is defined in core_prepare.R
 # Dynamic difference-in-differences estimators for a treatment that can switch on and off
 # (de Chaisemartin and D'Haultfoeuille, 2024, Review of Economics and Statistics). Base R only.
 # Binary treatment, no covariates. Checked against the R package DIDmultiplegtDYN and Stata did_multiplegt_dyn.
@@ -9,11 +10,11 @@
 # y, g, t, d: vectors of equal length. Returns the panel as matrices (groups x periods).
 dc_dcdh_panel <- function(y, g, t, d) {
     ok <- is.finite(y) & !is.na(g) & !is.na(t) & is.finite(d)
-    if (sum(ok) < 10) stop("Too few complete observations.", call. = FALSE)
-    if (any(!(d[ok] %in% c(0, 1)))) stop("The treatment must be binary (0/1).", call. = FALSE)
+    if (sum(ok) < 10) stop(xl("Too few complete observations."), call. = FALSE)
+    if (any(!(d[ok] %in% c(0, 1)))) stop(xl("The treatment must be binary (0/1)."), call. = FALSE)
     tt <- sort(unique(t[ok]))
     gg <- sort(unique(g[ok]))
-    if (anyDuplicated(cbind(g[ok], t[ok]))) stop("Each group may appear only once per period.", call. = FALSE)
+    if (anyDuplicated(cbind(g[ok], t[ok]))) stop(xl("Each group may appear only once per period."), call. = FALSE)
     gi <- match(g[ok], gg); ti <- match(t[ok], tt)
     Y <- matrix(NA_real_, length(gg), length(tt)); D <- Y
     Y[cbind(gi, ti)] <- y[ok]; D[cbind(gi, ti)] <- d[ok]
@@ -77,10 +78,10 @@ dc_dcdh_one <- function(Y, ds, l, kind = c("effect", "placebo")) {
 dc_dcdh <- function(y, g, t, d, effects = 3, placebo = 0, level = 95) {
     pan <- dc_dcdh_panel(y, g, t, d)
     ds <- dc_dcdh_design(pan$D)
-    if (!any(is.finite(ds$F))) stop("No group changes its treatment, so no effect can be estimated.", call. = FALSE)
+    if (!any(is.finite(ds$F))) stop(xl("No group changes its treatment, so no effect can be estimated."), call. = FALSE)
     rows <- list(); U <- NULL
-    for (l in seq_len(effects)) rows[[length(rows) + 1]] <- c(list(label = sprintf("Effect_%d", l), l = l, kind = "effect"), dc_dcdh_one(pan$Y, ds, l, "effect"))
-    for (l in seq_len(placebo)) rows[[length(rows) + 1]] <- c(list(label = sprintf("Placebo_%d", l), l = l, kind = "placebo"), dc_dcdh_one(pan$Y, ds, l, "placebo"))
+    for (l in seq_len(effects)) rows[[length(rows) + 1]] <- c(list(label = sprintf(xl("Effect_%d"), l), l = l, kind = "effect"), dc_dcdh_one(pan$Y, ds, l, "effect"))
+    for (l in seq_len(placebo)) rows[[length(rows) + 1]] <- c(list(label = sprintf(xl("Placebo_%d"), l), l = l, kind = "placebo"), dc_dcdh_one(pan$Y, ds, l, "placebo"))
     U <- do.call(cbind, lapply(rows, `[[`, "u"))
     V <- crossprod(U)
     est <- vapply(rows, `[[`, numeric(1), "est")

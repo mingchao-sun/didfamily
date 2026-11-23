@@ -9,31 +9,34 @@
                 "plural_forms": "nplurals=2; plural=(n!=1);"
             },
             "2000 units observed before (2010) and after (2015) with trends that depend on covariate x; true effect 1.5. Classic DiD (2x2) - outcome y, treated group treated, period year, unit id id, covariates x and region.": [
-                ""
+                "2010年（前）と2015年（後）に観測した2000個体で、トレンドは共変量xに依存し、真の効果は1.5です。古典的DiD（2x2）で使います：結果変数y、処置群treated、時点year、個体ID id、共変量xとregion。"
             ],
             "2x2 comparisons": [
                 "2×2比較の数"
             ],
+            "300 groups, 2001-2010; the treatment switches on in 218 groups (2004-2007) and off again in about a third of them. Treatment Switching On and Off - outcome y, group id, period year, treatment D. The effect of the treatment is 2.": [
+                "300グループ、2001〜2010年。処置は218グループで（2004〜2007年に）オンになり、そのうち約3分の1で再びオフになります。「処置のオン・オフ」で使います：結果変数y、グループID group、時点year、処置D。処置の効果は2です。"
+            ],
             "50 US states 2000-2010; staggered adoption of castle doctrine laws, 29 states never treated. Compare DiD Estimators or DiD Diagnostics - outcome l_homicide, unit state, period year, treatment post (indicator) or effyear (first treated period, 0 = never); covariates population, income, unemployrt, poverty, police; weights pop2000 (population in 2000). Source - bacondecomp package, from Cheng and Hoekstra (2013).": [
-                ""
+                "米国の50州、2000〜2010年。キャッスル・ドクトリン法が段階的に導入され、29州は一度も処置されません。「DiD推定量の比較」または「DiD診断」で使います：結果変数l_homicide、個体state、時点year、処置post（指標）またはeffyear（最初に処置された時点、0 = 一度もなし）；共変量population、income、unemployrt、poverty、police；ウェイトpop2000（2000年の人口）。出典：bacondecompパッケージ、Cheng and Hoekstra (2013)。"
             ],
             "500 US counties 2003-2007, staggered minimum-wage increases. Compare DiD Estimators - outcome lemp, unit countyreal, period year, treatment first.treat with type First treated period (0 = never); covariate lpop. Source - did package.": [
-                ""
+                "米国の500郡、2003〜2007年。最低賃金が段階的に引き上げられました。「DiD推定量の比較」で使います：結果変数lemp、個体countyreal、時点year、処置first.treat（種類は「最初に処置された時点」、0 = 一度もなし）；共変量lpop。出典：didパッケージ。"
             ],
             "600 units, 12 periods, three treatment cohorts with growing effects, so TWFE is biased (true average effect on the treated about 1.7). Compare DiD Estimators or DiD Diagnostics - outcome y, unit id, period year, treatment D (indicator) or g (first treated period).": [
-                ""
+                "600個体、12時点、効果が大きくなっていく3つの処置コホートがあり、TWFEには偏りが生じます（処置群への真の平均効果は約1.7）。「DiD推定量の比較」または「DiD診断」で使います：結果変数y、個体id、時点year、処置D（指標）またはg（最初に処置された時点）。"
+            ],
+            "600 units, 8 periods, a count outcome y, staggered adoption (cohorts 4, 5, 6 and never treated) and a covariate x1 that raises the outcome and the effect. Extended TWFE (Wooldridge) - outcome y, unit id, period year, first treated period g, covariate x1, model Poisson.": [
+                "600個体、8時点、カウントの結果変数y、段階的導入（コホート4、5、6と一度も処置されない個体）、結果変数と効果を高める共変量x1。拡張TWFE（Wooldridge）で使います：結果変数y、個体id、時点year、最初に処置された時点g、共変量x1、モデルはポアソン。"
             ],
             "800 units in treated and untreated groups with a group-wide shock that also hits ineligible units; true effect on eligible units about 1.49. Triple Differences (DDD) - outcome y, unit id, period year, first treated period g, eligibility elig.": [
-                ""
+                "処置群と未処置群の800個体で、非適格者にも及ぶグループ全体のショックがあり、適格者への真の効果は約1.49です。三重差分（DDD）で使います：結果変数y、個体id、時点year、最初に処置された時点g、適格性elig。"
             ],
             "800 units, 4 periods, dose between 0.1 and 1 for treated units; the effect of dose d is 2d plus d squared. Continuous Treatment DiD - outcome y, unit id, period year, first treated period g, dose dose.": [
-                ""
+                "800個体、4時点で、処置群の用量は0.1〜1です。用量dの効果は 2d + d の2乗です。連続処置のDiDで使います：結果変数y、個体id、時点year、最初に処置された時点g、用量dose。"
             ],
             "About this estimator": [
                 "この推定量について"
-            ],
-            "ACRT(d)": [
-                "ACRT(d)"
             ],
             "Additional output": [
                 "追加の出力"
@@ -43,12 +46,6 @@
             ],
             "Allowed violation of parallel trends": [
                 "許容する平行トレンドからの乖離"
-            ],
-            "ATT": [
-                "ATT"
-            ],
-            "ATT(d)": [
-                "ATT(d)"
             ],
             "Average effects over all treated units": [
                 "処置された全個体の平均効果"
@@ -68,23 +65,26 @@
             "Before": [
                 "前"
             ],
+            "Bias, hypothesized slope": [
+                "バイアス、仮定した傾き"
+            ],
+            "Bias, slope with 50% power": [
+                "バイアス、検出力50%の傾き"
+            ],
+            "Bias, slope with 80% power": [
+                "バイアス、検出力80%の傾き"
+            ],
             "Bootstrap draws": [
                 "ブートストラップ反復数"
-            ],
-            "Borusyak-Jaravel-Spiess": [
-                "Borusyak-Jaravel-Spiess"
-            ],
-            "Borusyak, Jaravel & Spiess (imputation)": [
-                "Borusyak, Jaravel & Spiess(補完法)"
             ],
             "Borusyak, Jaravel & Spiess (Imputation)": [
                 "Borusyak, Jaravel & Spiess(補完法)"
             ],
-            "Borusyak, Jaravel and Spiess imputation estimator: unit and period effects are fitted on untreated observations and used to impute treated counterfactuals, with a pre-trend test on untreated observations.": [
-                ""
+            "Borusyak, Jaravel & Spiess (imputation)": [
+                "Borusyak, Jaravel & Spiess(補完法)"
             ],
-            "Callaway & Sant'Anna": [
-                "Callaway & Sant'Anna"
+            "Borusyak, Jaravel and Spiess imputation estimator: unit and period effects are fitted on untreated observations and used to impute treated counterfactuals, with a pre-trend test on untreated observations.": [
+                "Borusyak, Jaravel and Spiessの補完推定量：個体と時点の効果を未処置の観測で当てはめ、処置を受けた観測の反事実を補完します。未処置の観測での事前トレンド検定を伴います。"
             ],
             "Callaway & Sant'Anna bootstrap standard errors": [
                 "Callaway & Sant'Anna のブートストラップ標準誤差"
@@ -111,10 +111,7 @@
                 "Callaway & Sant'Anna の設定"
             ],
             "Callaway and Sant'Anna group-time effects with never-treated or not-yet-treated controls, doubly robust, IPW or outcome-regression estimation, multiplier bootstrap, and aggregation to overall, event-time, cohort and calendar effects.": [
-                ""
-            ],
-            "Callaway-Sant'Anna": [
-                "Callaway-Sant'Anna"
+                "Callaway and Sant'Annaのグループ・時点別効果：一度も処置されない個体またはまだ処置されていない個体を比較対象とし、二重頑健、IPW、結果変数の回帰による推定、乗数ブートストラップ、全体・イベント時点・コホート・暦時点への集計を行います。"
             ],
             "Castle Doctrine laws and homicide (Cheng & Hoekstra)": [
                 "キャッスル・ドクトリン法と殺人(Cheng & Hoekstra)"
@@ -126,13 +123,22 @@
                 "チェック"
             ],
             "Checks a panel before estimation (balance, duplicates, gaps, missing values, absorbing treatment, cohorts) and plots treatment status by unit and period.": [
-                ""
+                "推定の前にパネルを確認し（バランス、重複、欠落、欠測値、吸収的な処置、コホート）、個体・時点別の処置状態をプロットします。"
+            ],
+            "Chi-squared": [
+                "カイ2乗"
+            ],
+            "CI lower": [
+                "信頼区間の下限"
+            ],
+            "CI upper": [
+                "信頼区間の上限"
             ],
             "Classic DiD (2x2)": [
                 "古典的DiD(2×2)"
             ],
             "Classic two-group, two-period difference-in-differences: group means, regression DiD and doubly robust, IPW and outcome-regression estimators.": [
-                ""
+                "古典的な2群・2時点の差の差分析：群ごとの平均、回帰DiD、二重頑健、IPW、結果変数の回帰による推定量。"
             ],
             "Cluster variable (optional)": [
                 "クラスター変数(任意)"
@@ -153,10 +159,10 @@
                 "DiD推定量の比較"
             ],
             "Compare difference-in-differences estimators side by side: TWFE, Callaway-Sant'Anna, Sun-Abraham, Borusyak-Jaravel-Spiess, Gardner and stacked DiD, with panel diagnostics, classic 2x2 DiD, Goodman-Bacon decomposition, TWFE weights, pre-trend tests, HonestDiD, triple differences, continuous treatment and reproducible R code.": [
-                ""
+                "差の差分析の推定量を並べて比較します：TWFE、Callaway-Sant'Anna、Sun-Abraham、Borusyak-Jaravel-Spiess、Gardner、スタック型DiD。パネル診断、古典的2x2のDiD、Goodman-Bacon分解、TWFEのウェイト、事前トレンド検定、HonestDiD、三重差分、連続処置、再現できるRコードも含みます。"
             ],
             "Compares difference-in-differences estimators on one panel: two-way fixed effects, Callaway and Sant'Anna, Sun and Abraham, Borusyak-Jaravel-Spiess, Gardner and stacked DiD, with overall and event-study effects.": [
-                ""
+                "1つのパネルで差の差分析の推定量を比較します：二元固定効果、Callaway and Sant'Anna、Sun and Abraham、Borusyak-Jaravel-Spiess、Gardner、スタック型DiD。全体の効果とイベントスタディの効果を示します。"
             ],
             "Comparison": [
                 "比較"
@@ -182,6 +188,9 @@
             "Covariates (optional)": [
                 "共変量(任意)"
             ],
+            "Data and setup guide": [
+                "データと設定のガイド"
+            ],
             "Data summary": [
                 "データの概要"
             ],
@@ -195,13 +204,7 @@
                 "診断と拡張"
             ],
             "Diagnostics for staggered-adoption designs: Goodman-Bacon decomposition, TWFE weights, joint pre-trend tests and HonestDiD sensitivity analysis.": [
-                ""
-            ],
-            "DiD": [
-                "DiD"
-            ],
-            "Difference-in-Differences Family": [
-                "差の差法ファミリー"
+                "段階的導入のデザインの診断：Goodman-Bacon分解、TWFEのウェイト、結合の事前トレンド検定、HonestDiDの感度分析。"
             ],
             "DiD estimates (effect on the treated)": [
                 "DiD推定値(処置群への効果)"
@@ -212,8 +215,11 @@
             "DiD, ineligible only": [
                 "DiD(非適格者のみ)"
             ],
+            "Difference-in-Differences Family": [
+                "差の差法ファミリー"
+            ],
             "Difference-in-differences with a continuous treatment: dose-response ATT(d) and the marginal effect ACRT(d) with their averages.": [
-                ""
+                "連続処置の差の差分析：用量反応ATT(d)と限界効果ACRT(d)、およびそれらの平均。"
             ],
             "Dose": [
                 "処置量"
@@ -236,11 +242,23 @@
             "Doubly robust (traditional)": [
                 "二重頑健(従来版)"
             ],
+            "Dynamic DiD for Treatments that Switch": [
+                "オン・オフが切り替わる処置の動学的DiD"
+            ],
+            "Dynamic effects and placebos": [
+                "動学的効果とプラセボ"
+            ],
             "Dynamic effects by event time (reference period = -1)": [
                 "イベント時点別の動学的効果(基準期 = -1)"
             ],
+            "Dynamic effects of a binary treatment that can switch on and off, with placebo tests (de Chaisemartin and D'Haultfoeuille, 2024).": [
+                "オンとオフが切り替わりうる2値の処置の動学的効果で、プラセボ検定を伴います（de Chaisemartin and D'Haultfoeuille, 2024）。"
+            ],
             "Effect of interest": [
                 "関心のある効果"
+            ],
+            "Effects and placebos by distance to the first switch": [
+                "最初の切り替えからの距離ごとの効果とプラセボ"
             ],
             "Effects by calendar time": [
                 "暦時点別の効果"
@@ -257,6 +275,12 @@
             "Estimate": [
                 "推定値"
             ],
+            "Estimated effect": [
+                "推定された効果"
+            ],
+            "Estimation": [
+                "推定"
+            ],
             "Estimation method": [
                 "推定方法"
             ],
@@ -272,8 +296,14 @@
             "Event study": [
                 "イベントスタディ"
             ],
+            "Event study and trends the pre-test would miss": [
+                "イベントスタディと、事前検定では見逃すトレンド"
+            ],
             "Event study comparison": [
                 "イベントスタディの比較"
+            ],
+            "Event study plot": [
+                "イベントスタディのプロット"
             ],
             "Event study to analyse": [
                 "分析するイベントスタディ"
@@ -293,6 +323,9 @@
             "Event window, to": [
                 "イベント窓:終了"
             ],
+            "Extended TWFE (Wooldridge)": [
+                "拡張TWFE（Wooldridge）"
+            ],
             "First post-treatment period (e = 0)": [
                 "処置後の最初の期間(e = 0)"
             ],
@@ -305,17 +338,14 @@
             "Forest plot of overall ATT": [
                 "全体ATTのフォレストプロット"
             ],
-            "Gardner (did2s)": [
-                "Gardner (did2s)"
+            "Gardner Two-Stage (did2s)": [
+                "Gardner 二段階推定(did2s)"
             ],
             "Gardner two-stage (did2s)": [
                 "Gardner 二段階推定(did2s)"
             ],
-            "Gardner Two-Stage (did2s)": [
-                "Gardner 二段階推定(did2s)"
-            ],
             "Gardner two-stage difference-in-differences: untreated outcomes are residualised on unit and period effects, then regressed on treatment, with corrected clustered standard errors.": [
-                ""
+                "Gardnerの2段階の差の差分析：未処置の結果変数を個体と時点の効果で残差化し、それを処置に回帰します。補正したクラスター標準誤差を使います。"
             ],
             "Goodman-Bacon decomposition": [
                 "Goodman-Bacon分解"
@@ -328,6 +358,9 @@
             ],
             "Group": [
                 "群"
+            ],
+            "Group ID": [
+                "グループID"
             ],
             "Group means before and after": [
                 "処置前後の群別平均"
@@ -350,6 +383,9 @@
             "How to read these results": [
                 "結果の読み方"
             ],
+            "Hypothesized trend (slope per period)": [
+                "仮定するトレンド（1時点あたりの傾き）"
+            ],
             "Inverse probability weighting": [
                 "逆確率重み付け"
             ],
@@ -359,11 +395,20 @@
             "Joint test of pre-treatment effects (null: all equal zero)": [
                 "処置前効果の同時検定(帰無仮説:すべて0)"
             ],
+            "Joint tests": [
+                "結合検定"
+            ],
             "Largest relative magnitude (Mbar)": [
                 "相対的大きさの上限(Mbar)"
             ],
             "Level effect": [
                 "水準の効果"
+            ],
+            "Linear (any outcome)": [
+                "線形（どの結果変数でも）"
+            ],
+            "Logit (0/1 outcomes)": [
+                "ロジット（0/1の結果変数）"
             ],
             "Lower": [
                 "下限"
@@ -374,8 +419,14 @@
             "Mean outcome by group and period": [
                 "群・時点別の結果変数の平均"
             ],
+            "Method notes": [
+                "手法の注記"
+            ],
             "Minimum wage and teen employment (mpdta, Callaway & Sant'Anna)": [
                 "最低賃金と10代の雇用(mpdta、Callaway & Sant'Anna)"
+            ],
+            "Model for the outcome": [
+                "結果変数のモデル"
             ],
             "Multiplier bootstrap standard errors": [
                 "乗数ブートストラップ標準誤差"
@@ -401,8 +452,20 @@
             "Note": [
                 "備考"
             ],
+            "Notes and guide": [
+                "注記とガイド"
+            ],
+            "Null hypothesis": [
+                "帰無仮説"
+            ],
+            "Number of effects": [
+                "効果の数"
+            ],
             "Number of interior knots": [
                 "内部ノットの数"
+            ],
+            "Number of placebos": [
+                "プラセボの数"
             ],
             "Observations": [
                 "観測数"
@@ -422,6 +485,12 @@
             "Overall ATT by estimator": [
                 "推定量別の全体ATT"
             ],
+            "Panel": [
+                "パネル"
+            ],
+            "Panel check": [
+                "パネル"
+            ],
             "Panel checks": [
                 "パネルのチェック"
             ],
@@ -440,17 +509,32 @@
             "Period (two values)": [
                 "時点(2つの値)"
             ],
+            "Periods from the switch": [
+                "切り替えからの時点数"
+            ],
             "Plot colors": [
                 "図の色"
             ],
             "Plot style": [
                 "図のスタイル"
             ],
+            "Poisson (counts, non-negative outcomes)": [
+                "ポアソン（カウント、非負の結果変数）"
+            ],
             "Post-treatment periods": [
                 "処置後の期間数"
             ],
+            "Power of the pre-trend test": [
+                "事前トレンド検定の検出力"
+            ],
+            "Power of the pre-trend test (Roth 2022)": [
+                "事前トレンド検定の検出力"
+            ],
             "Pre-treatment periods": [
                 "処置前の期間数"
+            ],
+            "Pre-trend power": [
+                "事前トレンドの検出力"
             ],
             "Random seed": [
                 "乱数シード"
@@ -513,19 +597,19 @@
                 "スタック型DiD"
             ],
             "Stacked difference-in-differences: one sub-experiment per treatment cohort with clean controls, stacked with unit-by-experiment and period-by-experiment fixed effects.": [
-                ""
+                "スタック型の差の差分析：処置コホートごとに1つの副実験を、クリーンな比較対象とともに作り、積み重ねます。個体×副実験、時点×副実験の固定効果を使います。"
             ],
             "Status": [
                 "状態"
             ],
-            "Sun & Abraham": [
-                "Sun & Abraham"
+            "Std. error": [
+                "標準誤差"
             ],
             "Sun and Abraham interaction-weighted estimator with cohort-by-event-time effects and never-treated controls, with overall and event-study effects.": [
-                ""
+                "Sun and Abrahamの交互作用で重みづけした推定量：コホート×イベント時点の効果と、一度も処置されない個体を比較対象とし、全体の効果とイベントスタディの効果を示します。"
             ],
-            "Sun-Abraham": [
-                "Sun-Abraham"
+            "Switchers": [
+                "切り替えた数"
             ],
             "Time period": [
                 "時点"
@@ -539,6 +623,9 @@
             "Treated obs.": [
                 "処置された観測数"
             ],
+            "Treatment (0/1)": [
+                "処置（0/1）"
+            ],
             "Treatment cohort": [
                 "処置コホート"
             ],
@@ -550,6 +637,9 @@
             ],
             "Treatment status by unit and period": [
                 "個体・時点別の処置状態"
+            ],
+            "Treatment Switching On and Off": [
+                "処置のオン・オフ"
             ],
             "Treatment variable": [
                 "処置変数"
@@ -564,22 +654,19 @@
                 "三重差分(DDD)"
             ],
             "Triple differences with an eligibility variable, shown next to difference-in-differences on eligible-only and ineligible-only units.": [
-                ""
-            ],
-            "TWFE": [
-                "TWFE"
+                "適格性の変数を使った三重差分で、適格者のみ、非適格者のみのDiDと並べて示します。"
             ],
             "TWFE weights on treated observations": [
                 "処置された観測に対するTWFEウェイト"
             ],
-            "Two-way fixed effects (TWFE)": [
-                "two-way固定効果(TWFE)"
-            ],
             "Two-Way Fixed Effects (TWFE)": [
                 "two-way固定効果(TWFE)"
             ],
+            "Two-way fixed effects (TWFE)": [
+                "two-way固定効果(TWFE)"
+            ],
             "Two-way fixed effects regression of the outcome on the treatment indicator with unit and period fixed effects, static and event study, with a warning that TWFE can be biased under staggered adoption.": [
-                ""
+                "結果変数を処置の指標と、個体と時点の固定効果に回帰する二元固定効果の回帰で、静的なものとイベントスタディがあります。TWFEは、段階的導入のもとで偏りうるという警告を伴います。"
             ],
             "Unit ID": [
                 "個体ID"
@@ -593,6 +680,9 @@
             "Upper": [
                 "上限"
             ],
+            "Violation of parallel trends that the test misses (bias it would put in the post-treatment effects)": [
+                "検定が見逃す平行トレンドの違反（処置後の効果に生じるバイアス）"
+            ],
             "Wald chi-square": [
                 "Wald カイ二乗"
             ],
@@ -604,6 +694,1422 @@
             ],
             "What to look for": [
                 "確認するポイント"
+            ],
+            "Wooldridge's extended two-way fixed effects: cohort-by-period treatment effects with covariates interacted with cohort, for linear, Poisson and logit models, aggregated to an overall effect, an event study and effects by cohort and calendar time.": [
+                "Wooldridgeの拡張二元固定効果：コホート×時点別の処置効果を、コホートと交互作用させた共変量とともに推定します。線形、ポアソン、ロジットのモデルに対応し、全体の効果、イベントスタディ、コホート別・暦時点別の効果に集計します。"
+            ],
+            "The period variable must have exactly two values (before and after); it has %d.": [
+                "時点の変数には、ちょうど2つの値（前と後）が必要ですが、%d個あります。"
+            ],
+            "The outcome variable must be numeric: %s values such as '%s' are not numbers.": [
+                "結果変数は数値でなければなりません：%s個の値（「%s」など）が数ではありません。"
+            ],
+            "The treated-group variable must be numeric 0/1: %s values such as '%s' are not numbers. Recode it to 0 and 1.": [
+                "処置群の変数は、数値の0/1でなければなりません：%s個の値（「%s」など）が数ではありません。0と1にコード化し直してください。"
+            ],
+            "The group variable must contain only 0 (comparison group) and 1 (treated group).": [
+                "群の変数には、0（比較群）と1（処置群）だけを入れてください。"
+            ],
+            "Some units have more than one row in the same period.": [
+                "同じ時点に複数の行がある個体があります。"
+            ],
+            "With a unit ID every unit must be observed in both periods (balanced two-period panel). Remove the unit ID to treat the data as repeated cross-sections.": [
+                "個体IDがあるときは、どの個体も両方の時点で観測されていなければなりません（バランスのとれた2時点のパネル）。個体IDを外すと、反復横断面として扱われます。"
+            ],
+            "The group variable must be constant within each unit.": [
+                "群の変数は、個体の中で一定でなければなりません。"
+            ],
+            "Each combination of group and period needs at least one observation.": [
+                "群と時点の組み合わせごとに、観測が少なくとも1つ必要です。"
+            ],
+            "Too few complete observations.": [
+                "欠測のない観測が少なすぎます。"
+            ],
+            "The treatment must be binary (0/1).": [
+                "処置は2値（0/1）でなければなりません。"
+            ],
+            "Each group may appear only once per period.": [
+                "各グループは、1時点に1回しか現れてはいけません。"
+            ],
+            "No group changes its treatment, so no effect can be estimated.": [
+                "処置を変えるグループがないので、効果を推定できません。"
+            ],
+            "Effect_%d": [
+                "効果_%d"
+            ],
+            "Placebo_%d": [
+                "プラセボ_%d"
+            ],
+            "No never-treated groups: choose 'Not yet treated' as control group.": [
+                "一度も処置されないグループがありません。統制群として「まだ処置されていない」を選んでください。"
+            ],
+            "The Goodman-Bacon decomposition requires a balanced panel.": [
+                "Goodman-Bacon分解には、バランスのとれたパネルが必要です。"
+            ],
+            "No pre-treatment periods in the event window.": [
+                "イベント窓に、処置前の時点がありません。"
+            ],
+            "No never-treated units: choose 'Not yet treated' as control group.": [
+                "一度も処置されない個体がありません。統制群として「まだ処置されていない」を選んでください。"
+            ],
+            "The pre-test is not available (no pre-treatment group-time effects).": [
+                "事前検定は使えません（処置前のグループ・時点別効果がありません）。"
+            ],
+            "Tests all pre-treatment ATT(g,t) jointly": [
+                "処置前のATT(g,t)をすべてまとめて検定"
+            ],
+            "HonestDiD needs at least one pre-treatment period besides e = -1 (widen the event window).": [
+                "HonestDiDには、e = -1のほかに、処置前の時点が少なくとも1つ必要です（イベント窓を広げてください）。"
+            ],
+            "HonestDiD needs at least one post-treatment period.": [
+                "HonestDiDには、処置後の時点が少なくとも1つ必要です。"
+            ],
+            "HonestDiD needs consecutive pre- and post-treatment event times; some are missing in the window.": [
+                "HonestDiDには、処置前後の連続したイベント時点が必要ですが、窓の中に欠けているものがあります。"
+            ],
+            "Incompatible dimensions between X and Y": [
+                "XとYの次元が合いません"
+            ],
+            "Corrected Clustered (%s)": [
+                "補正したクラスター（%s）"
+            ],
+            "Never + not-yet treated (implicit weights)": [
+                "一度も処置されない個体 + まだ処置されていない個体（暗黙のウェイト）"
+            ],
+            "Sun-Abraham in this module needs a never-treated group.": [
+                "このモジュールのSun-Abrahamには、一度も処置されないグループが必要です。"
+            ],
+            "Could not identify cohort-by-event-time coefficients.": [
+                "コホート×イベント時点の係数を識別できませんでした。"
+            ],
+            "; bootstrap SE (": [
+                "；ブートストラップ標準誤差（"
+            ],
+            " draws)": [
+                "回）"
+            ],
+            "; %d units with missing periods set aside": [
+                "；欠測の時点がある%d個の個体を除外"
+            ],
+            "didimputation has no sampling weights, so Borusyak-Jaravel-Spiess is skipped when a weight variable is used.": [
+                "didimputationにはサンプリングウェイトがないので、ウェイトの変数を使うときは、Borusyak-Jaravel-Spiessを実行しません。"
+            ],
+            "Untreated observations (imputed counterfactual)": [
+                "未処置の観測（補完した反事実）"
+            ],
+            "No cohort has clean controls inside the event window.": [
+                "イベント窓の中に、クリーンな比較対象を持つコホートがありません。"
+            ],
+            "Clean controls per cohort (%d sub-experiments)": [
+                "コホートごとのクリーンな比較対象（副実験%d個）"
+            ],
+            "The Poisson model needs a non-negative outcome.": [
+                "ポアソンモデルには、非負の結果変数が必要です。"
+            ],
+            "The logit model needs an outcome that takes only the values 0 and 1.": [
+                "ロジットモデルには、0と1だけをとる結果変数が必要です。"
+            ],
+            "There are no treated cohorts.": [
+                "処置を受けたコホートがありません。"
+            ],
+            "There are no treated cohort-by-period cells to estimate.": [
+                "推定できる、処置を受けたコホート×時点のセルがありません。"
+            ],
+            "Never-treated units": [
+                "一度も処置されない個体"
+            ],
+            "Not-yet-treated and never-treated units": [
+                "まだ処置されていない個体と、一度も処置されない個体"
+            ],
+            "Field": [
+                "項目"
+            ],
+            "Set to": [
+                "設定値"
+            ],
+            "<h4>Data layout</h4><p>One row per unit and period. Illustrative example:</p>": [
+                "<h4>データの形</h4><p>個体と時点ごとに1行です。例：</p>"
+            ],
+            "<li>Long panel: every unit appears once per period. Rows with a missing value in a variable used are dropped (the panel summary says how many). Units already treated in the first period are dropped because they have no pre-period.</li>": [
+                "<li>縦長のパネルです：どの個体も、1時点に1回現れます。使う変数に欠測のある行は除かれます（パネルの要約に数が示されます）。最初の時点で処置されている個体は、事前の時点がないので除かれます。</li>"
+            ],
+            "<li><b>Treatment variable</b>: a 0/1 indicator that turns on at the treatment date and never turns off, or the first treated period (0 or missing = never treated). Pick which under <i>Treatment variable is</i>.</li>": [
+                "<li><b>処置変数</b>：処置の時点でオンになり、オフにならない0/1の指標、または最初に処置された時点（0または欠測 = 一度も処置されない）。どちらかは<i>処置変数の種類</i>で選びます。</li>"
+            ],
+            "<li><b>Variable types in jamovi</b>: outcome Continuous; unit ID of type ID (or Nominal); time period Continuous with whole-number values (a year or a period number); treatment Continuous or Ordinal; covariates Continuous; cluster variable ID or Nominal; sampling weights Continuous and positive.</li>": [
+                "<li><b>jamoviでの変数の種類</b>：結果変数は連続、個体IDはID（または名義）、時点は整数値の連続（年または時点番号）、処置は連続または順序、共変量は連続、クラスター変数はIDまたは名義、サンプリングウェイトは正の連続です。</li>"
+            ],
+            "<li>The cluster variable and the weights must be constant within a unit. Without a cluster variable, standard errors are clustered by unit.</li>": [
+                "<li>クラスター変数とウェイトは、個体の中で一定でなければなりません。クラスター変数がないときは、個体でクラスター化した標準誤差になります。</li>"
+            ],
+            ": data and setup</h3><p>": [
+                "：データと設定</h3><p>"
+            ],
+            "<h4>Sample data 1: simulated staggered adoption</h4>": [
+                "<h4>サンプルデータ1：シミュレーションによる段階的導入</h4>"
+            ],
+            "A 0/1 indicator": [
+                "0/1の指標"
+            ],
+            "<p>600 units, 12 periods, three cohorts (treated from period 5, 7 and 9) and 149 never-treated units. ": [
+                "<p>600個体、12時点、3つのコホート（時点5、7、9から処置）と、一度も処置されない149個体。"
+            ],
+            "<h4>Sample data 2: minimum wage and teen employment</h4>": [
+                "<h4>サンプルデータ2：最低賃金と10代の雇用</h4>"
+            ],
+            "lpop (optional)": [
+                "lpop（任意）"
+            ],
+            "<p>500 counties, 2003 to 2007, cohorts 2004, 2006 and 2007. The 2004 to 2007 range gives a short event window: use Event window from -3 to 3.</p>": [
+                "<p>500郡、2003〜2007年、コホートは2004、2006、2007年です。2004〜2007年なのでイベント窓は短くなり、イベント窓を-3から3にしてください。</p>"
+            ],
+            "<h4>Sample data 3: Castle Doctrine laws and homicide</h4>": [
+                "<h4>サンプルデータ3：キャッスル・ドクトリン法と殺人</h4>"
+            ],
+            "pop2000 (optional)": [
+                "pop2000（任意）"
+            ],
+            "<p>50 states, 2000 to 2010; cohorts 2005 to 2009 have only a few states each.</p>": [
+                "<p>50州、2000〜2010年。2005〜2009年のコホートには、それぞれ数州しかありません。</p>"
+            ],
+            "<h3>Panel Structure Check: data and setup</h3>": [
+                "<h3>パネル構造の確認：データと設定</h3>"
+            ],
+            "<p>Run this first. It reports whether the panel can be used by the estimators and what they will do with it.</p>": [
+                "<p>最初にこれを実行してください。推定量がそのパネルを使えるか、使ったときに何をするかを示します。</p>"
+            ],
+            "<h4>Sample data</h4>": [
+                "<h4>サンプルデータ</h4>"
+            ],
+            "<p>Expected: 7200 usable rows, 600 units, 12 periods; balanced panel; treatment never turns off; 149 never-treated units (25%); staggered adoption in 3 cohorts (5, 7, 9) and all checks OK. With <i>Castle Doctrine laws and homicide</i> (unit state, time year, treatment post) the cohort table shows the few-units-per-cohort warning.</p>": [
+                "<p>期待される結果：使える行7200、個体600、時点12；バランスのとれたパネル；処置はオフにならない；一度も処置されない個体149（25%）；3つのコホート（5、7、9）での段階的導入；すべての確認がOK。<i>Castle Doctrine laws and homicide</i>（個体state、時点year、処置post）では、コホートの表に、コホートごとの個体が少ないという警告が出ます。</p>"
+            ],
+            "<li>The outcome is optional; with it the check also looks for missing and constant outcomes.</li>": [
+                "<li>結果変数は任意です。指定すると、欠測と一定の結果変数も確認します。</li>"
+            ],
+            "<h3>Classic DiD (2x2): data and setup</h3>": [
+                "<h3>古典的DiD（2x2）：データと設定</h3>"
+            ],
+            "<p>One treated group, one comparison group, two periods. Gives regression DiD and the Sant'Anna-Zhao estimators in one table.</p>": [
+                "<p>処置群1つ、比較群1つ、2時点です。回帰DiDとSant'Anna-Zhaoの推定量を、1つの表で示します。</p>"
+            ],
+            "<h4>Sample data: simulated two-period DiD</h4>": [
+                "<h4>サンプルデータ：シミュレーションによる2時点のDiD</h4>"
+            ],
+            "id (optional)": [
+                "id（任意）"
+            ],
+            "<p>Expected with covariate x: regression DiD 1.82, doubly robust (improved) 1.48, inverse probability weighting 1.50, outcome regression 1.47. The regression DiD is larger because it ignores the covariate imbalance between the groups.</p>": [
+                "<p>共変量xを使ったときの期待される結果：回帰DiD 1.82、二重頑健（改良版）1.48、逆確率ウェイト 1.50、結果変数の回帰 1.47。回帰DiDが大きいのは、群の間の共変量の不均衡を無視しているからです。</p>"
+            ],
+            "<li>The treated-group variable is 0/1 and constant within a unit: 1 = the group that receives the treatment.</li>": [
+                "<li>処置群の変数は0/1で、個体の中で一定です：1 = 処置を受ける群。</li>"
+            ],
+            "<li>Exactly two period values are used (before and after). Without a unit ID, the data are treated as repeated cross-sections.</li>": [
+                "<li>時点の値は、ちょうど2つ（前と後）を使います。個体IDがないときは、反復横断面として扱います。</li>"
+            ],
+            "<li><b>Variable types in jamovi</b>: outcome and covariates Continuous; treated group and period Nominal or Ordinal; unit ID ID or Nominal.</li>": [
+                "<li><b>jamoviでの変数の種類</b>：結果変数と共変量は連続、処置群と時点は名義または順序、個体IDはIDまたは名義です。</li>"
+            ],
+            "Runs up to six estimators on the same panel and puts their overall effects and event studies side by side.": [
+                "同じパネルで最大6つの推定量を実行し、全体の効果とイベントスタディを並べて示します。"
+            ],
+            "Expected overall ATT: TWFE 1.44, Callaway-Sant'Anna 1.64, Sun-Abraham 1.64, Borusyak-Jaravel-Spiess 1.61, Gardner 1.61, stacked 1.56. TWFE is lower because it uses already-treated units as controls while effects grow over time.": [
+                "期待される全体のATT：TWFE 1.44、Callaway-Sant'Anna 1.64、Sun-Abraham 1.64、Borusyak-Jaravel-Spiess 1.61、Gardner 1.61、スタック型1.56。TWFEが低いのは、効果が時間とともに大きくなるときに、すでに処置を受けた個体を比較対象にしてしまうからです。"
+            ],
+            "<p>Expected with covariate lpop, treatment as first treated period: Callaway-Sant'Anna about -0.042 (se 0.012). With the castle data TWFE gives 0.08 and Callaway-Sant'Anna 0.11.</p>": [
+                "<p>共変量lpop、処置を最初に処置された時点にしたときの期待される結果：Callaway-Sant'Annaは約-0.042（標準誤差0.012）。castleのデータでは、TWFEは0.08、Callaway-Sant'Annaは0.11です。</p>"
+            ],
+            "The conventional regression with unit and period fixed effects, with an event-study version.": [
+                "個体と時点の固定効果を入れた従来型の回帰で、イベントスタディ版もあります。"
+            ],
+            "Expected: overall ATT 1.44 (se 0.034). For comparison the robust estimators give about 1.6.": [
+                "期待される結果：全体のATT 1.44（標準誤差0.034）。比べると、頑健な推定量は約1.6です。"
+            ],
+            "<p>Expected for the TWFE overall ATT without covariates: about -0.037.</p>": [
+                "<p>共変量なしのTWFEの全体のATTの期待される結果：約-0.037。</p>"
+            ],
+            "Group-time effects ATT(g,t) aggregated to an overall effect and an event study.": [
+                "グループ・時点別の効果ATT(g,t)を、全体の効果とイベントスタディに集計します。"
+            ],
+            "Expected (never-treated controls, no covariates): overall ATT 1.64 (se 0.051).": [
+                "期待される結果（一度も処置されない個体を比較対象、共変量なし）：全体のATT 1.64（標準誤差0.051）。"
+            ],
+            "<p>Expected with covariate lpop and the doubly robust method: overall ATT about -0.042 (se 0.012).</p>": [
+                "<p>共変量lpopと二重頑健の方法での期待される結果：全体のATTは約-0.042（標準誤差0.012）。</p>"
+            ],
+            "Interaction-weighted estimator with cohort-by-event-time effects; never-treated units are the controls.": [
+                "コホート×イベント時点の効果を持つ、交互作用で重みづけした推定量で、一度も処置されない個体が比較対象です。"
+            ],
+            "Expected: overall ATT 1.64 (se 0.038).": [
+                "期待される結果：全体のATT 1.64（標準誤差0.038）。"
+            ],
+            "<p>Sun and Abraham needs never-treated units; the panel check tells you whether there are any.</p>": [
+                "<p>Sun and Abrahamには、一度も処置されない個体が必要です。パネルの確認で、そのような個体があるか分かります。</p>"
+            ],
+            "Imputes each treated observation's untreated outcome from a model fitted on untreated observations only.": [
+                "処置を受けた各観測の、処置を受けなかったときの結果変数を、未処置の観測だけで当てはめたモデルから補完します。"
+            ],
+            "Expected: overall ATT 1.61 (se 0.024).": [
+                "期待される結果：全体のATT 1.61（標準誤差0.024）。"
+            ],
+            "<p>This analysis has no sampling-weights field because the underlying package does not support weights.</p>": [
+                "<p>この分析には、基となるパッケージがウェイトに対応していないので、サンプリングウェイトの欄がありません。</p>"
+            ],
+            "Two-stage imputation estimator; point estimates equal the imputation estimator.": [
+                "2段階の補完推定量で、点推定値は補完推定量に一致します。"
+            ],
+            "Expected: overall ATT 1.61 (se 0.040); the same estimate as Borusyak-Jaravel-Spiess with a different standard error.": [
+                "期待される結果：全体のATT 1.61（標準誤差0.040）。Borusyak-Jaravel-Spiessと推定値は同じで、標準誤差が違います。"
+            ],
+            "Cohort-by-period treatment effects in a regression with cohort and period effects, with covariates, for linear, Poisson (counts) and logit (0/1) outcomes.": [
+                "コホートと時点の効果を入れた回帰でのコホート×時点別の処置効果で、共変量を使え、線形、ポアソン（カウント）、ロジット（0/1）の結果変数に対応します。"
+            ],
+            "Expected (linear model, not-yet-treated controls): overall ATT 1.61 (se 0.024), the same as the imputation estimators; with never-treated controls 1.64 (se 0.038) and pre-treatment effects -0.066 and -0.044 at e = -3 and -2.": [
+                "期待される結果（線形モデル、まだ処置されていない個体を比較対象）：全体のATT 1.61（標準誤差0.024）で、補完推定量と同じです。一度も処置されない個体を比較対象にすると1.64（標準誤差0.038）で、e = -3と-2での処置前の効果は-0.066と-0.044です。"
+            ],
+            "<p>With covariate lpop and the linear model: overall ATT -0.051 (se 0.012), effects -0.033 at e = 0, -0.057 at e = 1 and -0.138 at e = 2.</p>": [
+                "<p>共変量lpopと線形モデルでは、全体のATTは-0.051（標準誤差0.012）、効果はe = 0で-0.033、e = 1で-0.057、e = 2で-0.138です。</p>"
+            ],
+            "<h4>Sample data 4: counts</h4>": [
+                "<h4>サンプルデータ4：カウント</h4>"
+            ],
+            "Poisson": [
+                "ポアソン"
+            ],
+            "<p>600 units, 8 periods, cohorts 4, 5 and 6 and never-treated units, counts averaging 4.3. Expected (Poisson, not-yet-treated controls, Event window from -3 to 4): overall effect 2.60 additional events (se 0.144), by event time 1.76 (e = 0), 2.22 (e = 1), 2.78 (e = 2); by cohort 2.86 (cohort 4), 2.54 (5), 2.14 (6). With never-treated controls: overall 2.51 (se 0.184) and pre-treatment effects -0.124 (e = -3) and 0.062 (e = -2), close to zero. With the linear model the overall effect is 2.72 (se 0.130).</p>": [
+                "<p>600個体、8時点、コホート4、5、6と一度も処置されない個体で、カウントの平均は4.3です。期待される結果（ポアソン、まだ処置されていない個体を比較対象、イベント窓-3から4）：全体の効果は追加の事象2.60件（標準誤差0.144）、イベント時点別では1.76（e = 0）、2.22（e = 1）、2.78（e = 2）、コホート別では2.86（コホート4）、2.54（5）、2.14（6）。一度も処置されない個体を比較対象にすると、全体は2.51（標準誤差0.184）、処置前の効果は-0.124（e = -3）と0.062（e = -2）で、0に近くなります。線形モデルでは、全体の効果は2.72（標準誤差0.130）です。</p>"
+            ],
+            "One sub-experiment per cohort with clean controls, stacked and estimated with sub-experiment fixed effects.": [
+                "コホートごとに、クリーンな比較対象を持つ副実験を1つ作って積み重ね、副実験の固定効果で推定します。"
+            ],
+            "Expected: overall ATT 1.56 (se 0.029); 3 sub-experiments, 7795 stacked observations.": [
+                "期待される結果：全体のATT 1.56（標準誤差0.029）；副実験3個、積み重ねた観測7795。"
+            ],
+            "<h3>Bacon, Pre-trend and HonestDiD: data and setup</h3>": [
+                "<h3>DiD診断と感度分析：データと設定</h3>"
+            ],
+            "<p>Diagnoses how much to trust the TWFE estimate and how robust the event study is to violations of parallel trends.</p>": [
+                "<p>TWFEの推定値をどこまで信頼できるか、イベントスタディが平行トレンドの違反にどこまで頑健かを診断します。</p>"
+            ],
+            "ticked": [
+                "チェック済み"
+            ],
+            "<p>Expected: the Bacon decomposition reproduces the TWFE estimate 1.44 from nine 2x2 comparisons: treated vs untreated (weight 0.58, estimate 1.79), earlier vs later treated (0.21, 0.59) and later vs earlier treated (0.21, 1.33). Joint pre-trend tests: TWFE rejects (chi-squared 75.9, p &lt; .001), Sun-Abraham p = 0.36, Callaway-Sant'Anna p = 0.52. Tick <i>HonestDiD sensitivity analysis</i> only when you need it: it is slow.</p>": [
+                "<p>期待される結果：Bacon分解は、9つの2x2比較から、TWFEの推定値1.44を再現します：処置あり対処置なし（ウェイト0.58、推定値1.79）、早い処置対遅い処置（0.21、0.59）、遅い処置対早い処置（0.21、1.33）。結合の事前トレンド検定：TWFEは棄却（カイ2乗75.9、p &lt; .001）、Sun-Abrahamはp = 0.36、Callaway-Sant'Annaはp = 0.52。<i>HonestDiD感度分析</i>は、時間がかかるので、必要なときだけチェックを入れてください。</p>"
+            ],
+            "<p><b>Pre-trend power</b> (Roth 2022): tick it in the section <i>Pre-trend power</i> (event study Sun &amp; Abraham, hypothesized trend 0.1). Expected: largest |t| among the pre-treatment effects 1.598 (the test passes), joint Wald p 0.362, size 0.123 (with three pre-treatment effects a true-parallel-trends sample is rejected 12.3% of the time), power against a trend of 0.1 per period 1.000, and trends of 0.026 and 0.040 per period detected with 50% and 80% power. The estimated effects are 0.611 at e = 0 and 1.157 at e = 1, so the trends that the test could miss are small compared with them.</p>": [
+                "<p><b>事前トレンドの検出力</b>（Roth 2022）：<i>事前トレンドの検出力</i>のセクションでチェックを入れます（イベントスタディはSun &amp; Abraham、仮定するトレンドは0.1）。期待される結果：処置前の効果の中で最大の|t|は1.598（検定は通過）、結合Waldのp 0.362、サイズ0.123（処置前の効果が3つあると、平行トレンドが真の標本でも12.3%で棄却される）、1時点あたり0.1のトレンドに対する検出力1.000、1時点あたり0.026と0.040のトレンドが、検出力50%と80%で検出されます。推定された効果はe = 0で0.611、e = 1で1.157なので、検定が見逃しうるトレンドは、それらに比べて小さいです。</p>"
+            ],
+            "<li>The Goodman-Bacon decomposition needs a balanced panel and a treatment that does not turn off.</li>": [
+                "<li>Goodman-Bacon分解には、バランスのとれたパネルと、オフにならない処置が必要です。</li>"
+            ],
+            "<h3>Continuous Treatment DiD: data and setup</h3>": [
+                "<h3>連続処置のDiD：データと設定</h3>"
+            ],
+            "<p>The treatment has an intensity (a dose). Estimates the dose-response ATT(d) and the marginal effect ACRT(d).</p>": [
+                "<p>処置に強さ（用量）があります。用量反応ATT(d)と限界効果ACRT(d)を推定します。</p>"
+            ],
+            "<h4>Sample data: simulated continuous treatment</h4>": [
+                "<h4>サンプルデータ：シミュレーションによる連続処置</h4>"
+            ],
+            "<p>Expected with the default linear spline: average effect (ATT) 1.44 (se 0.043), average marginal effect of dose (ACRT) 3.10 (se 0.037).</p>": [
+                "<p>既定の線形スプラインでの期待される結果：平均効果（ATT）1.44（標準誤差0.043）、用量の平均限界効果（ACRT）3.10（標準誤差0.037）。</p>"
+            ],
+            "<li><b>First treated period</b>: 0 = never treated. <b>Dose</b>: constant within a unit, positive for treated units and 0 for the untreated.</li>": [
+                "<li><b>最初に処置された時点</b>：0 = 一度も処置されない。<b>用量</b>：個体の中で一定で、処置を受けた個体では正、未処置では0です。</li>"
+            ],
+            "<li>The estimator needs units observed in every period; units with gaps are set aside and counted in the notes.</li>": [
+                "<li>推定量には、すべての時点で観測された個体が必要です。欠けのある個体は除かれ、注記に数が示されます。</li>"
+            ],
+            "<li><b>Variable types in jamovi</b>: outcome and dose Continuous; unit ID ID; time period Continuous (whole numbers).</li>": [
+                "<li><b>jamoviでの変数の種類</b>：結果変数と用量は連続、個体IDはID、時点は連続（整数）です。</li>"
+            ],
+            "<h3>Triple Differences (DDD): data and setup</h3>": [
+                "<h3>三重差分（DDD）：データと設定</h3>"
+            ],
+            "<p>Compares eligible with ineligible units, in treated versus untreated groups, to remove a shock that hits the whole treated group.</p>": [
+                "<p>処置群全体に及ぶショックを取り除くために、処置群と未処置群で、適格な個体と非適格な個体を比べます。</p>"
+            ],
+            "<h4>Sample data: simulated triple differences</h4>": [
+                "<h4>サンプルデータ：シミュレーションによる三重差分</h4>"
+            ],
+            "<p>Expected: triple difference 1.51 (se 0.059); the DiD for eligible units alone is 2.32 and for ineligible units alone 0.80, so a group-wide shock of about 0.8 is removed.</p>": [
+                "<p>期待される結果：三重差分1.51（標準誤差0.059）；適格な個体だけのDiDは2.32、非適格な個体だけのDiDは0.80なので、約0.8のグループ全体のショックが取り除かれます。</p>"
+            ],
+            "<li><b>First treated period</b> belongs to the group (0 = never-treated group); <b>Eligibility</b> is 0/1 within every group, constant within a unit.</li>": [
+                "<li><b>最初に処置された時点</b>はグループに属します（0 = 一度も処置されないグループ）。<b>適格性</b>は、どのグループの中でも0/1で、個体の中で一定です。</li>"
+            ],
+            "<li>Both eligible and ineligible units are needed in treated and in untreated groups.</li>": [
+                "<li>処置群にも未処置群にも、適格な個体と非適格な個体の両方が必要です。</li>"
+            ],
+            "<h3>Treatment Switching On and Off: data and setup</h3>": [
+                "<h3>処置のオン・オフ：データと設定</h3>"
+            ],
+            "<p>Dynamic effects of a binary treatment that can turn on and off again, with placebo tests (de Chaisemartin and D'Haultfoeuille, 2024). The other analyses need a treatment that never turns off.</p>": [
+                "<p>オンとオフが切り替わりうる2値の処置の動学的効果で、プラセボ検定を伴います（de Chaisemartin and D'Haultfoeuille, 2024）。ほかの分析は、オフにならない処置を必要とします。</p>"
+            ],
+            "<h4>Sample data: simulated switching treatment</h4>": [
+                "<h4>サンプルデータ：シミュレーションによるオン・オフの処置</h4>"
+            ],
+            "<p>300 groups, 2001 to 2010. 218 groups switch the treatment on between 2004 and 2007 and about a third of them switch it off again two periods later; 82 never switch. The effect of the treatment is 2. Expected: effect 1 = 1.995 (s.e. 0.108), effect 2 = 1.891 (0.119), effect 3 = 1.168 (0.134), which falls because part of the switchers have left the treatment by then; placebos -0.096 (0.112) and 0.026 (0.113), joint placebo test p = 0.57.</p>": [
+                "<p>300グループ、2001〜2010年。218グループが2004〜2007年に処置をオンにし、そのうち約3分の1が2時点後に再びオフにします。82グループは一度も切り替えません。処置の効果は2です。期待される結果：効果1 = 1.995（標準誤差0.108）、効果2 = 1.891（0.119）、効果3 = 1.168（0.134）で、これが下がるのは、切り替えたグループの一部が、その時点までに処置をやめているからです。プラセボは-0.096（0.112）と0.026（0.113）、結合のプラセボ検定はp = 0.57です。</p>"
+            ],
+            "<li>Long panel: one row per group and period. The treatment is 0/1 and <b>may switch on and off</b>; a nominal treatment with two values is read with the second value as treated.</li>": [
+                "<li>縦長のパネルです：グループと時点ごとに1行。処置は0/1で、<b>オンとオフが切り替わってよい</b>ものです。2つの値を持つ名義の処置は、2番目の値を処置ありとして読みます。</li>"
+            ],
+            "<li>Periods are whole numbers. Missing periods are allowed (groups are compared when observed); rows with missing values are dropped.</li>": [
+                "<li>時点は整数です。時点の欠落は許されます（観測されたときにグループを比べます）。欠測のある行は除かれます。</li>"
+            ],
+            "<li>Needed: groups that change the treatment, and comparison groups with the same starting treatment that have not changed it yet.</li>": [
+                "<li>必要なもの：処置を変えるグループと、開始時の処置が同じで、まだ処置を変えていない比較グループ。</li>"
+            ],
+            "</p><p><i>Open the sample data from File &gt; Open &gt; Data Library &gt; Difference-in-Differences Family; the library lists each data set by the name shown below.</i></p>": [
+                "</p><p><i>サンプルデータは、ファイル ＞ 開く ＞ データライブラリ ＞ Difference-in-Differences Family から開きます。ライブラリでは、各データセットが下に示す名前で並んでいます。</i></p>"
+            ],
+            "<h2>Data</h2>": [
+                "<h2>データ</h2>"
+            ],
+            "<p>The data must be a <b>long panel</b>: one row per unit and period. Rows with missing values in the variables used are dropped; units treated in the first period are dropped because they have no pre-period.</p><ul>": [
+                "<p>データは<b>縦長のパネル</b>で、個体と時点ごとに1行です。使う変数に欠測のある行は除かれ、最初の時点で処置された個体は、事前の時点がないので除かれます。</p><ul>"
+            ],
+            "<li><b>Outcome</b>: numeric variable to analyse.</li>": [
+                "<li><b>結果変数</b>：分析する数値の変数。</li>"
+            ],
+            "<li><b>Unit ID</b>: identifier of the unit (for example county or state).</li>": [
+                "<li><b>個体ID</b>：個体の識別子（たとえば郡や州）。</li>"
+            ],
+            "<li><b>Time period</b>: whole-number period (year or period index).</li>": [
+                "<li><b>時点</b>：整数の時点（年または時点番号）。</li>"
+            ],
+            "<li><b>Treatment variable</b>: a 0/1 indicator that switches on and stays on, or the first treated period (0 or missing = never treated). <b>Treatment variable is</b> tells the module which one you supplied.</li>": [
+                "<li><b>処置変数</b>：オンになってそのままオンである0/1の指標、または最初に処置された時点（0または欠測 = 一度も処置されない）。どちらを指定したかは、<b>処置変数の種類</b>でモジュールに伝えます。</li>"
+            ],
+            "<li><b>Covariates</b> (optional): variables that make the comparison more credible. How they enter depends on the estimator (see below).</li>": [
+                "<li><b>共変量</b>（任意）：比較をより信頼できるものにする変数。どう入るかは推定量によります（下を参照）。</li>"
+            ],
+            "<li><b>Cluster variable</b> (optional): standard errors are clustered on it; it must be constant within a unit. The default is the unit.</li>": [
+                "<li><b>クラスター変数</b>（任意）：標準誤差はこの変数でクラスター化されます。個体の中で一定でなければなりません。既定は個体です。</li>"
+            ],
+            "<li><b>Sampling weights</b> (optional): positive, constant within a unit.</li>": [
+                "<li><b>サンプリングウェイト</b>（任意）：正の値で、個体の中で一定。</li>"
+            ],
+            "<h2>Event window and confidence level</h2><ul>": [
+                "<h2>イベント窓と信頼水準</h2><ul>"
+            ],
+            "<li><b>Event window, from / to</b>: the leads and lags shown in the dynamic table and the plot. Event time e = 0 is the first treated period; the reference period is e = -1 (its effect is fixed at zero). The window must contain e = -1 and e = 0.</li>": [
+                "<li><b>イベント窓（開始／終了）</b>：動学的な表とプロットに示す先行・遅行。イベント時点e = 0が最初に処置された時点で、基準期はe = -1です（その効果は0に固定）。窓には、e = -1とe = 0が入っていなければなりません。</li>"
+            ],
+            "<li><b>Confidence level (%)</b>: for the intervals and p-values.</li></ul>": [
+                "<li><b>信頼水準（%）</b>：区間とp値に使います。</li></ul>"
+            ],
+            "<h2>Plot style</h2><ul><li><b>Plot colors</b>: color or gray scale (for print).</li>": [
+                "<h2>プロットのスタイル</h2><ul><li><b>プロットの色</b>：カラーかグレースケール（印刷用）。</li>"
+            ],
+            "<li><b>Show confidence intervals as</b>: error bars or a shaded ribbon.</li>": [
+                "<li><b>信頼区間の表示</b>：誤差バーか、網掛けのリボン。</li>"
+            ],
+            "<li><b>Spacing between estimators</b>: horizontal offset of the error bars so they do not overlap.</li>": [
+                "<li><b>推定量の間隔</b>：誤差バーが重ならないよう、水平方向にずらす量。</li>"
+            ],
+            "<li><b>Show reproducible R code</b>: prints a script that repeats the estimation outside jamovi with the same settings.</li>": [
+                "<li><b>再現できるRコードを表示</b>：同じ設定で、jamoviの外で推定を繰り返すスクリプトを出力します。</li>"
+            ],
+            "<h2>Reading the results</h2><ul>": [
+                "<h2>結果の読み方</h2><ul>"
+            ],
+            "<li><b>Inference</b>: standard errors are clustered at the unit (or the cluster variable); ": [
+                "<li><b>推測</b>：標準誤差は、個体（またはクラスター変数）でクラスター化されます。"
+            ],
+            "confidence intervals and p-values use t(G-1) critical values with G clusters, as fixest and Stata's reghdfe do. ": [
+                "信頼区間とp値には、クラスター数Gに対するt(G-1)の臨界値を使います。fixestやStataのreghdfeと同じです。"
+            ],
+            "confidence intervals and p-values use the normal approximation, as in the underlying package. With few clusters (the panel summary warns you) they can be too optimistic.</li>": [
+                "信頼区間とp値には、基となるパッケージと同じく、正規近似を使います。クラスターが少ないときは（パネルの要約が警告します）、楽観的すぎることがあります。</li>"
+            ],
+            "<h2>Estimation</h2><ul>": [
+                "<h2>推定</h2><ul>"
+            ],
+            "<h2>Additional output</h2><ul>": [
+                "<h2>追加の出力</h2><ul>"
+            ],
+            "<b>Overall ATT</b>: the average effect on treated units after treatment, with its standard error, confidence interval and p-value.": [
+                "<b>全体のATT</b>：処置後の、処置を受けた個体への平均効果で、標準誤差、信頼区間、p値を伴います。"
+            ],
+            "<b>Dynamic effects</b>: one effect per event time. Leads (e &lt; 0) should be close to zero if parallel trends is plausible; lags (e &ge; 0) show how the effect evolves.": [
+                "<b>動学的効果</b>：イベント時点ごとに1つの効果です。平行トレンドがもっともらしければ、先行（e &lt; 0）は0に近くなるはずで、遅行（e &ge; 0）は効果の推移を示します。"
+            ],
+            "<b>Event study plot</b>: the dynamic effects with their intervals; the reference period -1 is fixed at zero.": [
+                "<b>イベントスタディのプロット</b>：動学的効果とその区間です。基準期-1は0に固定されます。"
+            ],
+            "<h2>Notes and limitations</h2><ul>": [
+                "<h2>注記と限界</h2><ul>"
+            ],
+            "<li>To compare this estimator with the others on the same panel, use <i>Compare DiD Estimators</i>.</li></ul>": [
+                "<li>この推定量を、同じパネルのほかの推定量と比べるには、<i>DiD推定量の比較</i>を使います。</li></ul>"
+            ],
+            "Describes the panel before any estimation: size, balance, duplicates, treatment timing and cohorts.": [
+                "推定の前に、パネルを記述します：大きさ、バランス、重複、処置の時点、コホート。"
+            ],
+            "<li><b>Outcome</b> is optional here: with it, the check also looks for missing and constant outcomes.</li>": [
+                "<li>ここでは<b>結果変数</b>は任意です。指定すると、欠測と一定の結果変数も確認します。</li>"
+            ],
+            "<h2>Plot style</h2><ul><li><b>Plot colors</b>: color or gray scale.</li></ul>": [
+                "<h2>プロットのスタイル</h2><ul><li><b>プロットの色</b>：カラーかグレースケール。</li></ul>"
+            ],
+            "<b>Panel checks</b>: <i>Problem</i> means the estimators will refuse the data or give wrong answers; <i>Check</i> means something will be dropped or inferred; <i>Note</i> is informational.": [
+                "<b>パネルの確認</b>：<i>Problem</i>は、推定量がそのデータを受け付けないか、誤った答えを出すことを意味し、<i>Check</i>は、何かが除かれるか推測されることを意味し、<i>Note</i>は情報です。"
+            ],
+            "<b>Treatment cohorts</b>: units per cohort and periods before and after treatment. Few units per cohort make cohort-specific estimates noisy.": [
+                "<b>処置コホート</b>：コホートごとの個体数と、処置の前後の時点数です。コホートごとの個体が少ないと、コホート別の推定値はノイズが大きくなります。"
+            ],
+            "<b>Treatment status plot</b>: each row is a unit and each column a period. With staggered adoption the treated cells form a staircase; a single block means one treatment date. With many units an evenly spaced sample is drawn.": [
+                "<b>処置状態のプロット</b>：各行が個体、各列が時点です。段階的導入では、処置を受けたセルが階段状になり、1つのかたまりなら処置の時点は1つです。個体が多いときは、等間隔に標本を抽出して描きます。"
+            ],
+            "<li>No never-treated units, or very short pre-periods, limit which estimators are reliable (Sun-Abraham needs never-treated units).</li>": [
+                "<li>一度も処置されない個体がない、または事前の時点が非常に短いと、信頼できる推定量が限られます（Sun-Abrahamには、一度も処置されない個体が必要です）。</li>"
+            ],
+            "<li>Run this first, then pick an estimator from the Estimators menu or use <i>Compare DiD Estimators</i>.</li></ul>": [
+                "<li>最初にこれを実行し、そのあとで推定量メニューから推定量を選ぶか、<i>DiD推定量の比較</i>を使ってください。</li></ul>"
+            ],
+            "Compares the change in the outcome of the treated group between two periods with the change in the comparison group. The estimate is the average effect on the treated (ATT); it needs parallel trends (without the treatment the groups would have changed alike) and no anticipation.": [
+                "処置群の結果変数の2時点間の変化を、比較群の変化と比べます。推定値は処置群への平均効果（ATT）で、平行トレンド（処置がなければ、2つの群は同じように変化したはず）と、予期効果がないことが必要です。"
+            ],
+            "<h2>Data</h2><ul>": [
+                "<h2>データ</h2><ul>"
+            ],
+            "<li><b>Outcome</b>: numeric variable.</li><li><b>Treated group (0/1)</b>: 1 = the group that receives the treatment.</li>": [
+                "<li><b>結果変数</b>：数値の変数。</li><li><b>処置群（0/1）</b>：1 = 処置を受ける群。</li>"
+            ],
+            "<li><b>Period (two values)</b>: before and after.</li>": [
+                "<li><b>時点（2つの値）</b>：前と後。</li>"
+            ],
+            "<li><b>Unit ID</b> (optional): with it the data are treated as a panel; without it as repeated cross-sections.</li>": [
+                "<li><b>個体ID</b>（任意）：指定するとパネルとして、指定しないと反復横断面として扱います。</li>"
+            ],
+            "<li><b>Covariates</b> (optional): used by the doubly robust, inverse probability weighting and outcome-regression estimators; regression DiD enters them linearly.</li></ul>": [
+                "<li><b>共変量</b>（任意）：二重頑健、逆確率ウェイト、結果変数の回帰の推定量が使います。回帰DiDでは線形に入ります。</li></ul>"
+            ],
+            "<h2>Estimators</h2><ul>": [
+                "<h2>推定量</h2><ul>"
+            ],
+            "<li><b>Regression DiD (OLS)</b>: the outcome regressed on group, period and their interaction; the interaction is the ATT and equals the difference in changes of the group means when there are no covariates.</li>": [
+                "<li><b>回帰DiD（OLS）</b>：結果変数を、群、時点、およびその交互作用に回帰します。交互作用がATTで、共変量がなければ、群ごとの平均の変化の差に等しくなります。</li>"
+            ],
+            "<li><b>Doubly robust (improved)</b>: Sant'Anna and Zhao's locally efficient estimator; it is consistent if the propensity-score model or the outcome model is right.</li>": [
+                "<li><b>二重頑健（改良版）</b>：Sant'AnnaとZhaoの局所効率的な推定量で、傾向スコアのモデルか結果変数のモデルのどちらかが正しければ、一致性を持ちます。</li>"
+            ],
+            "<li><b>Doubly robust (traditional)</b>: the earlier doubly robust form, without the efficiency improvement.</li>": [
+                "<li><b>二重頑健（従来版）</b>：効率の改良がない、従来の二重頑健の形。</li>"
+            ],
+            "<li><b>Inverse probability weighting</b>: reweights the comparison group to resemble the treated group on the covariates, using a propensity score.</li>": [
+                "<li><b>逆確率ウェイト</b>：傾向スコアを使って、比較群を共変量の点で処置群に似せるよう重みづけし直します。</li>"
+            ],
+            "<li><b>Outcome regression</b>: predicts the treated group's change from the comparison group's covariate relationship.</li></ul>": [
+                "<li><b>結果変数の回帰</b>：比較群の共変量との関係から、処置群の変化を予測します。</li></ul>"
+            ],
+            "<h2>Confidence level and plot</h2><ul><li><b>Confidence level (%)</b>: for the intervals and p-values.</li><li><b>Plot colors</b>: color or gray scale.</li></ul>": [
+                "<h2>信頼水準とプロット</h2><ul><li><b>信頼水準（%）</b>：区間とp値に使います。</li><li><b>プロットの色</b>：カラーかグレースケール。</li></ul>"
+            ],
+            "<b>Mean outcome by group and period</b>: the four cell means behind the 2x2 comparison.": [
+                "<b>群・時点別の結果変数の平均</b>：2x2の比較の基になる4つのセルの平均。"
+            ],
+            "<b>DiD estimates</b>: the ATT from each selected estimator with its standard error, interval and p-value. Without covariates all estimators coincide.": [
+                "<b>DiD推定値</b>：選んだ各推定量のATTと、その標準誤差、区間、p値。共変量がなければ、すべての推定量が一致します。"
+            ],
+            "<b>Group means plot</b>: the two groups before and after; parallel lines would indicate no effect.": [
+                "<b>群ごとの平均のプロット</b>：2つの群の前と後です。線が平行なら、効果がないことを示します。"
+            ],
+            "<li>Two periods cannot test parallel trends; use the staggered-adoption analyses with several pre-periods for that.</li>": [
+                "<li>2時点では平行トレンドを検定できません。そのためには、事前の時点が複数ある、段階的導入の分析を使ってください。</li>"
+            ],
+            "<li>If the estimates differ a lot between regression DiD and the covariate-adjusted ones, the groups differ in covariates that matter.</li></ul>": [
+                "<li>回帰DiDと、共変量で調整したものとで推定値が大きく違うなら、群の間で、重要な共変量が違っています。</li></ul>"
+            ],
+            "Runs the heterogeneity-robust estimators and TWFE on the same panel so that overall effects and event studies can be compared directly.": [
+                "異質性に頑健な推定量とTWFEを同じパネルで実行し、全体の効果とイベントスタディを直接比べられるようにします。"
+            ],
+            "<li>Sampling weights are not used by Borusyak-Jaravel-Spiess (the underlying package has none); that row is skipped when weights are given.</li>": [
+                "<li>Borusyak-Jaravel-Spiessは、サンプリングウェイトを使いません（基となるパッケージが対応していません）。ウェイトを指定すると、その行は実行されません。</li>"
+            ],
+            "<h2>Estimators</h2><p>Tick the estimators to include. What each does:</p><ul>": [
+                "<h2>推定量</h2><p>含める推定量にチェックを入れます。それぞれの内容：</p><ul>"
+            ],
+            "<h2>Callaway &amp; Sant'Anna settings</h2><ul>": [
+                "<h2>Callaway &amp; Sant'Annaの設定</h2><ul>"
+            ],
+            "<li><b>Control group</b>: never-treated units, or not-yet-treated units.</li>": [
+                "<li><b>統制群</b>：一度も処置されない個体、またはまだ処置されていない個体。</li>"
+            ],
+            "<li><b>Estimation method (with covariates)</b>: doubly robust, inverse probability weighting or outcome regression.</li>": [
+                "<li><b>推定の方法（共変量があるとき）</b>：二重頑健、逆確率ウェイト、または結果変数の回帰。</li>"
+            ],
+            "<li><b>Bootstrap standard errors</b>, <b>Bootstrap draws</b>, <b>Random seed</b>: multiplier bootstrap in place of analytical standard errors; the seed makes it reproducible.</li></ul>": [
+                "<li><b>ブートストラップ標準誤差</b>、<b>ブートストラップの回数</b>、<b>乱数のシード</b>：解析的な標準誤差のかわりに乗数ブートストラップを使います。シードで再現できます。</li></ul>"
+            ],
+            "<li><b>Forest plot of overall ATT</b>: the overall effects with intervals, one row per estimator.</li>": [
+                "<li><b>全体のATTのフォレストプロット</b>：全体の効果を区間とともに、推定量ごとに1行で示します。</li>"
+            ],
+            "<li><b>Group-time effects (heat map)</b>, <b>Effects by cohort</b>, <b>Effects by calendar time</b>: Callaway &amp; Sant'Anna aggregations.</li>": [
+                "<li><b>グループ・時点別の効果（ヒートマップ）</b>、<b>コホート別の効果</b>、<b>暦時点別の効果</b>：Callaway &amp; Sant'Annaの集計。</li>"
+            ],
+            "<b>Overall ATT by estimator</b>: the average post-treatment effect from each estimator. Large gaps between TWFE and the robust estimators point to heterogeneous or dynamic effects.": [
+                "<b>推定量別の全体のATT</b>：各推定量による、処置後の平均効果です。TWFEと頑健な推定量の間に大きな差があれば、異質な効果または動学的な効果が疑われます。"
+            ],
+            "<b>Dynamic effects</b> and the <b>event study comparison</b>: all estimators on one scale; leads should be near zero.": [
+                "<b>動学的効果</b>と<b>イベントスタディの比較</b>：すべての推定量を同じ尺度で示します。先行は0に近くなるはずです。"
+            ],
+            "Estimators that cannot run (for example Sun-Abraham without never-treated units) show a note instead of numbers.": [
+                "実行できない推定量（たとえば、一度も処置されない個体がないときのSun-Abraham）は、数値のかわりに注記を示します。"
+            ],
+            "<li>The estimators have different control groups and weighting, so overall ATTs need not agree even when all are valid.</li>": [
+                "<li>推定量によって、統制群とウェイトが違うので、すべてが有効でも、全体のATTが一致するとは限りません。</li>"
+            ],
+            "<li>Each estimator also has its own analysis in the Estimators menu, with identical numbers.</li></ul>": [
+                "<li>各推定量には、推定量メニューに独自の分析もあり、数値は同じです。</li></ul>"
+            ],
+            "<li>The static estimate is the coefficient on the treatment indicator in a regression with unit and period fixed effects. The event study replaces it by leads and lags with e = -1 omitted. Covariates enter linearly.</li>": [
+                "<li>静的な推定値は、個体と時点の固定効果を入れた回帰での、処置の指標の係数です。イベントスタディでは、e = -1を除いた先行・遅行に置き換えます。共変量は線形に入ります。</li>"
+            ],
+            "<li>With staggered adoption and effects that differ across cohorts or grow over time, TWFE can put negative weights on some comparisons and differ from the robust estimators even in sign. <i>Bacon, Pre-trend and HonestDiD</i> shows the weights.</li>": [
+                "<li>段階的導入で、効果がコホートによって違う、または時間とともに大きくなるときは、TWFEは一部の比較に負のウェイトをかけ、頑健な推定量と、符号さえ違うことがあります。<i>DiD診断と感度分析</i>でウェイトが分かります。</li>"
+            ],
+            "<li><b>Control group</b>: <i>Never treated</i> uses only units never treated; <i>Not yet treated</i> also uses units treated later, and needs fewer never-treated units.</li>": [
+                "<li><b>統制群</b>：<i>一度も処置されない</i>は、一度も処置されない個体だけを使い、<i>まだ処置されていない</i>は、あとで処置される個体も使うので、一度も処置されない個体が少なくて済みます。</li>"
+            ],
+            "<li><b>Estimation method (with covariates)</b>: doubly robust (default), inverse probability weighting or outcome regression.</li>": [
+                "<li><b>推定の方法（共変量があるとき）</b>：二重頑健（既定）、逆確率ウェイト、または結果変数の回帰。</li>"
+            ],
+            "<li><b>Multiplier bootstrap</b>, <b>Bootstrap draws</b>, <b>Random seed</b>: bootstrap standard errors in place of analytical ones. It is used automatically when clustering above the unit level.</li>": [
+                "<li><b>乗数ブートストラップ</b>、<b>ブートストラップの回数</b>、<b>乱数のシード</b>：解析的な標準誤差のかわりにブートストラップ標準誤差を使います。個体より上の水準でクラスター化するときは、自動的に使われます。</li>"
+            ],
+            "<li><b>Group-time effects (heat map)</b>: ATT(g,t) for every cohort g and period t.</li>": [
+                "<li><b>グループ・時点別の効果（ヒートマップ）</b>：コホートgと時点tごとのATT(g,t)。</li>"
+            ],
+            "<li><b>Effects by cohort</b>: the overall effect for each treatment cohort.</li>": [
+                "<li><b>コホート別の効果</b>：処置コホートごとの全体の効果。</li>"
+            ],
+            "<li><b>Effects by calendar time</b>: the average effect among treated units in each period.</li></ul>": [
+                "<li><b>暦時点別の効果</b>：各時点での、処置を受けた個体の平均効果。</li></ul>"
+            ],
+            "<li>Universal base period (g-1). On unbalanced panels only units observed in every period are used. Cohorts with very few units give noisy ATT(g,t).</li>": [
+                "<li>共通の基準期（g-1）を使います。バランスのとれていないパネルでは、すべての時点で観測された個体だけを使います。個体が非常に少ないコホートでは、ATT(g,t)がノイズの多いものになります。</li>"
+            ],
+            "<li>The regression interacts cohort with event-time dummies, which removes the contamination of TWFE. Never-treated units are the controls, so the analysis needs some. Covariates that vary within units enter linearly.</li>": [
+                "<li>この回帰は、コホートとイベント時点のダミーを交互作用させ、TWFEの汚染を取り除きます。一度も処置されない個体が比較対象なので、そのような個体が必要です。個体の中で変化する共変量は、線形に入ります。</li>"
+            ],
+            "<li>Without never-treated units the estimator cannot run (the panel summary shows how many there are).</li>": [
+                "<li>一度も処置されない個体がないと、推定量は実行できません（パネルの要約に、その数が示されます）。</li>"
+            ],
+            "<li>Unit and period effects (and covariate coefficients) are fitted on untreated observations only; each treated observation's counterfactual is imputed and the effect is the average treated-minus-imputed gap.</li>": [
+                "<li>個体と時点の効果（と共変量の係数）は、未処置の観測だけで当てはめます。処置を受けた各観測の反事実を補完し、効果は、処置を受けた観測と補完値の差の平均です。</li>"
+            ],
+            "<li>Sampling weights are not available. Pre-treatment coefficients come from a separate pre-trend regression on untreated observations, so they are a real test of the assumption.</li>": [
+                "<li>サンプリングウェイトは使えません。処置前の係数は、未処置の観測での別の事前トレンド回帰から得るので、仮定の本当の検定になります。</li>"
+            ],
+            "<li>Stage 1 fits unit and period effects on untreated observations; stage 2 regresses the adjusted outcome on the treatment. Point estimates equal the imputation estimator; the variance estimator accounts for the first stage.</li>": [
+                "<li>第1段階では、未処置の観測で個体と時点の効果を当てはめ、第2段階では、調整した結果変数を処置に回帰します。点推定値は補完推定量に一致し、分散の推定量は第1段階を考慮します。</li>"
+            ],
+            "<li>Pre-treatment coefficients are close to zero by construction (the first stage also uses the pre-periods), so they are not a pre-trend test.</li>": [
+                "<li>処置前の係数は、作り方から0に近くなる（第1段階も事前の時点を使う）ので、事前トレンドの検定ではありません。</li>"
+            ],
+            "<li><b>Control group</b>: <i>Not yet treated</i> (default) uses units not yet treated as well as never-treated units; <i>Never treated</i> uses only never-treated units and also gives pre-treatment effects (leads) for the pre-trend check.</li>": [
+                "<li><b>統制群</b>：<i>まだ処置されていない</i>（既定）は、まだ処置されていない個体と、一度も処置されない個体を使い、<i>一度も処置されない</i>は、一度も処置されない個体だけを使って、事前トレンドの確認のための処置前の効果（先行）も与えます。</li>"
+            ],
+            "<li><b>Model for the outcome</b>: linear for any outcome; Poisson for counts or other non-negative outcomes (effects are in the units of the outcome, not log points); logit for 0/1 outcomes (effects are in probability). The nonlinear models have no fixed effects, they use cohort and period dummies.</li>": [
+                "<li><b>結果変数のモデル</b>：線形はどの結果変数にも使えます。ポアソンは、カウントやその他の非負の結果変数に使い（効果は、対数の単位ではなく、結果変数の単位です）、ロジットは、0/1の結果変数に使います（効果は確率の単位です）。非線形のモデルには固定効果がなく、コホートと時点のダミーを使います。</li>"
+            ],
+            "<li>Covariates are demeaned within cohort and interacted with the cell effects, so the effect can vary with them; the overall effect averages these effects over the treated observations.</li>": [
+                "<li>共変量はコホートの中で平均を引き、セルごとの効果と交互作用させるので、効果は共変量によって変わりえます。全体の効果は、それらの効果を、処置を受けた観測にわたって平均したものです。</li>"
+            ],
+            "<li><b>Effects by cohort</b> and <b>Effects by calendar time</b>: the same effects averaged over each cohort or each period.</li></ul>": [
+                "<li><b>コホート別の効果</b>と<b>暦時点別の効果</b>：同じ効果を、コホートごと、時点ごとに平均したものです。</li></ul>"
+            ],
+            "<li>No sampling weights. The overall effect weights observations equally, so it can differ from estimators that weight cohorts differently. Without covariates and with a linear model the point estimates equal the imputation estimators. The Poisson and logit standard errors are clustered and delta-method based.</li>": [
+                "<li>サンプリングウェイトは使えません。全体の効果は観測を等しく重みづけするので、コホートを別の重みで扱う推定量とは違うことがあります。共変量がなく、線形モデルなら、点推定値は補完推定量に一致します。ポアソンとロジットの標準誤差は、クラスター化し、デルタ法に基づきます。</li>"
+            ],
+            "<li>One sub-experiment per cohort, with that cohort and its clean controls, stacked with unit-by-experiment and period-by-experiment fixed effects. The overall effect weights cohorts by size and by how many controls each uses.</li>": [
+                "<li>コホートごとに、そのコホートとクリーンな比較対象で副実験を1つ作り、個体×副実験、時点×副実験の固定効果で積み重ねます。全体の効果は、コホートを、その大きさと、使う比較対象の数で重みづけします。</li>"
+            ],
+            "<li>The overall ATT need not equal those of the other estimators because of the weighting.</li>": [
+                "<li>全体のATTは、ウェイトの違いから、ほかの推定量と一致するとは限りません。</li>"
+            ],
+            "Diagnostics for staggered adoption: what the TWFE estimate is made of, whether pre-treatment effects are jointly zero, and how robust the effect is to violations of parallel trends.": [
+                "段階的導入の診断：TWFEの推定値が何でできているか、処置前の効果がまとめて0か、効果が平行トレンドの違反にどれだけ頑健か。"
+            ],
+            "<h2>Diagnostics</h2><ul>": [
+                "<h2>診断</h2><ul>"
+            ],
+            "<li><b>Goodman-Bacon decomposition</b>: the TWFE estimate is a weighted average of all 2x2 comparisons. Comparisons of later-treated with earlier-treated units use already-treated units as controls and can bias the estimate. Needs a balanced panel.</li>": [
+                "<li><b>Goodman-Bacon分解</b>：TWFEの推定値は、すべての2x2比較の加重平均です。あとで処置を受けた個体を、早く処置を受けた個体と比べる比較は、すでに処置を受けた個体を比較対象にするので、推定値に偏りを生むことがあります。バランスのとれたパネルが必要です。</li>"
+            ],
+            "<li><b>TWFE weights on treated observations</b>: how much each treated observation counts; negative weights mean TWFE can differ from robust estimators even in sign.</li>": [
+                "<li><b>処置を受けた観測へのTWFEのウェイト</b>：処置を受けた各観測がどれだけ効いているか。負のウェイトは、TWFEが頑健な推定量と、符号さえ違いうることを意味します。</li>"
+            ],
+            "<li><b>Joint pre-trend tests</b>: Wald tests that all pre-treatment effects are zero, for TWFE, Sun-Abraham and Callaway-Sant'Anna. Failing to reject is not proof of parallel trends because the test can have low power.</li></ul>": [
+                "<li><b>結合の事前トレンド検定</b>：TWFE、Sun-Abraham、Callaway-Sant'Annaについて、処置前の効果がすべて0であるというWald検定です。棄却されなくても、検定の検出力が低いことがあるので、平行トレンドの証明にはなりません。</li></ul>"
+            ],
+            "<h2>Sensitivity analysis</h2><ul>": [
+                "<h2>感度分析</h2><ul>"
+            ],
+            "<li><b>HonestDiD sensitivity analysis</b> (slow, off by default): confidence intervals that stay valid when post-treatment violations of parallel trends are up to Mbar times the largest pre-treatment violation (relative magnitudes).</li>": [
+                "<li><b>HonestDiD感度分析</b>（時間がかかり、既定ではオフ）：処置後の平行トレンドの違反が、処置前に見られた最大の違反のMbar倍まで（相対的な大きさ）あっても有効な信頼区間です。</li>"
+            ],
+            "<li><b>Event study to analyse</b>: Callaway-Sant'Anna or Sun-Abraham.</li>": [
+                "<li><b>分析するイベントスタディ</b>：Callaway-Sant'AnnaまたはSun-Abraham。</li>"
+            ],
+            "<h2>Pre-trend power</h2><ul><li><b>Power of the pre-trend test</b> (Roth 2022): the usual pre-test passes if no pre-treatment effect is individually significant. The table gives the probability that it rejects when trends are parallel (size, above the nominal level when there are several pre-treatment effects), the probability that it rejects against a linear trend you specify (<i>Hypothesized trend</i>, slope per period through the reference period e = -1), and the slopes it detects with 50 and 80 percent power. A second table shows the bias such trends would put in each post-treatment effect, to compare with the estimate; the plot draws the trends over the event study.</li></ul>": [
+                "<h2>事前トレンドの検出力</h2><ul><li><b>事前トレンド検定の検出力</b>（Roth 2022）：通常の事前検定は、処置前の効果がどれも単独では有意でなければ通過します。表には、トレンドが平行なときに棄却する確率（サイズ。処置前の効果が複数あると、名目水準より大きくなる）、指定した線形トレンド（<i>仮定するトレンド</i>、基準期e = -1を通る1時点あたりの傾き）に対して棄却する確率、検出力50%と80%で検出する傾きを示します。2つ目の表は、そのようなトレンドが処置後の各効果に生むバイアスを、推定値と比べられるように示し、プロットは、そのトレンドをイベントスタディに重ねて描きます。</li></ul>"
+            ],
+            "<li><b>Effect of interest</b>: the first post-treatment effect, or the average of the post-treatment effects.</li>": [
+                "<li><b>注目する効果</b>：処置後の最初の効果、または処置後の効果の平均。</li>"
+            ],
+            "<li><b>Largest relative magnitude (Mbar)</b>: 0 reproduces the original interval; larger values allow bigger violations. The plot shows how the interval grows with Mbar.</li></ul>": [
+                "<li><b>最大の相対的な大きさ（Mbar）</b>：0は元の区間を再現し、大きいほど大きな違反を許します。プロットは、区間がMbarとともにどう広がるかを示します。</li></ul>"
+            ],
+            "<h2>Event window and settings</h2><ul>": [
+                "<h2>イベント窓と設定</h2><ul>"
+            ],
+            "<li><b>Callaway &amp; Sant'Anna control group</b>: never treated or not yet treated.</li>": [
+                "<li><b>Callaway &amp; Sant'Annaの統制群</b>：一度も処置されない、またはまだ処置されていない。</li>"
+            ],
+            "<li><b>Event window</b> and <b>Confidence level (%)</b>: as in the estimators.</li></ul>": [
+                "<li><b>イベント窓</b>と<b>信頼水準（%）</b>：推定量と同じです。</li></ul>"
+            ],
+            "A TWFE estimate that differs from the robust estimators, together with a large weight on later-vs-earlier comparisons or negative weights, indicates contamination.": [
+                "TWFEの推定値が頑健な推定量と違い、さらに、遅い処置対早い処置の比較に大きなウェイトがある、または負のウェイトがあるときは、汚染を示しています。"
+            ],
+            "A joint test that rejects for TWFE but not for the robust estimators suggests that the TWFE leads reflect contamination, not a pre-trend.": [
+                "結合検定がTWFEでは棄却され、頑健な推定量では棄却されないなら、TWFEの先行は、事前トレンドではなく、汚染を反映していると考えられます。"
+            ],
+            "The HonestDiD breakdown value is the smallest Mbar at which the interval includes zero; a larger value means a more robust result.": [
+                "HonestDiDの破綻値は、区間が0を含む最小のMbarです。大きいほど、結果は頑健です。"
+            ],
+            "<h2>Notes and limitations</h2><ul><li>HonestDiD is run on the event study, so its result depends on the window and the chosen estimator.</li></ul>": [
+                "<h2>注記と限界</h2><ul><li>HonestDiDはイベントスタディに対して実行するので、結果は、窓と、選んだ推定量に依存します。</li></ul>"
+            ],
+            "Callaway, Goodman-Bacon and Sant'Anna (2024). Estimates the dose-response ATT(d), the effect of dose d relative to no treatment, and the marginal effect ACRT(d) of one more unit of dose, with their averages.": [
+                "Callaway, Goodman-Bacon and Sant'Anna (2024)。用量反応ATT(d)（用量dの、処置なしに対する効果）と、用量が1単位増えたときの限界効果ACRT(d)、およびそれらの平均を推定します。"
+            ],
+            "<li><b>Outcome</b>, <b>Unit ID</b>, <b>Time period</b>: as in the other analyses; the panel must be observed in every period.</li>": [
+                "<li><b>結果変数</b>、<b>個体ID</b>、<b>時点</b>：ほかの分析と同じです。パネルは、すべての時点で観測されていなければなりません。</li>"
+            ],
+            "<li><b>First treated period</b>: 0 = never treated.</li>": [
+                "<li><b>最初に処置された時点</b>：0 = 一度も処置されない。</li>"
+            ],
+            "<li><b>Dose</b>: treatment intensity, constant within a unit; positive for treated units and 0 for the untreated.</li></ul>": [
+                "<li><b>用量</b>：処置の強さで、個体の中で一定です。処置を受けた個体では正、未処置では0です。</li></ul>"
+            ],
+            "<li><b>Control group</b>: never-treated units or not-yet-treated units.</li>": [
+                "<li><b>統制群</b>：一度も処置されない個体、またはまだ処置されていない個体。</li>"
+            ],
+            "<li><b>Spline degree</b> and <b>Number of interior knots</b>: the dose-response is a B-spline of this degree. Degree 1 with no knots is a straight line; add knots or raise the degree for curvature.</li>": [
+                "<li><b>スプラインの次数</b>と<b>内部ノットの数</b>：用量反応は、この次数のBスプラインです。次数1でノットなしなら直線で、曲がりを表すには、ノットを加えるか次数を上げます。</li>"
+            ],
+            "<li><b>Confidence level (%)</b> and <b>Plot colors</b>.</li></ul>": [
+                "<li><b>信頼水準（%）</b>と<b>プロットの色</b>。</li></ul>"
+            ],
+            "<b>Average effects over all treated units</b>: the overall ATT and the average marginal effect ACRT.": [
+                "<b>処置を受けたすべての個体にわたる平均効果</b>：全体のATTと、平均の限界効果ACRT。"
+            ],
+            "<b>Dose-response at selected doses</b>: ATT(d) and ACRT(d) at doses across the observed range.": [
+                "<b>選んだ用量での用量反応</b>：観測された範囲にわたる用量での、ATT(d)とACRT(d)。"
+            ],
+            "<b>Dose-response curves</b>: the same as plots; pointwise intervals, not simultaneous bands.": [
+                "<b>用量反応曲線</b>：プロットと同じで、同時バンドではなく点ごとの区間です。"
+            ],
+            "<li>ATT(d) needs parallel trends for untreated outcomes. Comparing ATT(d) across doses, and reading ACRT(d) as a causal marginal effect, needs the stronger assumption that there is no selection into dose on the size of the effect.</li>": [
+                "<li>ATT(d)には、未処置の結果変数について平行トレンドが必要です。ATT(d)を用量の間で比べたり、ACRT(d)を因果的な限界効果として読んだりするには、効果の大きさに基づいた用量への選択がないという、より強い仮定が必要です。</li>"
+            ],
+            "<li>Covariates are not used here. If the curve looks off near the smallest doses, raise the degree or add knots and check that the shape is stable.</li></ul>": [
+                "<li>ここでは共変量は使いません。最小の用量の近くで曲線がおかしく見えるときは、次数を上げるかノットを加えて、形が安定しているか確かめてください。</li></ul>"
+            ],
+            "Removes a shock that hits the whole treated group, eligible or not: DDD is the DiD for eligible units minus the DiD for ineligible units.": [
+                "適格かどうかを問わず、処置群全体に及ぶショックを取り除きます。DDDは、適格な個体のDiDから、非適格な個体のDiDを引いたものです。"
+            ],
+            "<li><b>First treated period</b> belongs to the group (0 = never-treated group); <b>Eligibility (0/1)</b>: 1 = eligible for the policy, constant within a unit.</li>": [
+                "<li><b>最初に処置された時点</b>はグループに属します（0 = 一度も処置されないグループ）。<b>適格性（0/1）</b>：1 = 政策の対象で、個体の中で一定です。</li>"
+            ],
+            "<li><b>Control group</b>: never-treated groups or not-yet-treated groups.</li>": [
+                "<li><b>統制群</b>：一度も処置されないグループ、またはまだ処置されていないグループ。</li>"
+            ],
+            "<li><b>Estimation method</b>: doubly robust, inverse probability weighting or outcome regression (they differ only when covariates are used).</li></ul>": [
+                "<li><b>推定の方法</b>：二重頑健、逆確率ウェイト、または結果変数の回帰（違いが出るのは、共変量を使うときだけです）。</li></ul>"
+            ],
+            "<b>Overall ATT</b>: the triple-difference estimate next to the DiD for eligible units and the DiD for ineligible units. The ineligible DiD shows the size of the group-wide shock.": [
+                "<b>全体のATT</b>：三重差分の推定値を、適格な個体のDiDと非適格な個体のDiDと並べて示します。非適格な個体のDiDは、グループ全体のショックの大きさを示します。"
+            ],
+            "<b>Dynamic effects</b> and the <b>event study comparison</b>: the three series by event time; the DDD leads should be near zero.": [
+                "<b>動学的効果</b>と<b>イベントスタディの比較</b>：イベント時点ごとの3つの系列です。DDDの先行は0に近くなるはずです。"
+            ],
+            "<li>DDD needs parallel trends in the <i>difference</i> between eligible and ineligible units, not within each. It can hold even when the single DiDs fail.</li>": [
+                "<li>DDDに必要なのは、適格な個体と非適格な個体の<i>差</i>での平行トレンドで、それぞれの中での平行トレンドではありません。個々のDiDが成り立たないときでも、成り立つことがあります。</li>"
+            ],
+            "<li>Both eligible and ineligible units are needed in treated and untreated groups.</li></ul>": [
+                "<li>処置群にも未処置群にも、適格な個体と非適格な個体の両方が必要です。</li></ul>"
+            ],
+            "de Chaisemartin and D'Haultfoeuille (2024). Estimates the effect of a binary treatment when groups can switch it on and off, which two-way fixed effects and the staggered-adoption estimators do not allow.": [
+                "de Chaisemartin and D'Haultfoeuille (2024)。グループが処置をオンにもオフにもできる2値の処置の効果を推定します。二元固定効果や、段階的導入の推定量では扱えません。"
+            ],
+            "<li><b>Outcome</b>, <b>Group ID</b>, <b>Time period</b>: a long panel with one row per group and period; periods are whole numbers.</li>": [
+                "<li><b>結果変数</b>、<b>グループID</b>、<b>時点</b>：グループと時点ごとに1行の縦長のパネルで、時点は整数です。</li>"
+            ],
+            "<li><b>Treatment (0/1)</b>: may turn on and off. A group's <i>starting treatment</i> is its value in its first period; its <i>first change</i> is the first period with a different value.</li></ul>": [
+                "<li><b>処置（0/1）</b>：オンとオフが切り替わってよい。グループの<i>開始時の処置</i>は最初の時点の値で、<i>最初の変化</i>は、違う値になる最初の時点です。</li></ul>"
+            ],
+            "<li><b>Effect l</b>: for every group that changes its treatment, the change in the outcome from the period before the first change to l-1 periods after it, minus the same change for groups with the same starting treatment that had not changed it by then; averaged over those groups. Effect 1 is the change in the period of the first switch. Groups that switch off are counted with the sign reversed, so every effect is the effect of the treatment relative to no change.</li>": [
+                "<li><b>効果l</b>：処置を変えるすべてのグループについて、最初の変化の前の時点から、その後のl-1時点後までの結果変数の変化から、開始時の処置が同じで、その時点までまだ変えていないグループの同じ変化を引き、それらのグループで平均したものです。効果1は、最初の切り替えの時点での変化です。オフに切り替えるグループは符号を逆にして数えるので、どの効果も、変化なしに対する処置の効果です。</li>"
+            ],
+            "<li><b>Placebo l</b>: the same comparison l periods before the period preceding the first change. It should be near zero if groups that switch would have followed the same trend as groups that do not.</li>": [
+                "<li><b>プラセボl</b>：最初の変化の直前の時点より、l時点前での、同じ比較です。切り替えるグループが、切り替えないグループと同じトレンドをたどったはずなら、0に近くなります。</li>"
+            ],
+            "<li><b>Number of effects</b> and <b>Number of placebos</b>: how many are estimated; later ones use fewer groups.</li>": [
+                "<li><b>効果の数</b>と<b>プラセボの数</b>：推定する個数です。あとのものほど、使うグループが少なくなります。</li>"
+            ],
+            "<li><b>Confidence level (%)</b>: for the intervals; the standard errors are the influence-function estimates of the paper, which allow for the estimated comparison means.</li></ul>": [
+                "<li><b>信頼水準（%）</b>：区間に使います。標準誤差は、論文の影響関数による推定値で、推定した比較の平均を考慮しています。</li></ul>"
+            ],
+            "<h2>Plot style</h2><ul><li><b>Event study plot</b> shows the placebos (negative distances) and the effects; <b>Plot colors</b>: color or gray scale.</li></ul>": [
+                "<h2>プロットのスタイル</h2><ul><li><b>イベントスタディのプロット</b>は、プラセボ（負の距離）と効果を示します。<b>プロットの色</b>：カラーかグレースケール。</li></ul>"
+            ],
+            "<b>Effects</b>: the average effect of having switched, k periods after the switch. Because some groups switch back, later effects mix groups that are still treated and groups that left the treatment, so they need not equal the effect of a lasting treatment.": [
+                "<b>効果</b>：切り替えてからk時点後の、切り替えた効果の平均です。一部のグループは元に戻るので、あとの効果には、まだ処置を受けているグループと、処置をやめたグループが混ざり、継続した処置の効果とは一致するとは限りません。"
+            ],
+            "<b>Placebos</b> and the joint test: a rejection signals that groups which switch were already on a different path.": [
+                "<b>プラセボ</b>と結合検定：棄却されたときは、切り替えるグループが、すでに別の経路にあったことを示します。"
+            ],
+            "<b>Switchers</b>: the number of groups used by that estimate.": [
+                "<b>切り替えた数</b>：その推定に使ったグループの数。"
+            ],
+            "<li>Binary treatment, no covariates, no weights in this version; use the estimators in this menu for staggered adoption with an absorbing treatment.</li>": [
+                "<li>このバージョンでは、2値の処置で、共変量もウェイトもありません。吸収的な処置での段階的導入には、このメニューの推定量を使ってください。</li>"
+            ],
+            "<li>Results equal the R package DIDmultiplegtDYN and the Stata command did_multiplegt_dyn on the same data (balanced and unbalanced panels).</li></ul>": [
+                "<li>結果は、同じデータ（バランスのとれたパネルでも、とれていないパネルでも）に対するRパッケージDIDmultiplegtDYNと、Stataのコマンドdid_multiplegt_dynに一致します。</li></ul>"
+            ],
+            "<h2>This run</h2>": [
+                "<h2>今回の実行について</h2>"
+            ],
+            "Missing values": [
+                "欠測値"
+            ],
+            "Time variable": [
+                "時点の変数"
+            ],
+            "some values are not numeric": [
+                "数値でない値があります"
+            ],
+            "Usable rows": [
+                "使える行"
+            ],
+            "Size": [
+                "大きさ"
+            ],
+            "%d usable rows, %d units, %d periods (%g to %g)": [
+                "使える行%d、個体%d、時点%d（%gから%g）"
+            ],
+            "Time values": [
+                "時点の値"
+            ],
+            "not integer-valued; use a period number or year": [
+                "整数ではありません。時点番号か年を使ってください"
+            ],
+            "equally spaced, %g apart; recoded to 1, 2, 3, ... for estimation (event time counts periods)": [
+                "等間隔で、間隔は%g；推定のために1, 2, 3, ...にコード化し直しました（イベント時点は時点の数を数えます）"
+            ],
+            "not equally spaced (missing from the sequence: %s); event time is in time units": [
+                "等間隔ではありません（系列に欠けているもの：%s）；イベント時点は時間の単位です"
+            ],
+            "consecutive integers": [
+                "連続する整数"
+            ],
+            "First period": [
+                "最初の時点"
+            ],
+            "%g; recoded to start at 1 for estimation (0 is reserved for never treated)": [
+                "%g；推定のために1から始まるようにコード化し直しました（0は「一度も処置されない」のために予約されています）"
+            ],
+            "Duplicates": [
+                "重複"
+            ],
+            "%d repeated unit-period rows": [
+                "個体・時点の重複した行が%d"
+            ],
+            "Balance": [
+                "バランス"
+            ],
+            "balanced panel (every unit observed in every period)": [
+                "バランスのとれたパネル（どの個体も、すべての時点で観測されています）"
+            ],
+            "unbalanced: %d of %d units miss at least one period": [
+                "バランスがとれていません：%2$d個体のうち%1$d個で、少なくとも1つの時点が欠けています"
+            ],
+            "Treatment": [
+                "処置"
+            ],
+            "indicator must contain only 0 and 1": [
+                "指標には0と1だけを入れてください"
+            ],
+            "Absorbing treatment": [
+                "吸収的な処置"
+            ],
+            "%d units switch back to untreated; the estimators here need treatment that never turns off": [
+                "%d個体が未処置に戻っています。ここの推定量には、オフにならない処置が必要です"
+            ],
+            "treatment never turns off": [
+                "処置はオフになりません"
+            ],
+            "Cohort definition": [
+                "コホートの定義"
+            ],
+            "first treated period is inferred from observed rows; a missing first treated row would shift a unit's cohort": [
+                "最初に処置された時点は、観測された行から推測します。最初の処置の行が欠けていると、その個体のコホートがずれます"
+            ],
+            "Treated": [
+                "処置あり"
+            ],
+            "Untreated": [
+                "未処置"
+            ],
+            "Cohort variable": [
+                "コホートの変数"
+            ],
+            "varies within %d units; it must be constant within a unit": [
+                "%d個体の中で変化しています。個体の中で一定でなければなりません"
+            ],
+            "constant within units": [
+                "個体の中で一定"
+            ],
+            "Treated from the first period": [
+                "最初の時点から処置されている"
+            ],
+            "%d units have no pre-period and are dropped by the estimators": [
+                "%d個体には事前の時点がなく、推定量から除かれます"
+            ],
+            "Treated after the sample": [
+                "標本の終了後に処置される"
+            ],
+            "%d units are first treated after the last period and count as never treated": [
+                "%d個体は、最後の時点のあとに初めて処置されるので、一度も処置されない個体として数えます"
+            ],
+            "Treatment timing": [
+                "処置の時点"
+            ],
+            "no unit is treated inside the sample": [
+                "標本の中で処置される個体がありません"
+            ],
+            "single treatment period: a 2x2 design is enough (see Classic DiD)": [
+                "処置の時点が1つだけです。2x2のデザインで足ります（古典的DiDを参照）"
+            ],
+            "staggered adoption in %d cohorts": [
+                "%d個のコホートでの段階的導入"
+            ],
+            "Small cohorts": [
+                "小さなコホート"
+            ],
+            "smallest cohort has %d units; its estimates will be noisy": [
+                "最小のコホートは%d個体で、その推定値はノイズが大きくなります"
+            ],
+            "Not observed": [
+                "観測されない"
+            ],
+            "Event time (periods relative to first treatment)": [
+                "イベント時点（最初の処置からの時点数）"
+            ],
+            "Reference period: e = -1": [
+                "基準期：e = -1"
+            ],
+            "Weight in the TWFE estimate": [
+                "TWFEの推定値でのウェイト"
+            ],
+            "2x2 DiD estimate": [
+                "2x2のDiD推定値"
+            ],
+            "Dashed line: static TWFE estimate": [
+                "破線：静的なTWFEの推定値"
+            ],
+            "Robust confidence interval": [
+                "頑健な信頼区間"
+            ],
+            "Mbar: post-treatment violations at most Mbar times the largest pre-treatment violation": [
+                "Mbar：処置後の違反が、処置前の最大の違反の高々Mbar倍"
+            ],
+            "Overall ATT with confidence interval": [
+                "全体のATTと信頼区間"
+            ],
+            "Mean outcome": [
+                "結果変数の平均"
+            ],
+            "Dashed: treated group's path if it had changed like the comparison group": [
+                "破線：処置群が、比較群と同じように変化したとしたときの経路"
+            ],
+            "Units (sorted by cohort)": [
+                "個体（コホート順）"
+            ],
+            "Effect of dose d: ATT(d)": [
+                "用量dの効果：ATT(d)"
+            ],
+            "Marginal effect of dose: ACRT(d)": [
+                "用量の限界効果：ACRT(d)"
+            ],
+            "The time variable must be numeric (a year or a period number): %s values such as '%s' are not numbers. Dates and text are not supported; convert them to a period number first.": [
+                "時点の変数は数値（年または時点番号）でなければなりません：%s個の値（「%s」など）が数ではありません。日付と文字列には対応していないので、先に時点番号に変換してください。"
+            ],
+            "The treatment indicator must be numeric 0/1: %s values such as '%s' are not numbers. Recode it to 0 and 1.": [
+                "処置の指標は、数値の0/1でなければなりません：%s個の値（「%s」など）が数ではありません。0と1にコード化し直してください。"
+            ],
+            "The first treated period must be a number (0 or empty for never treated): %s values such as '%s' are not numbers.": [
+                "最初に処置された時点は数でなければなりません（0または空欄は一度も処置されない）：%s個の値（「%s」など）が数ではありません。"
+            ],
+            "The weight variable must be numeric: %s values such as '%s' are not numbers.": [
+                "ウェイトの変数は数値でなければなりません：%s個の値（「%s」など）が数ではありません。"
+            ],
+            "No complete observations.": [
+                "欠測のない観測がありません。"
+            ],
+            "Time variable must be integer-valued (for example a year or period number).": [
+                "時点の変数は整数値でなければなりません（たとえば、年や時点番号）。"
+            ],
+            "The cluster variable must be constant within each unit (cluster at the unit level or above).": [
+                "クラスター変数は、個体の中で一定でなければなりません（個体、またはそれより上の水準でクラスター化）。"
+            ],
+            "Some unit-period combinations appear more than once.": [
+                "個体と時点の組み合わせの中に、複数回現れるものがあります。"
+            ],
+            "Weights must be positive.": [
+                "ウェイトは正でなければなりません。"
+            ],
+            "The weight variable must be constant within each unit (for example a baseline population); time-varying weights are not supported.": [
+                "ウェイトの変数は、個体の中で一定でなければなりません（たとえば、ベースラインの人口）。時間とともに変わるウェイトには対応していません。"
+            ],
+            "The eligibility (partition) variable must contain only 0 and 1.": [
+                "適格性（分割）の変数には、0と1だけを入れてください。"
+            ],
+            "The eligibility (partition) variable must be constant within each unit.": [
+                "適格性（分割）の変数は、個体の中で一定でなければなりません。"
+            ],
+            "Treatment indicator must contain only 0 and 1.": [
+                "処置の指標には、0と1だけを入れてください。"
+            ],
+            "Treatment is not absorbing: some units switch back to untreated. The estimators in this module need staggered adoption (treatment never turns off).": [
+                "処置が吸収的ではありません：未処置に戻っている個体があります。このモジュールの推定量には、段階的導入（処置がオフにならない）が必要です。"
+            ],
+            "The first-treated-period variable must be constant within each unit.": [
+                "最初に処置された時点の変数は、個体の中で一定でなければなりません。"
+            ],
+            "Some first treated periods are not observed periods (periods start at %g and are %g apart).": [
+                "最初に処置された時点の中に、観測された時点でないものがあります（時点は%gから始まり、間隔は%gです）。"
+            ],
+            "The dose variable must be constant within each unit (the dose it receives once treated).": [
+                "用量の変数は、個体の中で一定でなければなりません（処置を受けたときの用量）。"
+            ],
+            "Treated units need a positive dose.": [
+                "処置を受けた個体には、正の用量が必要です。"
+            ],
+            "All units are treated in the first period.": [
+                "すべての個体が、最初の時点で処置されています。"
+            ],
+            "No unit is treated inside the sample period (every unit is never treated), so there is nothing to estimate.": [
+                "標本の期間の中で処置される個体がない（どの個体も一度も処置されない）ので、推定するものがありません。"
+            ],
+            "The outcome variable is constant, so there is nothing to estimate.": [
+                "結果変数が一定なので、推定するものがありません。"
+            ],
+            "<b>%d</b> units, <b>%d</b> observations, periods %g to %g (%s panel).": [
+                "<b>%d</b>個体、<b>%d</b>観測、時点%gから%g（%sパネル）。"
+            ],
+            "Treated units: <b>%d</b>; never-treated units: <b>%d</b>.": [
+                "処置を受けた個体：<b>%d</b>；一度も処置されない個体：<b>%d</b>。"
+            ],
+            "Treatment cohorts (first treated period): %s.": [
+                "処置コホート（最初に処置された時点）：%s。"
+            ],
+            "Periods are %g apart: they are recoded to 1, 2, 3, ... for estimation, so event time e counts periods (e = 1 is %g time units after treatment). Periods and cohorts are shown with their original values.": [
+                "時点の間隔は%gです。推定のために1, 2, 3, ...にコード化し直すので、イベント時点eは時点の数を数えます（e = 1は処置の%g時間単位後）。時点とコホートは、元の値で示します。"
+            ],
+            "Periods start at %g: they are recoded to start at 1 for estimation (0 is reserved for 'never treated'). Periods and cohorts are shown with their original values.": [
+                "時点は%gから始まります。推定のために1から始まるようにコード化し直します（0は「一度も処置されない」のために予約されています）。時点とコホートは、元の値で示します。"
+            ],
+            "Periods are not equally spaced: event time is measured in time units, and estimators that need the period just before treatment may fail or compare unequal gaps.": [
+                "時点が等間隔ではありません。イベント時点は時間の単位で測り、処置の直前の時点を必要とする推定量は、失敗するか、等しくない間隔を比べることがあります。"
+            ],
+            "Sampling weights: %s (constant within units). Borusyak-Jaravel-Spiess is skipped with weights (didimputation has none).": [
+                "サンプリングウェイト：%s（個体の中で一定）。ウェイトがあるときは、Borusyak-Jaravel-Spiessを実行しません（didimputationにはウェイトがありません）。"
+            ],
+            "<b>Only %d clusters.</b> Cluster-robust standard errors can be unreliable with few clusters; Callaway-Sant'Anna's bootstrap and the t(G-1) intervals used for the regression estimators help only partly. Treat small p-values with caution.": [
+                "<b>クラスターは%dだけです。</b>クラスターが少ないと、クラスター頑健な標準誤差は信頼できないことがあります。Callaway-Sant'Annaのブートストラップと、回帰の推定量に使うt(G-1)の区間は、部分的にしか役に立ちません。小さなp値は慎重に扱ってください。"
+            ],
+            "The smallest treatment cohort has only %d unit(s); its effects are imprecise and a single unit can drive the aggregates.": [
+                "最小の処置コホートには%d個体しかなく、その効果は精度が低く、1個体が集計値を左右することがあります。"
+            ],
+            "Covariates: %s.": [
+                "共変量：%s。"
+            ],
+            "Time-invariant covariates (%s) are absorbed by unit fixed effects; only Callaway-Sant'Anna (and DDD) use them.": [
+                "時間で変わらない共変量（%s）は、個体の固定効果に吸収されます。使うのはCallaway-Sant'Anna（とDDD）だけです。"
+            ],
+            "Unbalanced panel: Callaway-Sant'Anna, DDD and the pre-trend/HonestDiD tests use only units observed in every period; the fixed-effects estimators use all rows.": [
+                "バランスのとれていないパネル：Callaway-Sant'Anna、DDD、事前トレンド／HonestDiDの検定は、すべての時点で観測された個体だけを使い、固定効果の推定量はすべての行を使います。"
+            ],
+            "Cohorts are inferred from the first observed treated period; if a unit's first treated row is missing, supply the first treated period as the treatment variable instead.": [
+                "コホートは、最初に観測された処置の時点から推測します。個体の最初の処置の行が欠けているときは、かわりに、最初に処置された時点を処置変数として与えてください。"
+            ],
+            "Dropped %d rows with missing or infinite values.": [
+                "欠測または無限大の値がある%d行を除きました。"
+            ],
+            "Dropped %d units already treated in the first period (no pre-period).": [
+                "最初の時点で、すでに処置されている%d個体を除きました（事前の時点がありません）。"
+            ],
+            "This estimator needs units observed in every period, and no unit has a complete record.": [
+                "この推定量には、すべての時点で観測された個体が必要ですが、記録が完全な個体がありません。"
+            ],
+            "The pre-trend power needs at least one pre-treatment period besides the reference period.": [
+                "事前トレンドの検出力には、基準期のほかに、処置前の時点が少なくとも1つ必要です。"
+            ],
+            "<b>TWFE</b>: regression of the outcome on the treatment indicator with unit and period fixed effects. With staggered adoption and heterogeneous or dynamic effects the coefficient is a weighted average that can put negative weights on some units, so it can differ from the heterogeneity-robust estimators even in sign. The event-study version uses leads and lags with e = -1 omitted. Use 'Bacon, Pre-trend and HonestDiD' to see the weights, or 'Compare DiD Estimators' to compare with robust estimators.": [
+                "<b>TWFE</b>：結果変数を、処置の指標と、個体と時点の固定効果に回帰します。段階的導入で、効果が異質または動学的なときは、係数は一部の個体に負のウェイトをかけうる加重平均になるので、異質性に頑健な推定量と、符号さえ違うことがあります。イベントスタディ版では、e = -1を除いた先行・遅行を使います。ウェイトを見るには「DiD診断と感度分析」を、頑健な推定量と比べるには「DiD推定量の比較」を使ってください。"
+            ],
+            "<b>Callaway &amp; Sant'Anna</b>: group-time effects ATT(g,t) compared with ": [
+                "<b>Callaway &amp; Sant'Anna</b>：グループ・時点別の効果ATT(g,t)で、比較対象は"
+            ],
+            "not-yet-treated units": [
+                "まだ処置されていない個体"
+            ],
+            "never-treated units": [
+                "一度も処置されない個体"
+            ],
+            "; the overall ATT averages post-treatment ATT(g,t) weighted by cohort size. Universal base period (g-1). On unbalanced panels it uses only units observed in every period. Covariates enter the propensity-score and outcome models (method chosen above). The multiplier bootstrap is used when selected or when clustering above the unit level.": [
+                "。全体のATTは、処置後のATT(g,t)を、コホートの大きさで重みづけして平均したものです。共通の基準期（g-1）を使います。バランスのとれていないパネルでは、すべての時点で観測された個体だけを使います。共変量は、傾向スコアと結果変数のモデルに入ります（上で選んだ方法）。乗数ブートストラップは、選んだとき、または個体より上の水準でクラスター化するときに使います。"
+            ],
+            "<b>Sun &amp; Abraham</b>: interaction-weighted estimator with cohort-by-event-time effects and never-treated units as controls; the overall ATT averages them by cohort shares. Covariates that vary within units enter linearly.": [
+                "<b>Sun &amp; Abraham</b>：コホート×イベント時点の効果を持つ交互作用で重みづけした推定量で、一度も処置されない個体が比較対象です。全体のATTは、それらをコホートの割合で平均したものです。個体の中で変化する共変量は、線形に入ります。"
+            ],
+            "<b>Borusyak, Jaravel &amp; Spiess</b>: unit and period effects are fitted on untreated observations only and used to impute each treated observation's counterfactual; the effect is the average treated-minus-imputed gap. Pre-treatment coefficients come from BJS's pre-trend regression on untreated observations only, so they are a genuine test of the assumption behind the imputation. Sampling weights are not available for this estimator.": [
+                "<b>Borusyak, Jaravel &amp; Spiess</b>：個体と時点の効果を未処置の観測だけで当てはめ、処置を受けた各観測の反事実を補完します。効果は、処置を受けた観測と補完値の差の平均です。処置前の係数は、BJSの、未処置の観測だけでの事前トレンド回帰から得るので、補完の前提になる仮定の本当の検定になります。この推定量では、サンプリングウェイトは使えません。"
+            ],
+            "<b>Gardner two-stage</b>: the same imputation as BJS, done as two regressions (did2s). Point estimates equal BJS; standard errors differ because of the variance estimator. Because the first stage also uses treated units' pre-periods, its pre-treatment coefficients are close to zero by construction and are not a pre-trend test.": [
+                "<b>Gardnerの2段階推定</b>：BJSと同じ補完を、2つの回帰で行います（did2s）。点推定値はBJSに一致し、標準誤差は、分散の推定量が違うので、異なります。第1段階は、処置を受けた個体の事前の時点も使うので、処置前の係数は、作り方から0に近くなり、事前トレンドの検定ではありません。"
+            ],
+            "<b>Extended TWFE (Wooldridge)</b>: one effect for every treated cohort-by-period cell, estimated in a regression with cohort and period effects (linear model) or with cohort and period dummies (Poisson and logit, no fixed effects); covariates enter demeaned within cohort and interacted with the cell effects, and also with cohort and period. Effects are the average change of the predicted outcome when the treatment is switched off, on the scale of the outcome, averaged over the treated observations (overall, by cohort, by calendar time and by event time), with delta-method standard errors. With linear models, no covariates and not-yet-treated controls it equals the imputation estimators; with covariates it differs from them, and Poisson and logit models suit counts and 0/1 outcomes. With never-treated controls pre-treatment effects are also estimated.": [
+                "<b>拡張TWFE（Wooldridge）</b>：処置を受けたコホート×時点のセルごとに1つの効果を、コホートと時点の効果を入れた回帰（線形モデル）、またはコホートと時点のダミーを入れた回帰（ポアソンとロジット、固定効果なし）で推定します。共変量は、コホートの中で平均を引き、セルごとの効果と、またコホートや時点とも交互作用させて入れます。効果は、処置をオフにしたときの予測した結果変数の平均的な変化を、結果変数の尺度で、処置を受けた観測にわたって平均したもの（全体、コホート別、暦時点別、イベント時点別）で、標準誤差はデルタ法によります。線形モデルで、共変量がなく、まだ処置されていない個体を比較対象にすると、補完推定量に一致します。共変量があると一致せず、ポアソンとロジットのモデルは、カウントと0/1の結果変数に向いています。一度も処置されない個体を比較対象にすると、処置前の効果も推定します。"
+            ],
+            "<b>Stacked DiD</b>: one sub-experiment per treatment cohort, using that cohort and clean controls (never treated, or not yet treated by the end of the event window), stacked with unit-by-experiment and period-by-experiment fixed effects. The aggregate weights cohorts by their size and by how many controls each uses, so it need not equal the other overall ATTs.": [
+                "<b>スタック型DiD</b>：処置コホートごとに、そのコホートと、クリーンな比較対象（一度も処置されない、またはイベント窓の終わりまでまだ処置されない個体）で副実験を1つ作り、個体×副実験、時点×副実験の固定効果で積み重ねます。全体の効果は、コホートを、その大きさと、使う比較対象の数で重みづけするので、ほかの全体のATTと一致するとは限りません。"
+            ],
+            "<p>Select an outcome, a unit ID, a time period and a treatment variable to estimate difference-in-differences effects.</p>": [
+                "<p>結果変数、個体ID、時点、処置変数を選ぶと、差の差分析の効果を推定します。</p>"
+            ],
+            "The event window must include at least one pre-period (e = -1) and one post-period (e = 0).": [
+                "イベント窓には、事前の時点（e = -1）と事後の時点（e = 0）が、それぞれ少なくとも1つ必要です。"
+            ],
+            "Callaway & Sant'Anna did not run: %s": [
+                "Callaway & Sant'Annaを実行できませんでした：%s"
+            ],
+            "<p>%s: %s on %d units, standard errors clustered at the %s.</p>": [
+                "<p>%1$s：%2$s（%3$d個体）、標準誤差は%4$sでクラスター化しています。</p>"
+            ],
+            "estimated": [
+                "推定しました"
+            ],
+            "did not run (%s)": [
+                "実行できませんでした（%s）"
+            ],
+            "level of the cluster variable": [
+                "クラスター変数の水準"
+            ],
+            "unit level": [
+                "個体の水準"
+            ],
+            "<p>Select an outcome, a group ID, a time period and a binary treatment. The treatment may switch on and off; groups that never change it serve as comparisons until they do.</p>": [
+                "<p>結果変数、グループID、時点、2値の処置を選んでください。処置はオンにもオフにもなってよく、一度も変えないグループは、変えるまで比較対象になります。</p>"
+            ],
+            "The treatment must have exactly two values (the second one is treated).": [
+                "処置には、ちょうど2つの値が必要です（2番目の値が処置あり）。"
+            ],
+            "The time period must be whole numbers (a year or a period number).": [
+                "時点は整数（年または時点番号）でなければなりません。"
+            ],
+            "Fewer than 20 complete observations.": [
+                "欠測のない観測が20未満です。"
+            ],
+            "<p>%d groups and %d periods. %d groups change their treatment (%d switch on from 0, %d switch off from 1); %d never change it.": [
+                "<p>グループ%d、時点%d。処置を変えるグループが%d（0からオンに%d、1からオフに%d）、一度も変えないグループが%dです。"
+            ],
+            " %d row(s) with missing values were dropped.": [
+                " 欠測のある%d行を除きました。"
+            ],
+            " Some periods are missing or unevenly spaced; the periods present are treated as consecutive, so check that this is what you intend.": [
+                " 欠けている時点、または間隔が一様でない時点があります。ある時点を連続したものとして扱うので、それでよいか確かめてください。"
+            ],
+            " The panel is unbalanced; groups are compared only in periods where they are observed.": [
+                " パネルはバランスがとれていません。グループは、観測された時点でだけ比べます。"
+            ],
+            " Some effects or placebos cannot be estimated: no group has enough periods or comparison groups.": [
+                " 推定できない効果またはプラセボがあります：十分な時点または比較グループを持つグループがありません。"
+            ],
+            "Each effect compares, for groups that change their treatment, the change in the outcome from the period before the first change with the change of groups that have the same starting treatment and have not changed it yet. Effect 1 is the change in the period of the first switch (0 periods after it); placebos look the same number of periods before the switch. Effects of groups switching off are signed so that they estimate the effect of the treatment.": [
+                "各効果は、処置を変えるグループについて、最初の変化の前の時点からの結果変数の変化を、開始時の処置が同じで、まだ変えていないグループの変化と比べます。効果1は、最初に切り替えた時点（その0時点後）での変化で、プラセボは、切り替えの同じ時点数だけ前を見ます。オフに切り替えるグループの効果は、処置の効果を推定するよう、符号をそろえてあります。"
+            ],
+            "All placebos are zero": [
+                "すべてのプラセボが0"
+            ],
+            "All effects are zero": [
+                "すべての効果が0"
+            ],
+            "Placebo": [
+                "プラセボ"
+            ],
+            "Effect": [
+                "効果"
+            ],
+            "Periods from the first change in treatment": [
+                "処置の最初の変化からの時点数"
+            ],
+            "<p>Select an outcome, a unit ID, a time period, the first treated period of the unit's group (0 for never treated) and a 0/1 eligibility variable to estimate triple differences.</p>": [
+                "<p>結果変数、個体ID、時点、個体のグループの最初に処置された時点（0 = 一度も処置されない）、0/1の適格性の変数を選ぶと、三重差分を推定します。</p>"
+            ],
+            "<p>Eligible units: <b>%d</b>; ineligible units: <b>%d</b>.</p>": [
+                "<p>適格な個体：<b>%d</b>；非適格な個体：<b>%d</b>。</p>"
+            ],
+            "The eligibility variable must contain both eligible (1) and ineligible (0) units.": [
+                "適格性の変数には、適格な個体（1）と非適格な個体（0）の両方が必要です。"
+            ],
+            "<b>Triple difference (DDD)</b>: compares how the outcome of <i>eligible</i> units changes after the policy with how the outcome of <i>ineligible</i> units changes, in treated relative to control groups (Ortiz-Villavicencio &amp; Sant'Anna). It stays valid if a shock hits the whole treated group, as long as that shock would have affected eligible and ineligible units equally.": [
+                "<b>三重差分（DDD）</b>：政策のあとで、<i>適格な</i>個体の結果変数がどう変わるかを、<i>非適格な</i>個体の結果変数がどう変わるかと、処置群と統制群で比べます（Ortiz-Villavicencio &amp; Sant'Anna）。処置群全体にショックが及んでも、そのショックが適格な個体と非適格な個体に等しく影響するなら、有効のままです。"
+            ],
+            "<b>DiD, eligible only</b> ignores the ineligible units. If treated groups also experience a group-wide shock, this estimate absorbs it. <b>DiD, ineligible only</b> should be zero if the policy does not affect them; a non-zero estimate points to exactly such a shock, and is the amount by which the eligible-only DiD is off.": [
+                "<b>DiD（適格な個体のみ）</b>は、非適格な個体を無視します。処置群全体にもショックがあると、この推定値はそれを吸収します。<b>DiD（非適格な個体のみ）</b>は、政策が影響しなければ0になるはずで、0でなければ、まさにそのようなショックがあることを示し、適格な個体のみのDiDのずれの大きさになります。"
+            ],
+            "Group-time effects use the ": [
+                "グループ・時点別の効果は、統制群として"
+            ],
+            " groups as controls with a universal base period (g-1). Covariates enter the propensity-score and outcome models (method chosen above). Standard errors are analytical (influence-function based).": [
+                "グループを使い、共通の基準期（g-1）を使います。共変量は、傾向スコアと結果変数のモデルに入ります（上で選んだ方法）。標準誤差は解析的です（影響関数に基づく）。"
+            ],
+            "<p>Select an outcome, a 0/1 variable marking the treated group, and a variable with the two periods (before and after). Add a unit ID if the same units are observed in both periods.</p>": [
+                "<p>結果変数、処置群を示す0/1の変数、2つの時点（前と後）を持つ変数を選んでください。同じ個体が両方の時点で観測されるときは、個体IDを加えてください。</p>"
+            ],
+            "<p>Select at least one estimator.</p>": [
+                "<p>推定量を1つ以上選んでください。</p>"
+            ],
+            "<b>%d</b> observations (%s). Before = <b>%s</b>, after = <b>%s</b>.": [
+                "<b>%d</b>観測（%s）。前 = <b>%s</b>、後 = <b>%s</b>。"
+            ],
+            "balanced panel of %d units": [
+                "%d個体のバランスのとれたパネル"
+            ],
+            "repeated cross-sections": [
+                "反復横断面"
+            ],
+            "Dropped %d rows with missing values.": [
+                "欠測のある%d行を除きました。"
+            ],
+            "Difference in changes": [
+                "変化の差"
+            ],
+            "<b>Regression DiD</b>: OLS of the outcome on group, period and their interaction (plus covariates entered linearly); the interaction is the ATT and equals the difference in changes of the group means when there are no covariates.": [
+                "<b>回帰DiD</b>：結果変数を、群、時点、およびその交互作用（と、線形に入れた共変量）にOLSで回帰します。交互作用がATTで、共変量がなければ、群ごとの平均の変化の差に等しくなります。"
+            ],
+            "<b>Doubly robust, IPW and outcome regression</b> (Sant'Anna &amp; Zhao 2020) use covariates to make the groups comparable before comparing their changes: IPW reweights the comparison group by a propensity score, outcome regression predicts the treated group's change from the comparison group, and the doubly robust estimators combine both and stay consistent if either model is right. Without covariates all estimators coincide.": [
+                "<b>二重頑健、IPW、結果変数の回帰</b>（Sant'Anna &amp; Zhao 2020）は、共変量を使って、変化を比べる前に群を比べられるようにします。IPWは傾向スコアで比較群を重みづけし直し、結果変数の回帰は、比較群から処置群の変化を予測し、二重頑健な推定量は両方を組み合わせて、どちらかのモデルが正しければ一致性を保ちます。共変量がなければ、すべての推定量が一致します。"
+            ],
+            "The identifying assumption is that, given the covariates, the treated group would have changed like the comparison group (parallel trends). With only two periods it cannot be tested from this data; the dashed line in the plot shows the counterfactual it implies.": [
+                "識別の仮定は、共変量を与えたとき、処置群が比較群と同じように変化したはずだ（平行トレンド）ということです。2時点では、このデータから検定できません。プロットの破線は、それが意味する反事実を示します。"
+            ],
+            "Standard errors are clustered by unit.": [
+                "標準誤差は、個体でクラスター化しています。"
+            ],
+            "Standard errors are heteroskedasticity-robust (repeated cross-sections).": [
+                "標準誤差は、不均一分散に頑健です（反復横断面）。"
+            ],
+            "<p>Select an outcome, a unit ID, a time period and a treatment variable to compare difference-in-differences estimators.</p>": [
+                "<p>結果変数、個体ID、時点、処置変数を選ぶと、差の差分析の推定量を比較します。</p>"
+            ],
+            "<b>TWFE</b>: regression of the outcome on the treatment indicator with unit and period fixed effects. With staggered adoption and heterogeneous or dynamic effects the coefficient is a weighted average that can put negative weights on some units, so it can differ from the other estimators even in sign. The event-study version uses leads and lags with e = -1 omitted.": [
+                "<b>TWFE</b>：結果変数を、処置の指標と、個体と時点の固定効果に回帰します。段階的導入で、効果が異質または動学的なときは、係数は一部の個体に負のウェイトをかけうる加重平均になるので、ほかの推定量と、符号さえ違うことがあります。イベントスタディ版では、e = -1を除いた先行・遅行を使います。"
+            ],
+            "; the overall ATT averages post-treatment ATT(g,t) weighted by cohort size. Universal base period (g-1). On unbalanced panels it uses only units observed in every period.": [
+                "。全体のATTは、処置後のATT(g,t)を、コホートの大きさで重みづけして平均したものです。共通の基準期（g-1）を使います。バランスのとれていないパネルでは、すべての時点で観測された個体だけを使います。"
+            ],
+            "<b>Sun &amp; Abraham</b>: interaction-weighted estimator with cohort-by-event-time effects and never-treated units as controls; the overall ATT averages them by cohort shares.": [
+                "<b>Sun &amp; Abraham</b>：コホート×イベント時点の効果を持つ交互作用で重みづけした推定量で、一度も処置されない個体が比較対象です。全体のATTは、それらをコホートの割合で平均したものです。"
+            ],
+            "<b>Borusyak, Jaravel &amp; Spiess</b>: unit and period effects are fitted on untreated observations only and used to impute each treated observation's counterfactual; the effect is the average treated-minus-imputed gap. The overall ATT averages over all treated observations. Pre-treatment coefficients come from BJS's pre-trend regression on untreated observations only, so they are a genuine test of the assumption behind the imputation.": [
+                "<b>Borusyak, Jaravel &amp; Spiess</b>：個体と時点の効果を未処置の観測だけで当てはめ、処置を受けた各観測の反事実を補完します。効果は、処置を受けた観測と補完値の差の平均で、全体のATTは、処置を受けたすべての観測にわたる平均です。処置前の係数は、BJSの、未処置の観測だけでの事前トレンド回帰から得るので、補完の前提になる仮定の本当の検定になります。"
+            ],
+            "Wooldridge's extended TWFE is not listed separately: with never-treated controls its post-treatment effects equal the imputation estimates above, and with lead effects added it equals Sun &amp; Abraham.": [
+                "Wooldridgeの拡張TWFEは別に挙げていません。一度も処置されない個体を比較対象にすると、処置後の効果は、上の補完推定値に一致し、先行の効果を加えると、Sun &amp; Abrahamに一致します。"
+            ],
+            "<b>Standard errors</b>: clustered at the %s. Callaway &amp; Sant'Anna uses its multiplier bootstrap (%s draws, seed %s) when bootstrap is selected or when clustering above the unit level, because the did package only supports such clustering through the bootstrap; the other estimators cluster analytically.": [
+                "<b>標準誤差</b>：%sでクラスター化しています。Callaway &amp; Sant'Annaは、ブートストラップを選んだとき、または個体より上の水準でクラスター化するときに、乗数ブートストラップ（%s回、シード%s）を使います。didパッケージは、そのようなクラスター化をブートストラップでしか扱えないからで、ほかの推定量は解析的にクラスター化します。"
+            ],
+            "<b>Covariates</b>: Callaway &amp; Sant'Anna uses them in the propensity-score and outcome models (method chosen above) and so can handle trends that depend on baseline characteristics. The other estimators enter covariates linearly in the regression (or first stage) next to the fixed effects, so only covariates that change over time within a unit matter for them.": [
+                "<b>共変量</b>：Callaway &amp; Sant'Annaは、傾向スコアと結果変数のモデル（上で選んだ方法）に使うので、ベースラインの特性に依存するトレンドも扱えます。ほかの推定量は、固定効果とならべて、回帰（または第1段階）に共変量を線形に入れるので、個体の中で時間とともに変化する共変量だけが意味を持ちます。"
+            ],
+            "<b>Inference</b>: TWFE, Sun-Abraham and stacked DiD use t(G-1) critical values and p-values with G clusters, as fixest and Stata's reghdfe do; Callaway-Sant'Anna, Borusyak-Jaravel-Spiess and Gardner use their packages' normal approximation. With few clusters (see the warning above) all of these can be too optimistic.": [
+                "<b>推測</b>：TWFE、Sun-Abraham、スタック型DiDは、fixestやStataのreghdfeと同じく、クラスター数Gに対するt(G-1)の臨界値とp値を使い、Callaway-Sant'Anna、Borusyak-Jaravel-Spiess、Gardnerは、それぞれのパッケージの正規近似を使います。クラスターが少ないときは（上の警告を参照）、どれも楽観的すぎることがあります。"
+            ],
+            "Standard errors are clustered at the unit level. Differences between estimators can reflect different weighting of the same effects, different control groups, or bias from the TWFE specification, not only sampling error.": [
+                "標準誤差は、個体の水準でクラスター化しています。推定量の間の違いは、標本誤差だけでなく、同じ効果の重みづけの違い、統制群の違い、TWFEの定式化による偏りを反映していることがあります。"
+            ],
+            "<p>Select an outcome, a unit ID, a time period and a treatment variable to run difference-in-differences diagnostics.</p>": [
+                "<p>結果変数、個体ID、時点、処置変数を選ぶと、差の差分析の診断を行います。</p>"
+            ],
+            "<p>Select at least one diagnostic.</p>": [
+                "<p>診断を1つ以上選んでください。</p>"
+            ],
+            "Static TWFE estimate": [
+                "静的なTWFEの推定値"
+            ],
+            "All treated observations": [
+                "処置を受けたすべての観測"
+            ],
+            "Original (no violation allowed)": [
+                "元の値（違反を許さない）"
+            ],
+            " (parallel trends)": [
+                "（平行トレンド）"
+            ],
+            "Original": [
+                "元の値"
+            ],
+            "critical value %s: the test %s": [
+                "臨界値%s：検定は%s"
+            ],
+            "passes (no pre-treatment effect is significant)": [
+                "通過します（有意な処置前の効果はありません）"
+            ],
+            "rejects (at least one pre-treatment effect is significant)": [
+                "棄却します（有意な処置前の効果が少なくとも1つあります）"
+            ],
+            "Joint Wald test of the pre-treatment effects, p": [
+                "処置前の効果の結合Wald検定、p"
+            ],
+            "chi-square %s with %d df": [
+                "カイ2乗%s、自由度%d"
+            ],
+            "Probability that the test rejects under parallel trends (size)": [
+                "平行トレンドのもとで検定が棄却する確率（サイズ）"
+            ],
+            "with %d pre-treatment effects the chance of a false alarm is above the nominal %s%%": [
+                "処置前の効果が%d個あるので、誤警報の確率は、名目の%s%%より高くなります"
+            ],
+            "Power against a trend of %s per period": [
+                "1時点あたり%sのトレンドに対する検出力"
+            ],
+            "a violation growing %s per period would be detected with this probability": [
+                "1時点あたり%sずつ大きくなる違反は、この確率で検出されます"
+            ],
+            "Slope detected with 50% power": [
+                "検出力50%で検出される傾き"
+            ],
+            "per event period; the violation at event time e is slope x (e + 1)": [
+                "イベント時点1つあたり；イベント時点eでの違反は、傾き × (e + 1)"
+            ],
+            "Slope detected with 80% power": [
+                "検出力80%で検出される傾き"
+            ],
+            "If the bias in a post-treatment effect is as large as the estimated effect, a violation of parallel trends that the pre-test would usually miss could account for the whole effect.": [
+                "処置後の効果のバイアスが推定された効果と同じ大きさなら、事前検定がたいてい見逃す平行トレンドの違反で、効果の全体を説明できてしまいます。"
+            ],
+            "Detected with 50% power": [
+                "検出力50%で検出"
+            ],
+            "Detected with 80% power": [
+                "検出力80%で検出"
+            ],
+            "Hypothesized trend": [
+                "仮定するトレンド"
+            ],
+            "Lines: linear violations of parallel trends through the reference period that the pre-test rejects with the stated probability": [
+                "線：事前検定が、示した確率で棄却する、基準期を通る平行トレンドの線形な違反"
+            ],
+            "<b>Goodman-Bacon decomposition</b>: the static TWFE coefficient is a weighted average of all two-group, two-period comparisons. Comparisons of <i>later</i> against <i>earlier</i> treated units use already-treated units as controls and can bias the estimate when effects grow over time.": [
+                "<b>Goodman-Bacon分解</b>：静的なTWFEの係数は、2群・2時点のすべての比較の加重平均です。<i>あとで</i>処置を受けた個体を<i>早く</i>処置を受けた個体と比べる比較は、すでに処置を受けた個体を比較対象にするので、効果が時間とともに大きくなるときは、推定値に偏りを生むことがあります。"
+            ],
+            "Here %.0f%% of the TWFE weight is on later-vs-earlier-treated comparisons.": [
+                "ここでは、TWFEのウェイトの%.0f%%が、遅い処置対早い処置の比較にあります。"
+            ],
+            "<b>TWFE weights</b>: the TWFE coefficient equals a weighted sum of the effects of all treated observations. Negative weights mean some treated observations enter with the wrong sign, so the coefficient need not be a sensible average of effects.": [
+                "<b>TWFEのウェイト</b>：TWFEの係数は、処置を受けたすべての観測の効果の加重和に等しくなります。負のウェイトは、一部の処置を受けた観測が逆の符号で入ることを意味し、係数が、効果の意味のある平均になるとは限りません。"
+            ],
+            "Here %d of %d treated observations (%.1f%%) carry negative weight, summing to %.3f.": [
+                "ここでは、処置を受けた観測%2$d個のうち%1$d個（%3$.1f%%）に負のウェイトがかかり、その合計は%4$.3fです。"
+            ],
+            "<b>Pre-trend tests</b> are joint Wald tests that all pre-treatment effects are zero. TWFE pre-trends can be contaminated by effect heterogeneity just like its post-treatment estimates. Not rejecting does not prove parallel trends: pre-tests can have low power and passing them can distort later inference (Roth 2022). The Callaway-Sant'Anna test uses all pre-treatment group-time effects regardless of the event window.": [
+                "<b>事前トレンド検定</b>は、処置前の効果がすべて0であるという結合Wald検定です。TWFEの事前トレンドは、処置後の推定値と同じく、効果の異質性に汚染されることがあります。棄却されなくても、平行トレンドの証明にはなりません。事前検定は検出力が低いことがあり、通過したことが、その後の推測を歪めることもあります（Roth 2022）。Callaway-Sant'Annaの検定は、イベント窓にかかわらず、処置前のグループ・時点別の効果をすべて使います。"
+            ],
+            "<b>HonestDiD</b> (Rambachan &amp; Roth 2023) reports confidence intervals that stay valid if parallel trends fail after treatment by up to Mbar times the largest violation seen before treatment. Mbar = 0 assumes parallel trends hold; the value of Mbar at which the interval first includes zero shows how robust the finding is.": [
+                "<b>HonestDiD</b>（Rambachan &amp; Roth 2023）は、処置後に平行トレンドが、処置前に見られた最大の違反のMbar倍まで成り立たなくても有効な信頼区間を示します。Mbar = 0は平行トレンドが成り立つと仮定し、区間が初めて0を含むときのMbarの値は、その結果がどれだけ頑健かを示します。"
+            ],
+            "<b>Pre-trend power</b> (Roth 2022): the usual pre-test passes if no pre-treatment effect is individually significant. This reports the probability that it would reject if parallel trends failed by a linear trend through the reference period (the bias at event time e is slope x (e + 1)), and the slopes that the test detects with 50 and 80 percent power. A pre-test with low power passes even when the trend is large enough to explain the whole effect; with several pre-treatment effects it also rejects too often when trends are parallel.": [
+                "<b>事前トレンドの検出力</b>（Roth 2022）：通常の事前検定は、処置前の効果がどれも単独では有意でなければ通過します。ここでは、平行トレンドが、基準期を通る線形のトレンド（イベント時点eでのバイアスは、傾き × (e + 1)）で成り立たなかったときに、検定が棄却する確率と、検出力50%と80%で検定が検出する傾きを示します。検出力の低い事前検定は、トレンドが効果の全体を説明できるほど大きくても通過し、処置前の効果が複数あると、トレンドが平行でも棄却しすぎます。"
+            ],
+            "<p>Select a unit ID, a time period and a treatment variable to check the panel before estimating. Problems are listed rather than stopping the analysis.</p>": [
+                "<p>個体ID、時点、処置変数を選ぶと、推定の前にパネルを確認します。問題は、分析を止めずに一覧で示します。</p>"
+            ],
+            "Problem": [
+                "問題"
+            ],
+            "Showing %d of %d units": [
+                "%d個体のうち%d個体を表示"
+            ],
+            "<p>Select an outcome, a unit ID, a time period, the first treated period (0 for never treated) and a dose variable (the amount of treatment a unit receives once treated, 0 if untreated).</p>": [
+                "<p>結果変数、個体ID、時点、最初に処置された時点（0 = 一度も処置されない）、用量の変数（処置を受けたときの処置の量、未処置は0）を選んでください。</p>"
+            ],
+            "<p>Dose among treated units: min %.3g, median %.3g, max %.3g.</p>": [
+                "<p>処置を受けた個体の用量：最小%.3g、中央値%.3g、最大%.3g。</p>"
+            ],
+            "Average effect of the treatment (ATT)": [
+                "処置の平均効果（ATT）"
+            ],
+            "Average marginal effect of dose (ACRT)": [
+                "用量の平均限界効果（ACRT）"
+            ],
+            "<p><b>ATT(d)</b> is the average effect on units that received dose d, compared with what would have happened with no treatment. <b>ACRT(d)</b> is the average marginal effect: how much the outcome changes per extra unit of dose around d. The overall ATT and ACRT average these over the treated units' doses.</p>": [
+                "<p><b>ATT(d)</b>は、用量dを受けた個体への、処置がなかったときと比べた平均効果です。<b>ACRT(d)</b>は平均の限界効果で、dの周りで用量が1単位増えるごとに結果変数がどれだけ変わるかを表します。全体のATTとACRTは、これらを、処置を受けた個体の用量にわたって平均したものです。</p>"
+            ],
+            "<p>Estimates use a B-spline dose-response of the chosen degree and number of interior knots (Callaway, Goodman-Bacon &amp; Sant'Anna 2024). The strong version of parallel trends needed to compare effects across doses is stronger than the usual assumption for a binary treatment: units with different doses must have shared the same untreated trend, so ATT(d) differences can also reflect selection into dose. Standard errors are analytical and pointwise (not simultaneous bands); covariates are not used here.</p>": [
+                "<p>推定には、選んだ次数と内部ノット数のBスプラインによる用量反応を使います（Callaway, Goodman-Bacon &amp; Sant'Anna 2024）。用量の間で効果を比べるのに必要な、強い形の平行トレンドは、2値の処置での通常の仮定より強く、用量が違う個体が、同じ未処置のトレンドを共有していなければならないので、ATT(d)の違いには、用量への選択も反映されうるのです。標準誤差は解析的で点ごとのもの（同時バンドではない）で、ここでは共変量は使いません。</p>"
+            ],
+            "<p>Treated units' doses start well above zero while control units sit at dose 0, so a low-degree curve can be too smooth near the smallest doses. If the curve looks off there, raise the spline degree or add interior knots and check that the shape is stable.</p>": [
+                "<p>処置を受けた個体の用量はゼロをかなり上回るところから始まり、統制群の個体は用量0にいるので、低次の曲線は、最小の用量の近くで滑らかすぎることがあります。そこで曲線がおかしく見えるときは、スプラインの次数を上げるか、内部ノットを加えて、形が安定しているか確かめてください。</p>"
+            ],
+            "<p>%d units with missing periods were set aside: the estimator needs units observed in every period.</p>": [
+                "<p>欠測の時点がある%d個体を除外しました：この推定量には、すべての時点で観測された個体が必要です。</p>"
+            ],
+            "Treated vs Untreated": [
+                "処置あり対処置なし"
+            ],
+            "Earlier vs Later Treated": [
+                "早い処置対遅い処置"
+            ],
+            "Later vs Earlier Treated": [
+                "遅い処置対早い処置"
+            ],
+            "never-treated": [
+                "一度も処置されない"
+            ],
+            "not-yet-treated": [
+                "まだ処置されていない"
+            ],
+            "balanced": [
+                "バランスのとれた"
+            ],
+            "unbalanced": [
+                "バランスのとれていない"
+            ],
+            "none": [
+                "なし"
+            ],
+            "Largest |t| among the pre-treatment effects": [
+                "処置前の効果の中で最大の|t|"
+            ],
+            "Dataset": [
+                "データセット"
+            ],
+            "Sampling weights": [
+                "サンプリングウェイト"
             ]
         }
     }

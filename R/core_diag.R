@@ -1,3 +1,4 @@
+if (!exists("xl", mode = "function")) xl <- function(text) text   # translator; the full version is defined in core_prepare.R
 # Core layer: diagnostics and sensitivity analysis. No jamovi dependencies.
 
 dc_wald <- function(b, V) {
@@ -59,7 +60,7 @@ dc_bacon_2x2 <- function(df) {
 dc_bacon <- function(d) {
     tryCatch({
         if (!d$info$balanced)
-            stop("The Goodman-Bacon decomposition requires a balanced panel.")
+            stop(xl("The Goodman-Bacon decomposition requires a balanced panel."))
         x <- dc_bacon_2x2(d$data)
         types <- unique(x$type)
         summ <- do.call(rbind, lapply(types, function(ty) {
@@ -116,29 +117,29 @@ dc_pretests <- function(d, min_e, control = c("nevertreated", "notyettreated")) 
                             data = df, vcov = ~dc_id, notes = FALSE, nthreads = 1)
         b <- stats::coef(me); e <- as.numeric(sub(".*::", "", names(b)))
         k <- which(e < -1 & e >= min_e)
-        if (!length(k)) stop("No pre-treatment periods in the event window.")
+        if (!length(k)) stop(xl("No pre-treatment periods in the event window."))
         row("TWFE", dc_wald(b[k], stats::vcov(me)[k, k, drop = FALSE]))
     })
 
     out$sa <- one("Sun-Abraham", function() {
         core <- dc_sa_core(d)
         k <- which(core$e < -1 & core$e >= min_e)
-        if (!length(k)) stop("No pre-treatment periods in the event window.")
+        if (!length(k)) stop(xl("No pre-treatment periods in the event window."))
         row("Sun-Abraham", dc_wald(core$est[k], core$V[k, k, drop = FALSE]))
     })
 
     out$cs <- one("Callaway-Sant'Anna", function() {
         d <- dc_balanced_subset(d); df <- d$data
         if (control == "nevertreated" && d$info$n_never == 0)
-            stop("No never-treated units: choose 'Not yet treated' as control group.")
+            stop(xl("No never-treated units: choose 'Not yet treated' as control group."))
         fit <- did::att_gt(yname = "dc_y", tname = "dc_t", idname = "dc_id", gname = "dc_g",
                            data = df, control_group = control, base_period = "universal",
                            bstrap = FALSE, cband = FALSE, print_details = FALSE)
         if (is.null(fit$Wpval) || is.na(fit$Wpval))
-            stop("The pre-test is not available (no pre-treatment group-time effects).")
+            stop(xl("The pre-test is not available (no pre-treatment group-time effects)."))
         npre <- sum(fit$group > fit$t + 1)
         row("Callaway-Sant'Anna", list(stat = fit$W, df = npre, p = fit$Wpval),
-            "Tests all pre-treatment ATT(g,t) jointly")
+            xl("Tests all pre-treatment ATT(g,t) jointly"))
     })
     do.call(rbind, out)
 }
@@ -157,7 +158,7 @@ dc_honest_prepare <- function(d, base = c("cs", "sa"), min_e, max_e,
     } else {
         d <- dc_balanced_subset(d)
         if (cs_control == "nevertreated" && d$info$n_never == 0)
-            stop("No never-treated units: choose 'Not yet treated' as control group.")
+            stop(xl("No never-treated units: choose 'Not yet treated' as control group."))
         fit <- did::att_gt(yname = "dc_y", tname = "dc_t", idname = "dc_id", gname = "dc_g",
                            data = d$data, control_group = cs_control, base_period = "universal",
                            bstrap = FALSE, cband = FALSE, print_details = FALSE)
@@ -171,12 +172,12 @@ dc_honest_prepare <- function(d, base = c("cs", "sa"), min_e, max_e,
     }
     pre <- e[e < -1]; post <- e[e >= 0]
     if (length(pre) < 1)
-        stop("HonestDiD needs at least one pre-treatment period besides e = -1 (widen the event window).")
+        stop(xl("HonestDiD needs at least one pre-treatment period besides e = -1 (widen the event window)."))
     if (length(post) < 1)
-        stop("HonestDiD needs at least one post-treatment period.")
+        stop(xl("HonestDiD needs at least one post-treatment period."))
     contiguous <- function(x, first, last) isTRUE(all.equal(as.numeric(x), as.numeric(seq(first, last))))
     if (!contiguous(pre, min(pre), -2) || !contiguous(post, 0, max(post)))
-        stop("HonestDiD needs consecutive pre- and post-treatment event times; some are missing in the window.")
+        stop(xl("HonestDiD needs consecutive pre- and post-treatment event times; some are missing in the window."))
     list(beta = beta, sigma = sigma, npre = length(pre), npost = length(post), e = e)
 }
 
