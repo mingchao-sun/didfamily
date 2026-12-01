@@ -38,7 +38,7 @@
             "About this estimator": [
                 "关于该估计量"
             ],
-            "Additional output": [
+            "Additional Output": [
                 "附加输出"
             ],
             "After": [
@@ -107,7 +107,7 @@
             "Callaway & Sant'Anna group-time effects (heat map)": [
                 "Callaway & Sant'Anna 的组-时效应(热图)"
             ],
-            "Callaway & Sant'Anna settings": [
+            "Callaway & Sant'Anna Settings": [
                 "Callaway & Sant'Anna 设置"
             ],
             "Callaway and Sant'Anna group-time effects with never-treated or not-yet-treated controls, doubly robust, IPW or outcome-regression estimation, multiplier bootstrap, and aggregation to overall, event-time, cohort and calendar effects.": [
@@ -311,10 +311,10 @@
             "Event time": [
                 "事件时间"
             ],
-            "Event window and confidence level": [
+            "Event Window and Confidence Level": [
                 "事件窗口与置信水平"
             ],
-            "Event window and settings": [
+            "Event Window and Settings": [
                 "事件窗口与设置"
             ],
             "Event window, from": [
@@ -515,7 +515,7 @@
             "Plot colors": [
                 "图的颜色"
             ],
-            "Plot style": [
+            "Plot Style": [
                 "图的样式"
             ],
             "Poisson (counts, non-negative outcomes)": [
@@ -533,7 +533,7 @@
             "Pre-treatment periods": [
                 "处理前时期数"
             ],
-            "Pre-trend power": [
+            "Pre-trend Power": [
                 "事前趋势的功效"
             ],
             "Random seed": [
@@ -554,7 +554,7 @@
             "SE": [
                 "标准误"
             ],
-            "Sensitivity analysis": [
+            "Sensitivity Analysis": [
                 "敏感性分析"
             ],
             "Sensitivity of the effect to violations of parallel trends": [
@@ -2110,6 +2110,9 @@
             ],
             "Sampling weights": [
                 "抽样权重"
+            ],
+            "{}% Confidence Interval": [
+                "{}%置信区间"
             ]
         }
     }

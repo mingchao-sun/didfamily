@@ -4,6 +4,8 @@ did22Class <- if (requireNamespace('jmvcore', quietly=TRUE)) R6::R6Class(
     inherit = did22Base,
     private = list(
 
+        .init = function() dc_init_ci(self),
+
         .run = function() {
             dc_tr_set(self)
             self$results$guide$setContent(dc_guide_html("did22"))
@@ -36,7 +38,7 @@ did22Class <- if (requireNamespace('jmvcore', quietly=TRUE)) R6::R6Class(
             if (nrow(d$covs))
                 msg <- c(msg, sprintf(xl("Covariates: %s."), paste(d$covs$label, collapse = ", ")))
             if (d$info$n_missing > 0)
-                msg <- c(msg, sprintf(xl("Dropped %d rows with missing values."), d$info$n_missing))
+                dc_notice(self, ".dcnote1", sprintf(xl("Dropped %d rows with missing values."), d$info$n_missing), "info")
             info$setContent(paste0("<p>", paste(msg, collapse = "<br>"), "</p>"))
 
             # ---- means ----

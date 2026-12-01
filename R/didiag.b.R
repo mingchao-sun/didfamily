@@ -4,6 +4,8 @@ didiagClass <- if (requireNamespace('jmvcore', quietly=TRUE)) R6::R6Class(
     inherit = didiagBase,
     private = list(
 
+        .init = function() dc_init_ci(self),
+
         .run = function() {
             dc_tr_set(self)
             self$results$guide$setContent(dc_guide_html("didiag"))
@@ -30,6 +32,7 @@ didiagClass <- if (requireNamespace('jmvcore', quietly=TRUE)) R6::R6Class(
             if (inherits(d, "error"))
                 jmvcore::reject(conditionMessage(d), code = "")
             info$setContent(dc_info_html(d$info))
+            dc_add_notices(self, d$info)
 
             facts <- list()
             if (o$bacon)   facts$bacon   <- private$.runBacon(d)

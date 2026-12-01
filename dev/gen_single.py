@@ -213,6 +213,7 @@ def b_r(sp):
     "{n}Class",
     inherit = {n}Base,
     private = list(
+        .init = function() dc_single_init(self, "{k}"),
         .run = function() dc_single_run(self, "{k}"),
         .plot = function(image, ggtheme, theme, ...) dc_single_plot(image, ggtheme, self$options)''' + (''',
         .plotGT = function(image, ggtheme, theme, ...) {

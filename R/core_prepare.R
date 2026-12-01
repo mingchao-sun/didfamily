@@ -239,29 +239,69 @@ dc_info_html <- function(i) {
         msg <- c(msg, if (tm$step > 1)
             sprintf(paste0(xl("Periods are %g apart: they are recoded to 1, 2, 3, ... for estimation, so event time e counts periods (e = 1 is %g time units after treatment). Periods and cohorts are shown with their original values.")), tm$step, tm$step)
         else sprintf(paste0(xl("Periods start at %g: they are recoded to start at 1 for estimation (0 is reserved for 'never treated'). Periods and cohorts are shown with their original values.")), tm$t0))
-    if (!is.null(tm) && isTRUE(tm$irregular))
-        msg <- c(msg, paste0(xl("Periods are not equally spaced: event time is measured in time units, and estimators that need the period just before treatment may fail or compare unequal gaps.")))
     if (isTRUE(i$weighted))
         msg <- c(msg, sprintf(xl("Sampling weights: %s (constant within units). Borusyak-Jaravel-Spiess is skipped with weights (didimputation has none)."), i$weight_label))
-    if (!is.null(i$n_clusters) && i$n_clusters < 30)
-        msg <- c(msg, sprintf(paste0(xl("<b>Only %d clusters.</b> Cluster-robust standard errors can be unreliable with few clusters; Callaway-Sant'Anna's bootstrap and the t(G-1) intervals used for the regression estimators help only partly. Treat small p-values with caution.")), i$n_clusters))
-    if (length(i$cohorts) && min(i$cohorts) < 5)
-        msg <- c(msg, sprintf(xl("The smallest treatment cohort has only %d unit(s); its effects are imprecise and a single unit can drive the aggregates."), min(i$cohorts)))
     if (!is.null(i$covs) && nrow(i$covs))
         msg <- c(msg, sprintf(xl("Covariates: %s."), paste(i$covs$label, collapse = ", ")))
+    paste0("<p>", paste(msg, collapse = "<br>"), "</p>")
+}
+
+# Warnings and dropped-data remarks about the panel: shown as Notices (severity follows the results
+# theme), not as prose in the panel summary. Returns a list of list(type, text).
+dc_info_notices <- function(i) {
+    out <- list()
+    add <- function(type, text) out[[length(out) + 1L]] <<- list(type = type, text = text)
+    tm <- i$time_map
+    if (!is.null(tm) && isTRUE(tm$irregular))
+        add("warning", xl("Periods are not equally spaced: event time is measured in time units, and estimators that need the period just before treatment may fail or compare unequal gaps."))
+    if (!is.null(i$n_clusters) && i$n_clusters < 30)
+        add("warning", sprintf(xl("<b>Only %d clusters.</b> Cluster-robust standard errors can be unreliable with few clusters; Callaway-Sant'Anna's bootstrap and the t(G-1) intervals used for the regression estimators help only partly. Treat small p-values with caution."), i$n_clusters))
+    if (length(i$cohorts) && min(i$cohorts) < 5)
+        add("warning", sprintf(xl("The smallest treatment cohort has only %d unit(s); its effects are imprecise and a single unit can drive the aggregates."), min(i$cohorts)))
     if (!is.null(i$covs) && nrow(i$covs) && any(!i$covs$varying))
-        msg <- c(msg, sprintf(paste0(xl("Time-invariant covariates (%s) are absorbed by unit fixed effects; only Callaway-Sant'Anna (and DDD) use them.")),
-                              paste(i$covs$label[!i$covs$varying], collapse = ", ")))
+        add("info", sprintf(xl("Time-invariant covariates (%s) are absorbed by unit fixed effects; only Callaway-Sant'Anna (and DDD) use them."),
+                            paste(i$covs$label[!i$covs$varying], collapse = ", ")))
     if (!i$balanced) {
-        msg <- c(msg, paste0(xl("Unbalanced panel: Callaway-Sant'Anna, DDD and the pre-trend/HonestDiD tests use only units observed in every period; the fixed-effects estimators use all rows.")))
+        add("info", xl("Unbalanced panel: Callaway-Sant'Anna, DDD and the pre-trend/HonestDiD tests use only units observed in every period; the fixed-effects estimators use all rows."))
         if (identical(i$treat_type, "indicator"))
-            msg <- c(msg, paste0(xl("Cohorts are inferred from the first observed treated period; if a unit's first treated row is missing, supply the first treated period as the treatment variable instead.")))
+            add("info", xl("Cohorts are inferred from the first observed treated period; if a unit's first treated row is missing, supply the first treated period as the treatment variable instead."))
     }
     if (i$n_missing > 0)
-        msg <- c(msg, sprintf(xl("Dropped %d rows with missing or infinite values."), i$n_missing))
+        add("info", sprintf(xl("Dropped %d rows with missing or infinite values."), i$n_missing))
     if (i$n_always > 0)
-        msg <- c(msg, sprintf(xl("Dropped %d units already treated in the first period (no pre-period)."), i$n_always))
-    paste0("<p>", paste(msg, collapse = "<br>"), "</p>")
+        add("info", sprintf(xl("Dropped %d units already treated in the first period (no pre-period)."), i$n_always))
+    out
+}
+
+# Known before any data is read: the CI column headings carry the chosen level.
+dc_init_ci <- function(self) {
+    dc_tr_set(self)
+    o <- self$options
+    lvl <- tryCatch(o$ciLevel, error = function(e) tryCatch(o$level, error = function(e) NULL))
+    if (is.null(lvl)) return(invisible(NULL))
+    ttl <- jmvcore::format(xl("{}% Confidence Interval"), lvl)
+    for (nm in c("summary", "dynamic", "groupTab", "calTab", "curve", "honest", "effects", "coef", "means")) {
+        tb <- tryCatch(self$results[[nm]], error = function(e) NULL)
+        if (is.null(tb) || !inherits(tb, "Table")) next
+        for (cl in c("lower", "upper", "lo", "hi"))
+            tryCatch(tb$getColumn(cl)$setSuperTitle(ttl), error = function(e) NULL)
+    }
+    invisible(NULL)
+}
+
+# Adds a Notice (WARNING or INFO) at the top of the results; `first` is the position of the first one.
+dc_notice <- function(self, name, text, type = "info", pos = 1L) {
+    nt <- if (identical(type, "warning")) jmvcore::NoticeType$WARNING else jmvcore::NoticeType$INFO
+    notice <- jmvcore::Notice$new(self$options, name = name, type = nt, content = text)
+    tryCatch(self$results$insert(pos, notice), error = function(e) NULL)
+    invisible(NULL)
+}
+
+dc_add_notices <- function(self, info) {
+    nl <- dc_info_notices(info)
+    for (k in seq_along(nl))
+        dc_notice(self, paste0(".dcnote", k), nl[[k]]$text, nl[[k]]$type, pos = k)
+    invisible(NULL)
 }
 
 # keep a subset of rows and refresh the summary counts the estimators rely on

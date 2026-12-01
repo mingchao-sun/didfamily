@@ -46,7 +46,7 @@ children:
       - type: ComboBox
         name: treatType
   - type: CollapseBox
-    label: Plot style
+    label: Plot Style
     collapsed: true
     stretchFactor: 1
     children:

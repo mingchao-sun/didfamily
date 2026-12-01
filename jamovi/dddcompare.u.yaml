@@ -82,7 +82,7 @@ children:
         name: ciLevel
         format: number
   - type: CollapseBox
-    label: Plot style
+    label: Plot Style
     collapsed: true
     stretchFactor: 1
     children:

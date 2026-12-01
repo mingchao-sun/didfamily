@@ -61,7 +61,7 @@ msgstr "关于该估计量"
 #: didsa/ui[3].label
 #: didstacked/ui[3].label
 #: didtwfe/ui[3].label
-msgid "Additional output"
+msgid "Additional Output"
 msgstr "附加输出"
 
 #: did22/results/means.columns.title
@@ -168,7 +168,7 @@ msgid "Callaway & Sant'Anna group-time effects (heat map)"
 msgstr "Callaway & Sant'Anna 的组-时效应(热图)"
 
 #: didcompare/ui[3].label
-msgid "Callaway & Sant'Anna settings"
+msgid "Callaway & Sant'Anna Settings"
 msgstr "Callaway & Sant'Anna 设置"
 
 #: package/analyses/didcs.description
@@ -694,11 +694,11 @@ msgstr "事件时间"
 #: didsa/ui[2].label
 #: didstacked/ui[2].label
 #: didtwfe/ui[2].label
-msgid "Event window and confidence level"
+msgid "Event Window and Confidence Level"
 msgstr "事件窗口与置信水平"
 
 #: didiag/ui[5].label
-msgid "Event window and settings"
+msgid "Event Window and Settings"
 msgstr "事件窗口与设置"
 
 #: dddcompare/options/minE.title
@@ -1190,7 +1190,7 @@ msgstr "图的颜色"
 #: didstacked/ui[4].label
 #: didtwfe/ui[4].label
 #: dosedid/ui[5].label
-msgid "Plot style"
+msgid "Plot Style"
 msgstr "图的样式"
 
 #: didetwfe/options/etFamily/poisson.title
@@ -1214,7 +1214,7 @@ msgid "Pre-treatment periods"
 msgstr "处理前时期数"
 
 #: didiag/ui[4].label
-msgid "Pre-trend power"
+msgid "Pre-trend Power"
 msgstr "事前趋势的功效"
 
 #: didcompare/options/seed.title
@@ -1287,7 +1287,7 @@ msgid "SE"
 msgstr "标准误"
 
 #: didiag/ui[3].label
-msgid "Sensitivity analysis"
+msgid "Sensitivity Analysis"
 msgstr "敏感性分析"
 
 #: didiag/results/honestPlot.title
@@ -3524,3 +3524,5 @@ msgstr "数据集"
 msgid "Sampling weights"
 msgstr "抽样权重"
 
+msgid "{}% Confidence Interval"
+msgstr "{}%置信区间"

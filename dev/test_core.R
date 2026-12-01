@@ -412,9 +412,9 @@ tw2 <- wp; tw2$w <- "heavy"
 check(grepl("numeric", msg2(dc_prepare(tw2, "y", "id", "year", "D", "indicator", weights = "w"))), "text weights are rejected")
 
 # (4) small-sample warnings in the panel summary
-html_small <- dc_info_html(ds$info)
-check(grepl("Only 12 clusters", html_small), "few clusters: the summary warns")
-check(!grepl("Only", dc_info_html(d$info)) , "no few-cluster warning with 600 clusters")
+notes_small <- paste(vapply(dc_info_notices(ds$info), function(n) n$text, ""), collapse = " ")
+check(grepl("Only 12 clusters", notes_small), "few clusters: a warning notice is produced")
+check(!grepl("Only", paste(vapply(dc_info_notices(d$info), function(n) n$text, ""), collapse = " ")), "no few-cluster warning with 600 clusters")
 check(grepl("Sampling weights: w", dc_info_html(dW$info)), "the summary names the weight variable")
 cat("\nAll M7 tests passed.\n")
 

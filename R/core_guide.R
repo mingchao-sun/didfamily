@@ -225,7 +225,7 @@ dc_method_html <- function(key, o = NULL) {
         dc_n_plot(),
         dc_n_reading(
             xl("<b>Overall ATT</b>: the average effect on treated units after treatment, with its standard error, confidence interval and p-value."),
-            xl("<b>Dynamic effects</b>: one effect per event time. Leads (e &lt; 0) should be close to zero if parallel trends is plausible; lags (e &ge; 0) show how the effect evolves."),
+            xl("<b>Dynamic effects</b>: one effect per event time. Leads (e &lt; 0) should be close to zero if parallel trends is plausible; lags (e \u2265 0) show how the effect evolves."),
             xl("<b>Event study plot</b>: the dynamic effects with their intervals; the reference period -1 is fixed at zero."),
             dc_n_inference(tinf)),
         xl("<h2>Notes and limitations</h2><ul>"), limits,

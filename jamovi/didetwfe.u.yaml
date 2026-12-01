@@ -71,7 +71,7 @@ children:
           - type: ComboBox
             name: etFamily
   - type: CollapseBox
-    label: Event window and confidence level
+    label: Event Window and Confidence Level
     collapsed: true
     stretchFactor: 1
     children:
@@ -88,7 +88,7 @@ children:
             name: ciLevel
             format: number
   - type: CollapseBox
-    label: Additional output
+    label: Additional Output
     collapsed: true
     stretchFactor: 1
     children:
@@ -102,7 +102,7 @@ children:
           - type: CheckBox
             name: showCode
   - type: CollapseBox
-    label: Plot style
+    label: Plot Style
     collapsed: true
     stretchFactor: 1
     children:

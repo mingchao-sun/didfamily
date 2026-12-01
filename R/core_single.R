@@ -17,6 +17,13 @@ dc_single_notes <- function(key, o) {
         stacked = paste0(xl("<b>Stacked DiD</b>: one sub-experiment per treatment cohort, using that cohort and clean controls (never treated, or not yet treated by the end of the event window), stacked with unit-by-experiment and period-by-experiment fixed effects. The aggregate weights cohorts by their size and by how many controls each uses, so it need not equal the other overall ATTs.")))
 }
 
+# Layout known before any data is read: see dc_init_ci() in core_prepare.R. The one-row summary exists from the
+# start, so the table does not jump into shape when the run ends.
+dc_single_init <- function(self, key) {
+    dc_init_ci(self)
+    self$results$summary$addRow(rowKey = key, values = list())
+}
+
 dc_single_run <- function(self, key) {
     dc_tr_set(self)
     o <- self$options
@@ -41,6 +48,7 @@ dc_single_run <- function(self, key) {
     if (inherits(d, "error"))
         jmvcore::reject(conditionMessage(d), code = "")
     info$setContent(dc_info_html(d$info))
+    dc_add_notices(self, d$info)
 
     is_cs <- key == "cs"
     extras <- is_cs && (isTRUE(o$showGT) || isTRUE(o$aggGroup) || isTRUE(o$aggCalendar))
@@ -57,11 +65,11 @@ dc_single_run <- function(self, key) {
     tab <- self$results$summary
     if (r$ok) {
         inf <- dc_inference(r$att, r$se, r$df, o$ciLevel)
-        tab$addRow(rowKey = key, values = list(
+        tab$setRow(rowKey = key, values = list(
             method = r$method, att = r$att, se = r$se, lower = inf$lo, upper = inf$hi, p = inf$p,
             control = r$control, nobs = r$n_obs, ncl = r$n_cl, note = ""))
     } else {
-        tab$addRow(rowKey = key, values = list(method = r$method, note = r$message))
+        tab$setRow(rowKey = key, values = list(method = r$method, note = r$message))
     }
 
     if (r$ok) {

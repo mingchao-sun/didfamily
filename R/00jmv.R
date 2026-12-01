@@ -113,15 +113,6 @@
         `title`="Better understanding triple differences estimators", 
         `publisher`="Working paper", 
         `url`="https://cran.r-project.org/package=triplediff"), 
-    `chenghoekstra2013`=list(
-        `type`="article", 
-        `author`="Cheng, C., & Hoekstra, M.", 
-        `year`=2013, 
-        `title`="Does strengthening self-defense law deter crime or escalate violence? Evidence from expansions to castle doctrine", 
-        `publisher`="Journal of Human Resources", 
-        `volume`="48(3)", 
-        `pages`="821-854", 
-        `url`="https://doi.org/10.3368/jhr.48.3.821"), 
     `did`=list(
         `type`="software", 
         `author`="Callaway, B., & Sant'Anna, P. H. C.", 
@@ -192,22 +183,26 @@
         `title`="Difference-in-differences estimators of intertemporal treatment effects", 
         `publisher`="Review of Economics and Statistics", 
         `volume`="106(6)", 
-        `pages`="1723-1736"), 
+        `pages`="1723-1736", 
+        `url`="https://doi.org/10.1162/rest_a_01414"), 
     `wooldridge2021`=list(
         `type`="article", 
         `author`="Wooldridge, J. M.", 
         `year`=2021, 
         `title`="Two-way fixed effects, the two-way Mundlak regression, and difference-in-differences estimators", 
-        `publisher`="Working paper, Michigan State University"), 
+        `publisher`="Working paper, Michigan State University", 
+        `url`="https://doi.org/10.2139/ssrn.3906345"), 
     `wooldridge2023`=list(
         `type`="article", 
         `author`="Wooldridge, J. M.", 
         `year`=2023, 
         `title`="Simple approaches to nonlinear difference-in-differences with panel data", 
-        `publisher`="The Econometrics Journal, 26(3), C31-C66"), 
+        `publisher`="The Econometrics Journal, 26(3), C31-C66", 
+        `url`="https://doi.org/10.1093/ectj/utad016"), 
     `etwfe`=list(
         `type`="software", 
         `author`="McDermott, G.", 
         `year`=2023, 
         `title`="etwfe: extended two-way fixed effects", 
-        `publisher`="R package"))
+        `publisher`="R package", 
+        `url`="https://CRAN.R-project.org/package=etwfe"))

@@ -38,7 +38,7 @@
             "About this estimator": [
                 "この推定量について"
             ],
-            "Additional output": [
+            "Additional Output": [
                 "追加の出力"
             ],
             "After": [
@@ -107,7 +107,7 @@
             "Callaway & Sant'Anna group-time effects (heat map)": [
                 "Callaway & Sant'Anna の群×時点別効果(ヒートマップ)"
             ],
-            "Callaway & Sant'Anna settings": [
+            "Callaway & Sant'Anna Settings": [
                 "Callaway & Sant'Anna の設定"
             ],
             "Callaway and Sant'Anna group-time effects with never-treated or not-yet-treated controls, doubly robust, IPW or outcome-regression estimation, multiplier bootstrap, and aggregation to overall, event-time, cohort and calendar effects.": [
@@ -311,10 +311,10 @@
             "Event time": [
                 "イベント時点"
             ],
-            "Event window and confidence level": [
+            "Event Window and Confidence Level": [
                 "イベント窓と信頼水準"
             ],
-            "Event window and settings": [
+            "Event Window and Settings": [
                 "イベント窓と設定"
             ],
             "Event window, from": [
@@ -515,7 +515,7 @@
             "Plot colors": [
                 "図の色"
             ],
-            "Plot style": [
+            "Plot Style": [
                 "図のスタイル"
             ],
             "Poisson (counts, non-negative outcomes)": [
@@ -533,7 +533,7 @@
             "Pre-treatment periods": [
                 "処置前の期間数"
             ],
-            "Pre-trend power": [
+            "Pre-trend Power": [
                 "事前トレンドの検出力"
             ],
             "Random seed": [
@@ -554,7 +554,7 @@
             "SE": [
                 "標準誤差"
             ],
-            "Sensitivity analysis": [
+            "Sensitivity Analysis": [
                 "感度分析"
             ],
             "Sensitivity of the effect to violations of parallel trends": [
@@ -2110,6 +2110,9 @@
             ],
             "Sampling weights": [
                 "サンプリングウェイト"
+            ],
+            "{}% Confidence Interval": [
+                "{}%信頼区間"
             ]
         }
     }

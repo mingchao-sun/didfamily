@@ -4,6 +4,8 @@ dosedidClass <- if (requireNamespace('jmvcore', quietly=TRUE)) R6::R6Class(
     inherit = dosedidBase,
     private = list(
 
+        .init = function() dc_init_ci(self),
+
         .run = function() {
             dc_tr_set(self)
             self$results$guide$setContent(dc_guide_html("dosedid"))
@@ -23,6 +25,7 @@ dosedidClass <- if (requireNamespace('jmvcore', quietly=TRUE)) R6::R6Class(
             if (inherits(d, "error"))
                 jmvcore::reject(conditionMessage(d), code = "")
             tdose <- d$data$dc_dose[!duplicated(d$data$dc_id) & d$data$dc_g > 0]
+            dc_add_notices(self, d$info)
             info$setContent(paste0(dc_info_html(d$info), if (length(tdose))
                 sprintf(xl("<p>Dose among treated units: min %.3g, median %.3g, max %.3g.</p>"),
                         min(tdose), stats::median(tdose), max(tdose))))

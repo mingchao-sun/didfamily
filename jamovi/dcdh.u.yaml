@@ -61,7 +61,7 @@ children:
             label: Confidence level (%)
             format: number
   - type: CollapseBox
-    label: Plot style
+    label: Plot Style
     collapsed: true
     stretchFactor: 1
     children:

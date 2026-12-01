@@ -60,7 +60,7 @@ children:
           - type: CheckBox
             name: pretest
   - type: CollapseBox
-    label: Sensitivity analysis
+    label: Sensitivity Analysis
     collapsed: true
     stretchFactor: 1
     children:
@@ -81,7 +81,7 @@ children:
                 format: number
                 enable: (honest)
   - type: CollapseBox
-    label: Pre-trend power
+    label: Pre-trend Power
     collapsed: true
     stretchFactor: 1
     children:
@@ -99,7 +99,7 @@ children:
                 format: number
                 enable: (ptpower)
   - type: CollapseBox
-    label: Event window and settings
+    label: Event Window and Settings
     collapsed: true
     stretchFactor: 1
     children:
@@ -118,7 +118,7 @@ children:
             name: ciLevel
             format: number
   - type: CollapseBox
-    label: Plot style
+    label: Plot Style
     collapsed: true
     stretchFactor: 1
     children:

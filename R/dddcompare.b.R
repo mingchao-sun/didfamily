@@ -4,6 +4,11 @@ dddcompareClass <- if (requireNamespace('jmvcore', quietly=TRUE)) R6::R6Class(
     inherit = dddcompareBase,
     private = list(
 
+        .init = function() {
+            dc_init_ci(self)
+            for (key in c("ddd", "elig", "inel")) self$results$summary$addRow(rowKey = key, values = list())
+        },
+
         .run = function() {
             dc_tr_set(self)
             self$results$guide$setContent(dc_guide_html("dddcompare"))
@@ -27,6 +32,7 @@ dddcompareClass <- if (requireNamespace('jmvcore', quietly=TRUE)) R6::R6Class(
             if (inherits(d, "error"))
                 jmvcore::reject(conditionMessage(d), code = "")
             n_el <- length(unique(d$data$dc_id[d$data$dc_p == 1]))
+            dc_add_notices(self, d$info)
             info$setContent(paste0(dc_info_html(d$info),
                 sprintf(xl("<p>Eligible units: <b>%d</b>; ineligible units: <b>%d</b>.</p>"),
                         n_el, d$info$n_units - n_el)))
@@ -44,13 +50,13 @@ dddcompareClass <- if (requireNamespace('jmvcore', quietly=TRUE)) R6::R6Class(
             for (key in names(res)) {
                 r <- res[[key]]
                 if (r$ok) {
-                    tab$addRow(rowKey = key, values = list(
+                    tab$setRow(rowKey = key, values = list(
                         method = r$method, att = r$att, se = r$se,
                         lower = r$att - z * r$se, upper = r$att + z * r$se,
                         p = 2 * stats::pnorm(-abs(r$att / r$se)),
                         control = r$control, note = ""))
                 } else {
-                    tab$addRow(rowKey = key, values = list(method = r$method, note = r$message))
+                    tab$setRow(rowKey = key, values = list(method = r$method, note = r$message))
                 }
             }
 

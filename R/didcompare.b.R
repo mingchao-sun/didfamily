@@ -4,6 +4,8 @@ didcompareClass <- if (requireNamespace('jmvcore', quietly=TRUE)) R6::R6Class(
     inherit = didcompareBase,
     private = list(
 
+        .init = function() dc_init_ci(self),
+
         .run = function() {
             dc_tr_set(self)
             self$results$guide$setContent(dc_guide_html("didcompare"))
@@ -32,16 +34,24 @@ didcompareClass <- if (requireNamespace('jmvcore', quietly=TRUE)) R6::R6Class(
                 jmvcore::reject(conditionMessage(d), code = "")
 
             info$setContent(dc_info_html(d$info))
+            dc_add_notices(self, d$info)
 
             res <- list()
+            private$.checkpoint(FALSE)
             if (o$twfe) res$twfe <- dc_twfe(d, o$minE, o$maxE)
+            private$.checkpoint()
             boot <- list(on = o$bootstrap, reps = o$bootReps, seed = o$seed)
             if (o$cs)   res$cs   <- dc_cs(d, o$minE, o$maxE, o$csControl, o$csMethod, boot = boot,
                                           extras = o$showGT || o$aggGroup || o$aggCalendar)
+            private$.checkpoint()
             if (o$sa)   res$sa   <- dc_sa(d, o$minE, o$maxE)
+            private$.checkpoint()
             if (o$bjs)  res$bjs  <- dc_bjs(d, o$minE, o$maxE)
+            private$.checkpoint()
             if (o$gardner) res$gardner <- dc_gardner(d, o$minE, o$maxE)
+            private$.checkpoint()
             if (o$stacked) res$stacked <- dc_stacked(d, o$minE, o$maxE)
+            private$.checkpoint()
 
             z <- stats::qnorm(1 - (1 - o$ciLevel / 100) / 2)
 

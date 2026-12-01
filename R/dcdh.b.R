@@ -4,6 +4,8 @@ dcdhClass <- if (requireNamespace('jmvcore', quietly=TRUE)) R6::R6Class(
     inherit = dcdhBase,
     private = list(
 
+        .init = function() dc_init_ci(self),
+
         .run = function() {
             dc_tr_set(self)
             o <- self$options
@@ -41,10 +43,12 @@ dcdhClass <- if (requireNamespace('jmvcore', quietly=TRUE)) R6::R6Class(
             miss <- n_all - sum(ok)
             msg <- sprintf(xl("<p>%d groups and %d periods. %d groups change their treatment (%d switch on from 0, %d switch off from 1); %d never change it."),
                            res$G, res$n_periods, res$n_switchers, nin, nout, res$G - res$n_switchers)
-            if (miss > 0) msg <- paste0(msg, sprintf(xl(" %d row(s) with missing values were dropped."), miss))
-            if (any(diff(times) != 1)) msg <- paste0(msg, xl(" Some periods are missing or unevenly spaced; the periods present are treated as consecutive, so check that this is what you intend."))
-            if (res$G * res$n_periods > sum(ok)) msg <- paste0(msg, xl(" The panel is unbalanced; groups are compared only in periods where they are observed."))
-            if (any(tab$n_switchers == 0)) msg <- paste0(msg, xl(" Some effects or placebos cannot be estimated: no group has enough periods or comparison groups."))
+            k <- 0L
+            nt <- function(type, text) { k <<- k + 1L; dc_notice(self, paste0(".dcnote", k), text, type, pos = k) }
+            if (miss > 0) nt("info", trimws(sprintf(xl(" %d row(s) with missing values were dropped."), miss)))
+            if (any(diff(times) != 1)) nt("warning", trimws(xl(" Some periods are missing or unevenly spaced; the periods present are treated as consecutive, so check that this is what you intend.")))
+            if (res$G * res$n_periods > sum(ok)) nt("info", trimws(xl(" The panel is unbalanced; groups are compared only in periods where they are observed.")))
+            if (any(tab$n_switchers == 0)) nt("warning", trimws(xl(" Some effects or placebos cannot be estimated: no group has enough periods or comparison groups.")))
             self$results$info$setContent(paste0(msg, "</p>"))
 
             # ---- table
