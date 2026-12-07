@@ -221,6 +221,8 @@ datasets:
       6 and never treated) and a covariate x1 that raises the outcome and the
       effect. Extended TWFE (Wooldridge) - outcome y, unit id, period year,
       first treated period g, covariate x1, model Poisson.
+menuIcons:
+  DiD: icons/didfamily.svg
 usesNative: true
 minApp: 1.0.8
 
